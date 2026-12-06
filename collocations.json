@@ -241,8 +241,8 @@
       "trad": "to do rather well"
     },
     {
-      "mot": "se borner à qqch.",
-      "trad": "ограничиться чѣмъ-нибудь"
+      "mot": "se borner à qqch. | se ramener à qqch.",
+      "trad": "ограничиться чѣмъ-нибудь | сводиться къ чему-нибудь"
     },
     {
       "mot": "se conclure avec qqch.",
@@ -1343,14 +1343,6 @@
       "trad": "кому бы то ни было"
     },
     {
-      "mot": "sans doute",
-      "trad": null
-    },
-    {
-      "mot": "sans quoi",
-      "trad": "иначе, въ противномъ случаѣ"
-    },
-    {
       "mot": "surtout",
       "trad": "above all"
     },
@@ -2139,14 +2131,6 @@
       "trad": null
     },
     {
-      "mot": "sans distinction",
-      "trad": null
-    },
-    {
-      "mot": "sans effort",
-      "trad": null
-    },
-    {
       "mot": "se mettre à faire qqch.",
       "trad": "приняться за"
     },
@@ -2815,6 +2799,10 @@
       "trad": null
     },
     {
+      "mot": "sans quoi",
+      "trad": "иначе, въ противномъ случаѣ"
+    },
+    {
       "mot": "vice versa",
       "trad": null
     },
@@ -3347,10 +3335,6 @@
       "trad": "here we go again"
     },
     {
-      "mot": "sans aucun doute",
-      "trad": null
-    },
-    {
       "mot": "selon ses termes",
       "trad": "по его словамъ"
     },
@@ -3475,10 +3459,6 @@
     {
       "mot": "C'est à ce moment précis que tout a véritablement merdé.",
       "trad": "пошло наперекосяк"
-    },
-    {
-      "mot": "C'était compter sans qqn.",
-      "trad": "Но тутъ вмешался..."
     },
     {
       "mot": "Ce lieu me donne la chair de poule.",
@@ -4267,6 +4247,20 @@
       "trad": null
     }
   ],
+  "récipients": [
+    {
+      "mot": "comporter (deux phases)",
+      "trad": "состоять изъ"
+    },
+    {
+      "mot": "dresser (une liste)",
+      "trad": "составить"
+    },
+    {
+      "mot": "renfermer (une collection unique)",
+      "trad": "содержать"
+    }
+  ],
   "rien": [
     {
       "mot": "Ce n'est rien à tout que...",
@@ -4351,6 +4345,40 @@
     {
       "mot": "Ça ne veut rien dire.",
       "trad": null
+    }
+  ],
+  "sans": [
+    {
+      "mot": "C'était compter sans qqn.",
+      "trad": "Но тутъ вмешался..."
+    },
+    {
+      "mot": "sans (aucun) doute",
+      "trad": null
+    },
+    {
+      "mot": "sans compter ceux qui",
+      "trad": "не считая тѣхъ"
+    },
+    {
+      "mot": "sans distinction",
+      "trad": null
+    },
+    {
+      "mot": "sans effort",
+      "trad": null
+    },
+    {
+      "mot": "sans le savoir",
+      "trad": "unwittingly"
+    },
+    {
+      "mot": "sans pour autant faire qqch. / que qqch. fasse qqch.",
+      "trad": "without necessarily, yet not"
+    },
+    {
+      "mot": "sans quoi",
+      "trad": "иначе, въ противномъ случаѣ"
     }
   ],
   "se": [
@@ -4750,7 +4778,7 @@
     },
     {
       "mot": "au cours de",
-      "trad": "въ теченіе"
+      "trad": "въ теченіе, въ ходѣ"
     },
     {
       "mot": "au départ",

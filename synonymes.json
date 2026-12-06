@@ -11,6 +11,19 @@
     "hurluberlu",
     "loufoque"
   ],
+  "distribute": [
+    "colporter",
+    "diffuser",
+    "dispenser",
+    "distribuer",
+    "diviser",
+    "déployer",
+    "partager",
+    "ramifier",
+    "répandre",
+    "répartir",
+    "émettre"
+  ],
   "extent": [
     "une ampleur",
     "une envergure",
@@ -55,6 +68,10 @@
     "ingénieux",
     "rusé"
   ],
+  "irrefutable": [
+    "inattaquable",
+    "irréfutable"
+  ],
   "moderate": [
     "modéré",
     "modique",
@@ -87,6 +104,22 @@
     "une dispute",
     "une engueulade",
     "une querelle"
+  ],
+  "random": [
+    "aléatoire",
+    "fortuit"
+  ],
+  "remarkable": [
+    "marquant",
+    "particulier",
+    "remarquable",
+    "singulier"
+  ],
+  "shrubs": [
+    "une arbrisseau",
+    "un buisson",
+    "un fourré",
+    "un maquis"
   ],
   "satisfy": [
     "combler",
