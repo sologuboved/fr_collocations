@@ -6,6 +6,18 @@
     "irritant",
     "vexant"
   ],
+  "appropriate": [
+    "approprié",
+    "bien placé",
+    "convenable",
+    "opportun",
+    "pertinent",
+    "<-> déplacé",
+    "<-> inadéquat",
+    "<-> inapproprié",
+    "<-> inconvenable",
+    "<-> malvenu"
+  ],
   "cranky": [
     "farfelu",
     "hurluberlu",
@@ -23,6 +35,13 @@
     "répandre",
     "répartir",
     "émettre"
+  ],
+  "ephemeral": [
+    "fugace",
+    "fugitif",
+    "passager",
+    "transitoire",
+    "éphémère"
   ],
   "extent": [
     "une ampleur",
@@ -115,15 +134,33 @@
     "remarquable",
     "singulier"
   ],
+  "satisfy": [
+    "combler",
+    "satisfaire"
+  ],
   "shrubs": [
     "une arbrisseau",
     "un buisson",
     "un fourré",
     "un maquis"
   ],
-  "satisfy": [
-    "combler",
-    "satisfaire"
+  "spoil": [
+    "abîmer",
+    "endommager",
+    "gâcher",
+    "gâter",
+    "pourrir"
+  ],
+  "sudden": [
+    "imprévu",
+    "inattendu",
+    "inopiné",
+    "soudain",
+    "subit"
+  ],
+  "support": [
+    "s'adosser à",
+    "soutenir"
   ],
   "tackle": [
     "s'attaquer à",

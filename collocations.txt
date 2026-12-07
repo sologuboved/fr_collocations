@@ -96,6 +96,7 @@ Je crois fermement que
 [se consacrer] uniquement [à]
 accessoirement ~ попутнымъ образомъ
 apparemment
+au quotidien
 aucunement ~ никоимъ образомъ
 autrement ~ по-другому
 bien évidemment
@@ -193,6 +194,7 @@ il n'en était pas ainsi ~ that was not the case
 le cas échéant ~ if applicable
 ne faire qqch. en aucun cas ~ ни въ коемъ случаѣ
 selon le cas ~ depending on the case
+suivant le cas / selon les cas
 à l'occasion de ~ по случаю
 à la rigueur ~ strictly speaking
 
@@ -234,7 +236,6 @@ grâce à
 n’impliquer nullement que ~ does not in any way imply that
 occasionner
 permettre de
-pour plein de raisons
 procurer
 produire
 projeter de faire qqch.
@@ -352,7 +353,6 @@ et tout à l'avenant ~ and so on
 guère
 la barbe en moins ~ minus the beard
 ou bien encore ~ или даже
-outre qqch. ~ помимо
 par ailleurs | en outre ~ moreover
 pas forcément ~ not necessarily
 pas mal ~ изрядно
@@ -482,6 +482,7 @@ un peu partout ~ just about everywhere
 à la radio • télé
 
 EFFETS
+faire subir
 propice à qqch. ~ благопріятный для
 soumettre ~ подвергать
 subir ~ подвергаться, претерпѣвать
@@ -525,6 +526,7 @@ d'elle-même ~ on her own
 d'égal à l'égal ~ на равныхъ
 dans l'ordre ~ по порядку
 dans la doute ~ just to be safe
+dans les moindres détails
 dans l’affirmative ~ въ случаѣ, если да
 de l'extérieur ~ на видъ
 de la tête aux pieds ~ съ головы до ногъ
@@ -583,13 +585,14 @@ qqch. de secours ~ backup
 quel que soit qqch. ~ каковъ бы ни былъ
 quitte pour la peur ~ отдѣлавшись испугомъ
 rendez-vous à l'aveugle
+sans fin ni cesse
 se mettre à faire qqch. ~ приняться за
 sous forme de qqch. ~ въ формѣ
 sous pretéxte que
 sous toutes les coutures ~ from every angle
 sur la pointe des pieds ~ на цыпочкахъ
 sur le vif ~ непосредственно
-sur-le-champ ~ on the spot
+sur-le-champ ~ on the spot, here & now
 tant attendu ~ long-awaited
 tant bien que mal ~ худо-бѣдно
 tant pis ~ что подѣлаешь
@@ -840,6 +843,7 @@ Je ne suis pas certaine de comprendre.
 Je ne veux pas te vexer, mais non merci.
 Je te signale que moi, je... ~ Заметь, что я...
 Le hic, ~ Вотъ въ чемъ проблема
+Les amis, faut qu'on se parle.
 Mais que de [qqch.] faut-il supposer pour [faire qqch.] ! ~ But what a...!
 Non seulement ... mais encore (aussi)...
 Nous n’avons pas avancé d’un pas.
@@ -903,6 +907,8 @@ on pourrait se dire que ~ one might think that
 or ~ однако
 pas de souci
 pour ainsi dire | c'est-à-dire | on va dire | à peu près
+pour autant que je puisse en juger
+pour autant que je sache
 pour le moins ~ мягко говоря
 pour ma part | en ce qui me concerne ~ as for me
 pour être plus précise
@@ -1055,6 +1061,7 @@ En pleine qqch. ? ~ Въ разгаръ чего-л.?
 en plein essor ~ on the rise
 en plein soleil ~ in direct sunlight
 en pleine ville | en plein Paris ~ въ самомъ/ой
+pour plein de raisons
 
 QUANTITÉS
 55 jours en tout ~ въ общей сложности 55 дней
@@ -1072,6 +1079,7 @@ de cette envergure [about people & things] | de cette ampleur [about things] ~ �
 de loin ~ by far
 de plus en plus
 de surcroît, ~ вдобавокъ
+en grande partie
 en moyenne ~ on average
 en partie <-> totalement
 en valider deux ~ изъ нихъ
@@ -1135,6 +1143,8 @@ faute d'entretien ~ по недостатку ухода
 lié à qqch. ~ связанный съ
 n'y faire exception ~ не исключеніе
 outre qqch./qqn. ~ помимо
+outre que faire qqch.
+pareillement ~ точно такъ же
 qqch. en est un (autre) ~ другой примѣръ того же
 quels que soient ~ whatever, regardless of
 s'appuyant sur qqch.
@@ -1195,9 +1205,11 @@ sans quoi ~ иначе, въ противномъ случаѣ
 
 SE
 Ce conducteur vient de se faire contrôler à 200 km/h.
+Il se peut que...
 Je me fais coiffer deux fois par mois.
 Mon oncle s’est fait voler son portefeuille.
 Un léger sifflement se faisait entendre. ~ A faint whistling sound could be heard.
+comme il se doit ~ какъ полагается
 se faire avoir | se faire arnaquer
 se faire bousculer
 se faire cambrioler
@@ -1307,6 +1319,7 @@ au plus tôt ~ самое раннее
 au printemps · en été · en automne · en hiver
 auparavant
 aussitôt ~ right away
+aussitôt | immédiatement | sur l'heure | tout de suite ~ immediately
 autour de qqch. ~ въ районѣ (событія)
 avant même que le réveil ne sonne, ~ еще до того какъ прозвонилъ будильникъ,
 avant qqch. / de faire qqch. / que | en attendant de / que | le temps de / que
@@ -1323,6 +1336,7 @@ dans la foulée ~ сразу
 dans la journée ~ during the daytime
 dans la même journée ~ въ тотъ же день
 de nouveau ~ заново
+de tous temps ~ во всѣ времена
 depuis belle lurette [fam.] ~ съ давнихъ поръ
 depuis des semaines ~ for weeks
 depuis le tout début ~ from the very beginning
@@ -1396,7 +1410,6 @@ qqn. de toujours ~ постоянный, вѣчный
 quand | lorsque | au moment où
 tant que ~ as long as
 tous le jours
-tout de suite ~ immediately
 tout à l'heure ~ и тутъ
 tout à l’heure ~ just now
 tôt ou tard,

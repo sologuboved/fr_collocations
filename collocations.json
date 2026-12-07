@@ -383,6 +383,10 @@
       "trad": null
     },
     {
+      "mot": "au quotidien",
+      "trad": null
+    },
+    {
       "mot": "aucunement",
       "trad": "никоимъ образомъ"
     },
@@ -765,6 +769,10 @@
       "trad": "depending on the case"
     },
     {
+      "mot": "suivant le cas / selon les cas",
+      "trad": null
+    },
+    {
       "mot": "à l'occasion de",
       "trad": "по случаю"
     },
@@ -920,10 +928,6 @@
     },
     {
       "mot": "permettre de",
-      "trad": null
-    },
-    {
-      "mot": "pour plein de raisons",
       "trad": null
     },
     {
@@ -1357,10 +1361,6 @@
     {
       "mot": "ou bien encore",
       "trad": "или даже"
-    },
-    {
-      "mot": "outre qqch.",
-      "trad": "помимо"
     },
     {
       "mot": "par ailleurs | en outre",
@@ -1797,6 +1797,10 @@
   ],
   "effets": [
     {
+      "mot": "faire subir",
+      "trad": null
+    },
+    {
       "mot": "propice à qqch.",
       "trad": "благопріятный для"
     },
@@ -1961,6 +1965,10 @@
     {
       "mot": "dans la doute",
       "trad": "just to be safe"
+    },
+    {
+      "mot": "dans les moindres détails",
+      "trad": null
     },
     {
       "mot": "dans l’affirmative",
@@ -2195,6 +2203,10 @@
       "trad": null
     },
     {
+      "mot": "sans fin ni cesse",
+      "trad": null
+    },
+    {
       "mot": "se mettre à faire qqch.",
       "trad": "приняться за"
     },
@@ -2220,7 +2232,7 @@
     },
     {
       "mot": "sur-le-champ",
-      "trad": "on the spot"
+      "trad": "on the spot, here & now"
     },
     {
       "mot": "tant attendu",
@@ -3163,6 +3175,10 @@
       "trad": "Вотъ въ чемъ проблема"
     },
     {
+      "mot": "Les amis, faut qu'on se parle.",
+      "trad": null
+    },
+    {
       "mot": "Mais que de [qqch.] faut-il supposer pour [faire qqch.] !",
       "trad": "But what a...!"
     },
@@ -3412,6 +3428,14 @@
     },
     {
       "mot": "pour ainsi dire | c'est-à-dire | on va dire | à peu près",
+      "trad": null
+    },
+    {
+      "mot": "pour autant que je puisse en juger",
+      "trad": null
+    },
+    {
+      "mot": "pour autant que je sache",
       "trad": null
     },
     {
@@ -4009,6 +4033,10 @@
     {
       "mot": "en pleine ville | en plein Paris",
       "trad": "въ самомъ/ой"
+    },
+    {
+      "mot": "pour plein de raisons",
+      "trad": null
     }
   ],
   "quantités": [
@@ -4071,6 +4099,10 @@
     {
       "mot": "de surcroît,",
       "trad": "вдобавокъ"
+    },
+    {
+      "mot": "en grande partie",
+      "trad": null
     },
     {
       "mot": "en moyenne",
@@ -4319,6 +4351,14 @@
       "trad": "помимо"
     },
     {
+      "mot": "outre que faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "pareillement",
+      "trad": "точно такъ же"
+    },
+    {
       "mot": "qqch. en est un (autre)",
       "trad": "другой примѣръ того же"
     },
@@ -4535,6 +4575,10 @@
       "trad": null
     },
     {
+      "mot": "Il se peut que...",
+      "trad": null
+    },
+    {
       "mot": "Je me fais coiffer deux fois par mois.",
       "trad": null
     },
@@ -4545,6 +4589,10 @@
     {
       "mot": "Un léger sifflement se faisait entendre.",
       "trad": "A faint whistling sound could be heard."
+    },
+    {
+      "mot": "comme il se doit",
+      "trad": "какъ полагается"
     },
     {
       "mot": "se faire avoir | se faire arnaquer",
@@ -4965,6 +5013,10 @@
       "trad": "right away"
     },
     {
+      "mot": "aussitôt | immédiatement | sur l'heure | tout de suite",
+      "trad": "immediately"
+    },
+    {
       "mot": "autour de qqch.",
       "trad": "въ районѣ (событія)"
     },
@@ -5027,6 +5079,10 @@
     {
       "mot": "de nouveau",
       "trad": "заново"
+    },
+    {
+      "mot": "de tous temps",
+      "trad": "во всѣ времена"
     },
     {
       "mot": "depuis belle lurette [fam.]",
@@ -5251,10 +5307,6 @@
     {
       "mot": "tous le jours",
       "trad": null
-    },
-    {
-      "mot": "tout de suite",
-      "trad": "immediately"
     },
     {
       "mot": "tout à l'heure",
