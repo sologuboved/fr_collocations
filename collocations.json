@@ -475,10 +475,6 @@
       "trad": "внѣшне"
     },
     {
-      "mot": "en hâte",
-      "trad": "поспѣшно"
-    },
-    {
       "mot": "entièrement",
       "trad": null
     },
@@ -623,7 +619,7 @@
       "trad": null
     },
     {
-      "mot": "précipitamment",
+      "mot": "précipitamment | en hâte",
       "trad": "поспѣшно"
     },
     {
@@ -1225,8 +1221,8 @@
       "trad": "заднимъ числомъ, постфактумъ"
     },
     {
-      "mot": "au premier coup d’œil",
-      "trad": "на первый взглядъ"
+      "mot": "au premier coup d'œil | dès le premier coup d'œil",
+      "trad": "на первый взглядъ | съ перваго взгляда"
     },
     {
       "mot": "coup de poing [quasi-adjectif]",
@@ -1445,10 +1441,6 @@
     {
       "mot": "à titre de",
       "trad": "въ знакъ"
-    },
-    {
-      "mot": "à tous égards",
-      "trad": "in all respects"
     }
   ],
   "déixis": [
@@ -2115,7 +2107,7 @@
       "trad": "скипнуть"
     },
     {
-      "mot": "faute de",
+      "mot": "faute de | par manque de",
       "trad": "за недостаткомъ"
     },
     {
@@ -2256,7 +2248,7 @@
     },
     {
       "mot": "tour à tour",
-      "trad": "по очереди"
+      "trad": "поочередно"
     },
     {
       "mot": "un mal pour un bien",
@@ -2281,10 +2273,6 @@
     {
       "mot": "voyer tout en noir",
       "trad": null
-    },
-    {
-      "mot": "à bien des égards",
-      "trad": "во многихъ отношеніяхъ"
     },
     {
       "mot": "à brûle-pourpoint",
@@ -2975,6 +2963,10 @@
     {
       "mot": "par le passé",
       "trad": "въ прошломъ"
+    },
+    {
+      "mot": "par manque de",
+      "trad": "за недостаткомъ"
     },
     {
       "mot": "par obligation",
@@ -4403,6 +4395,10 @@
       "trad": null
     },
     {
+      "mot": "à bien des égards",
+      "trad": "во многихъ отношеніяхъ"
+    },
+    {
       "mot": "à certains égards",
       "trad": "въ нѣкоторыхъ отношеніяхъ"
     },
@@ -4425,6 +4421,10 @@
     {
       "mot": "à ses yeux",
       "trad": null
+    },
+    {
+      "mot": "à tous égards | en tous points",
+      "trad": "in all respects"
     }
   ],
   "rien": [

@@ -7,15 +7,13 @@
     "vexant"
   ],
   "appropriate": [
-    "approprié",
+    "(im)pertinent",
+    "(in)adéquat",
+    "(in)approprié",
+    "(in)convenable",
+    "(un)opportun",
     "bien placé",
-    "convenable",
-    "opportun",
-    "pertinent",
     "<-> déplacé",
-    "<-> inadéquat",
-    "<-> inapproprié",
-    "<-> inconvenable",
     "<-> malvenu"
   ],
   "cranky": [
@@ -89,6 +87,7 @@
   ],
   "irrefutable": [
     "inattaquable",
+    "irrécusable",
     "irréfutable"
   ],
   "moderate": [
