@@ -31,11 +31,27 @@
     "hurluberlu",
     "loufoque"
   ],
+  "damage": [
+    "l'effondrement",
+    "la destruction",
+    "la dégradation",
+    "la détérioration",
+    "la dévastation",
+    "la nuisance",
+    "la ruine",
+    "le dommage",
+    "la déchéance",
+    "le déclin",
+    "le dégât",
+    "le ravage",
+    "un méfait"
+  ],
   "decrease": [
     "(s')amenuiser",
     "baisser",
-    "décroître",
+    "chuter",
     "diminuer",
+    "décroître",
     "réduire"
   ],
   "delete": [
@@ -247,6 +263,11 @@
     "particulier",
     "remarquable",
     "singulier"
+  ],
+  "refute":  [
+    "démentir",
+    "nier",
+    "réfuter"
   ],
   "reserved": [
     "coincé",

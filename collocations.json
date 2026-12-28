@@ -241,6 +241,10 @@
       "trad": "be considered"
     },
     {
+      "mot": "tout ce que nous n’aurions pas manqué de faire à leur place",
+      "trad": "всё то, что мы не преминули бы сдѣлать на ихъ мѣстѣ"
+    },
+    {
       "mot": "venir de faire qqch.",
       "trad": null
     },
@@ -348,6 +352,10 @@
     },
     {
       "mot": "concrètement",
+      "trad": null
+    },
+    {
+      "mot": "confidentiellement",
       "trad": null
     },
     {
@@ -535,6 +543,10 @@
       "trad": "скромно"
     },
     {
+      "mot": "mélancoliquement",
+      "trad": null
+    },
+    {
       "mot": "notamment",
       "trad": "въ частности"
     },
@@ -595,12 +607,12 @@
       "trad": null
     },
     {
-      "mot": "simultanément",
-      "trad": null
-    },
-    {
       "mot": "silencieusement <-> à voix haute",
       "trad": "молча"
+    },
+    {
+      "mot": "simultanément",
+      "trad": null
     },
     {
       "mot": "singulièrement",
@@ -637,6 +649,10 @@
     {
       "mot": "textuellement",
       "trad": "verbatim, буквально"
+    },
+    {
+      "mot": "totalement",
+      "trad": null
     },
     {
       "mot": "typiquement",
@@ -1159,6 +1175,10 @@
     {
       "mot": "sauf si | excepté si | hormis celui de",
       "trad": null
+    },
+    {
+      "mot": "si l’occasion lui en est donnée",
+      "trad": "если представится случай (это сдѣлать)"
     },
     {
       "mot": "à condition de / que",
@@ -1817,6 +1837,10 @@
       "trad": "там внизу"
     },
     {
+      "mot": "en long et en large",
+      "trad": "вдоль и поперекъ"
+    },
+    {
       "mot": "en route",
       "trad": "по дорогѣ"
     },
@@ -2303,6 +2327,10 @@
       "trad": "stronger than ever"
     },
     {
+      "mot": "pour comble",
+      "trad": "въ довершеніе всего"
+    },
+    {
       "mot": "pour la forme",
       "trad": "half-heartedly"
     },
@@ -2589,6 +2617,10 @@
       "trad": "taken individually"
     },
     {
+      "mot": "qui est de mes amis",
+      "trad": "who is one of my friends"
+    },
+    {
       "mot": "une espèce de qqch.",
       "trad": "своего рода"
     },
@@ -2845,7 +2877,7 @@
       "trad": null
     },
     {
-      "mot": "mettre un certain temps à faire qqch.",
+      "mot": "mettre un certain temps  / si longtemps à faire qqch.",
       "trad": null
     },
     {
@@ -3603,6 +3635,10 @@
       "trad": "за чѣмъ-либо"
     },
     {
+      "mot": "dit(e)(s)",
+      "trad": "(такъ) называемый"
+    },
+    {
       "mot": "dont il est question ici",
       "trad": "~ dont il s'agit"
     },
@@ -3684,6 +3720,10 @@
     },
     {
       "mot": "pour autant que je puisse en juger",
+      "trad": null
+    },
+    {
+      "mot": "pour employer un mot galvaudé / usé, mais pertinent",
       "trad": null
     },
     {
@@ -4965,6 +5005,10 @@
       "trad": null
     },
     {
+      "mot": "Si jamais on y parvient,",
+      "trad": "Если когда-нибудь это удастся,"
+    },
+    {
       "mot": "avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.",
       "trad": null
     },
@@ -5775,6 +5819,10 @@
       "trad": "еще недавно <lit.>"
     },
     {
+      "mot": "notre vie durant",
+      "trad": "всю нашу жизнь"
+    },
+    {
       "mot": "par instants",
       "trad": "at times"
     },
@@ -5801,10 +5849,6 @@
     {
       "mot": "plus que jamais",
       "trad": null
-    },
-    {
-      "mot": "ponctuellement, régulièrement ou de façon permanente",
-      "trad": "на разовой, регулярной или постоянной основѣ"
     },
     {
       "mot": "pour l'instant | pour le moment",
@@ -5837,6 +5881,10 @@
     {
       "mot": "tant que",
       "trad": "as long as"
+    },
+    {
+      "mot": "temporairement / provisoirement, ponctuellement, régulièrement ou de façon permanente",
+      "trad": "на временной, разовой, регулярной или постоянной основѣ"
     },
     {
       "mot": "tous le jours",
@@ -5967,6 +6015,10 @@
     {
       "mot": "Qu'est-ce qui se passe ? | Qu'est-ce qui s'est passé ?",
       "trad": null
+    },
+    {
+      "mot": "Que se serait-il passé ?",
+      "trad": "What would have happened?"
     },
     {
       "mot": "Vous est-il déjà arrivé de faire qqch. ?",

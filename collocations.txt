@@ -59,6 +59,7 @@ se tenir à qqch. ~ to stick to something
 tendre vers qqch. | se diriger plutôt vers ~ склоняться къ
 tenir à qqn. ~ care about someone
 tenu pour [adjectif] ~ be considered
+tout ce que nous n’aurions pas manqué de faire à leur place ~ всё то, что мы не преминули бы сдѣлать на ихъ мѣстѣ
 venir de faire qqch.
 y aller fort ~ перегибать палку
 être bien décidée à s'en occuper ~ твердо рѣшить этимъ заняться
@@ -88,6 +89,7 @@ bruyamment ~ шумно
 carrément ~ downright
 changer progressivement
 concrètement
+confidentiellement
 conjointement ~ совмѣстно
 conserver précieusement ~ бережно хранить
 considérablement
@@ -134,6 +136,7 @@ majoritairement ~ по большей части
 manifestement ~ явно, выраженно
 massivement
 modestement ~ скромно
+mélancoliquement
 notamment ~ въ частности
 notoirement ~ notoriously
 ordinairement
@@ -149,6 +152,7 @@ prématurément
 quasiment ~ практически, почти что
 raisonnablement
 rigoureusement
+silencieusement <-> à voix haute ~ молча
 simultanément
 singulièrement ~ особенно
 socialement acceptable
@@ -159,6 +163,7 @@ suffisamment
 systématiquement
 techniquement
 textuellement ~ verbatim, буквально
+totalement
 typiquement
 une structure fortement charpentée
 uniformément ~ равномѣрно
@@ -297,6 +302,7 @@ Mon accord dépend de / implique
 pour peu que la patience ne lui manque pas ~ при условіи, что ему / ей хватитъ терпѣнія
 pourvu que ce soit ~ только бы (aussi ~ à condition que, provided)
 sauf si | excepté si | hormis celui de
+si l’occasion lui en est donnée ~ если представится случай (это сдѣлать)
 à condition de / que
 à moins de / que
 
@@ -486,6 +492,7 @@ dedans <-> dehors
 défiler en file indienne ~ гуськомъ
 en chemin ~ по пути
 en contrebas ~ там внизу
+en long et en large ~ вдоль и поперекъ
 en route ~ по дорогѣ
 hors d’atteinte pour qqn. ~ внѣ досягаемости
 ici • là • là bas
@@ -509,6 +516,7 @@ voir qqch. d’un peu plus près ~ a little more closely
 à deux pas de l'arrêt ~ въ двухъ шагахъ отъ остановки
 à haute altitude <-> à basse altitude
 à la radio • télé
+à notre retour ~ upon our return
 à quelques kilomètres de distance
 à toute | vive allure ~ на полной | большой скорости
 à une vitesse vertigineuse
@@ -558,7 +566,6 @@ de mal en pis ~ from bad to worse
 de mal en pis from ~ bad to worse
 de métier ~ по профессіи, профессіональный
 de toutes pièces ~ from scratch
-de vive voix
 de vive voix <-> par écrit
 deux hommes normaux par la taille et l’aspect
 donner d'ailleurs raison
@@ -609,6 +616,7 @@ par la même occasion ~ заодно
 par-dessus la marché ~ въ придачу
 perdre du temps à faire qqch.
 plus fort que ce que qqch. n'a jamais été ~ stronger than ever
+pour comble ~ въ довершеніе всего
 pour la forme ~ half-heartedly
 pour paradoxe
 pousser à fond l’enquête ~ to pursue the investigation to the fullest
@@ -682,6 +690,7 @@ dans l'ensemble ~ въ цѣломъ
 du même type
 figurer parmi les plus importants du monde
 pris(e/es) en particulier ~ taken individually
+qui est de mes amis ~ who is one of my friends
 une espèce de qqch. ~ своего рода
 être de plus en plus nombreux à faire qqch.
 être seul(e)(s) à observer...
@@ -752,7 +761,7 @@ mettre qqn. au courant
 mettre qqn. en mesure de faire qqch. ~ to enable
 mettre sur pied un projet ~ воплотить въ жизнь
 mettre tout le monde d’accord
-mettre un certain temps à faire qqch.
+mettre un certain temps  / si longtemps à faire qqch.
 mettre un point final à
 mettre une heure de plus pour faire qqch. ~ понадобится на часъ больше
 mettre à distance
@@ -949,6 +958,7 @@ d'une part ... d'autre part | d'un côté ... de l'autre côté | en revanche
 dans le sens où cela allie qqch. et qqch.
 de plus
 derrière qqch. ~ за чѣмъ-либо
+dit(e)(s) ~ (такъ) называемый
 dont il est question ici ~ ~ dont il s'agit
 en clair ~ проще говоря
 en d’autres termes ~ in other words
@@ -970,6 +980,7 @@ pas de souci
 poser en terme de science, non de spéculation ni de témoignage
 pour ainsi dire | c'est-à-dire | on va dire | disons | à peu près
 pour autant que je puisse en juger
+pour employer un mot galvaudé / usé, mais pertinent
 pour le moins ~ мягко говоря, по меньшей мѣрѣ
 pour ma part | en ce qui me concerne ~ as for me
 pour être plus précise
@@ -1208,10 +1219,9 @@ au regard de ~ with regard to
 aux yeux de qqn. | à travers les yeux de qqn.
 avoir pour avantage de faire qqch.
 comparé à
-comporter | comprendre | inclure qqch. ~ включать въ себя
 conformément à ~ въ соотвѣтствіи съ
 consister à ~ consist in
-convenir à qqch. ~ be associated with
+convenir à qqch. ~ подходить къ
 dans la même veine
 dans le cadre de
 de même que..., de même... ~ такъ же какъ / подобно тому, какъ ... такъ и
@@ -1225,6 +1235,7 @@ en fonction de ~ depending on, in terms of
 en guise de réaction ~ въ качествѣ отвѣтной реакціи
 en occurrence de
 en qualité de ~ въ качествѣ
+en ta présence / en présence d'autrui
 en tant que qqn. ~ as a
 envers qqn.
 face à ~ по отношенію къ
@@ -1300,6 +1311,7 @@ Je serais bien en peine de faire qqch. ~ I would be hard-pressed to do sth.
 J’ai bien fait de prendre quelques précautions… ~ I'm glad I took some precautions…
 Le ministre a bien fait de prendre cette décision.
 Mais je n'y parviens pas.
+Si jamais on y parvient, ~ Если когда-нибудь это удастся,
 avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.
 donner le meilleur de lui-même | faire de son mieux ~ do one's best
 faire le mieux possible
@@ -1527,6 +1539,7 @@ maintes fois ~ many times
 monochrome mais tantôt doré, tantôt orange, tantôt rouge, ou même sans luminosité propre et obscur la nuit ~ то - то
 n'avoir plus le temps d'enseigner
 naguère ~ еще недавно <lit.>
+notre vie durant ~ всю нашу жизнь
 par instants ~ at times
 pendant ce temps ~ въ это время
 pendant l'année
@@ -1534,7 +1547,6 @@ pendant que | comme | alors que
 pendant qu’il en est temps ~ пока еще есть время
 plus maintenant ~ not anymore
 plus que jamais
-ponctuellement, régulièrement ou de façon permanente ~ на разовой, регулярной или постоянной основѣ
 pour l'instant | pour le moment
 pour la première fois
 pour l’instant
@@ -1543,6 +1555,7 @@ préalablement | auparavant | antérieurement
 qqn. de toujours ~ постоянный, вѣчный
 quand | lorsque | au moment où
 tant que ~ as long as
+temporairement / provisoirement, ponctuellement, régulièrement ou de façon permanente ~ на временной, разовой, регулярной или постоянной основѣ
 tous le jours
 tout à l'heure ~ и тутъ, только что
 tout à l’heure ~ just now
@@ -1568,6 +1581,7 @@ une énième fois ~ въ сотый разъ
 à peut-être une minute d’intervalle
 à plus tard ~ на болѣе позднее время
 à plusieurs reprises
+à présent ~ at present
 à temps | à l'heure ~ своевременно | вовремя
 à tout moment ~ at any time
 être parti pour durer ~ всерьезъ и надолго
@@ -1576,6 +1590,7 @@ une énième fois ~ въ сотый разъ
 Comment ça a pu arriver ?
 Qu'est-ce qui est arrivé ?
 Qu'est-ce qui se passe ? | Qu'est-ce qui s'est passé ?
+Que se serait-il passé ? ~ What would have happened?
 Vous est-il déjà arrivé de faire qqch. ?
 avoir lieu
 des événements sensationnels survenus deux jours plus tard au même endroit
