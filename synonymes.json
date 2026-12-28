@@ -26,6 +26,17 @@
     "<-> déplacé",
     "<-> malvenu"
   ],
+  "collide": [
+    "affronter qqch.",
+    "faire face à qqch.",
+    "se heurter à qqch.",
+    "être confronté à qqch."
+  ],
+  "confine": [
+    "se borner à qqch.",
+    "se cantonner dans",
+    "se ramener à qqch."
+  ],
   "cranky": [
     "farfelu",
     "hurluberlu",
@@ -152,6 +163,7 @@
     "exécuter qqch.",
     "mettre en œuvre qqch.",
     "opérer qqch.",
+    "procéder à qqch.",
     "réaliser qqch."
   ],
   "implicit": [

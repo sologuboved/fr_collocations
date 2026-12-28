@@ -48,11 +48,9 @@ renoncer à faire qqch. ~ отказаться отъ намѣренія
 renoncer à qqch. ~ отказаться отъ чего-либо
 s'aviser de qqch. / de faire qqch. ~ додуматься [въ томъ числѣ ирон.]
 s'en prendre à qqn. ~ срываться на кого-нибудь
-se borner à qqch. | se ramener à qqch. ~ ограничиться чѣмъ-нибудь | сводиться къ чему-нибудь
 se conclure avec qqch.
 se donner à voir comme ~ показывать себя как
 se fonder sur qqch.
-se heurter à une nouvelle difficulté
 se passer de qqch. / ne pas pouvoir s'en passer.
 se refuser de faire qqch.
 se tenir à qqch. ~ to stick to something
@@ -65,7 +63,6 @@ y aller fort ~ перегибать палку
 être bien décidée à s'en occuper ~ твердо рѣшить этимъ заняться
 être bien placée pour faire qqch. ~ быть вправѣ
 être censé faire qqch.
-être confronté à qqch. | faire face à qqch. ~ столкнуться
 être contraint de faire qqch. ~ быть вынужденнымъ
 être en train de faire qqch.
 être forcé de faire qqch. ~ have to
@@ -310,6 +307,7 @@ CONSIDÉRATIONS
 (en) avoir / prendre conscience
 (se) tenir au courant
 compte tenu de qqch. ~ учитывая
+en toute sûreté ~ съ полной увѣренностью
 envisager qqch. / de faire qqch. ~ to consider
 mettre qqn. au courant
 prendre en compte
@@ -513,9 +511,11 @@ traverser la France de bout en bout
 un petit village à 32 kilomètres à vol d’oiseau au nord-est de Besançon
 un peu partout ~ just about everywhere
 voir qqch. d’un peu plus près ~ a little more closely
+vu de près ~ при ближайшемъ рассмотреніи
 à deux pas de l'arrêt ~ въ двухъ шагахъ отъ остановки
 à haute altitude <-> à basse altitude
 à la radio • télé
+à mi-course ~ на полпути
 à notre retour ~ upon our return
 à quelques kilomètres de distance
 à toute | vive allure ~ на полной | большой скорости
@@ -592,6 +592,7 @@ en réalité | en vérité
 en secret | en coulisse
 en sécurité ~ въ безопасности
 en temps réel
+en un clin d’œil ~ въ мгновеніе ока
 en vain ~ напрасно
 en vrac
 en échange de
@@ -627,7 +628,10 @@ qqch. de secours ~ backup
 quel que soit qqch. ~ каковъ бы ни былъ
 quitte pour la peur ~ отдѣлавшись испугомъ
 rendez-vous à l'aveugle
+rester soustrait à qqch. ~ внѣ досягаемости для
+sains d’esprit ~ въ здравомъ умѣ
 sans fin ni cesse
+sans peine ~ безъ труда
 se mettre à faire qqch. ~ приняться за
 sous forme de qqch. ~ въ формѣ
 sous pretéxte que
@@ -689,6 +693,7 @@ Tout cela fait beaucoup de coïncidences.
 dans l'ensemble ~ въ цѣломъ
 du même type
 figurer parmi les plus importants du monde
+ne se distinguer en rien de ~ ничѣмъ не отличаться отъ
 pris(e/es) en particulier ~ taken individually
 qui est de mes amis ~ who is one of my friends
 une espèce de qqch. ~ своего рода
@@ -740,6 +745,7 @@ valider de façon ferme
 MISES
 , mettons, ~ положимъ,
 On pourrait s'y mettre à plusieurs.
+la mise hors circuit de ~ отключеніе
 mettre au clair ~ прояснить
 mettre au point ~ fine-tune
 mettre en avant | mettre en valeur ~ highlight
@@ -753,9 +759,11 @@ mettre en pratique
 mettre en péril
 mettre en relation ~ связывать между собой
 mettre en sourdine <-> en exergue | en relief ~ to downplay <-> to highlight
+mettre en évidence ~ выявлять
 mettre en œuvre
 mettre fin à ~ положить конецъ
 mettre les connaissances en commun
+mettre qqch. en route ~ пустить въ ходъ
 mettre qqch. à distance
 mettre qqn. au courant
 mettre qqn. en mesure de faire qqch. ~ to enable
@@ -878,6 +886,7 @@ Ce point de vue en vaut bien un autre. ~ This viewpoint is as valid as any other
 Cela ne veut pas dire que ~ Это не значитъ, что
 Cela va de soi. ~ That goes without saying.
 Cette observation ne manque pas d’intérêt ~ не лишено
+Cette question est absurde en soi. ~ This question is absurd in itself.
 Cette réserve faite, ~ Съ этой оговоркой,
 Comme dit plus haut
 Comme tu dis. ~ Именно такъ.
@@ -915,6 +924,7 @@ Mais que de [qqch.] faut-il supposer pour [faire qqch.] ! ~ But what a...!
 Non seulement ... mais encore (aussi)...
 Nous n’avons pas avancé d’un pas.
 Nous n’en sommes pas là. ~ До этого намъ еще далеко.
+N’est-il pas singulier que
 On dirait
 On dirait que ~ Похоже,
 On en était où ? ~ Гдѣ мы остановились?
@@ -1048,6 +1058,7 @@ Donc, on doit raisonnablement s'attendre à tout. ~ Разумно, такимъ
 Elle m'en veut. ~ She's mad at me.
 En quoi consiste [qqch.] ? ~ Въ чемъ заключается ...?
 Est-ce que tu t'intéresses à la musique ?
+Et l’on verra bien. ~ А тамъ видно будетъ.
 Fais-moi signe quand tu peux te libérer. ~ Let me know when you can get away.
 Françoise, la gouvernante, se dit que ces salauds de boches s’y connaissaient en construction.
 Heureux temps que le nôtre.
@@ -1093,6 +1104,7 @@ Les partisans de cette théorie tiennent le raisonnement suivant
 L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare ~ въ зависимости отъ
 Mais croyez-moi, s’ils savaient ce que l’on en a fait, ils ne seraient pas contents !
 Mais il manquait quelqu'un pour que la soirée soit vraiment parfaite. ~ But someone was missing for the night to truly be perfect.
+Mais l’intérêt s’est porté ailleurs : ~ Но интересъ смѣстился:
 Mais tu ne laisses rien passer, toi, pas vrai ?
 Mon plus beau souvenir reste à venir.
 Notre satisfaction était d’autant plus grande qu’à l’examen, les équations de Menzel se fondaient sur une supposition intenable. ~ по разсмотреніи несостоятельное предположеніе
@@ -1513,6 +1525,7 @@ jadis ~ нѣкогда, давнымъ-давно
 jusqu'à présent | jusqu'ici ~ so far
 jusque-là ~ until then
 jusque-là inexistant ~ nonexistent until then
+jusqu’alors ~ до того момента
 la première fois que qqn. avait fait qqch.
 la semaine derniere <-> la semaine précédente / avant
 le mois dernier <-> le mois précédent / avant
@@ -1545,6 +1558,7 @@ pendant ce temps ~ въ это время
 pendant l'année
 pendant que | comme | alors que
 pendant qu’il en est temps ~ пока еще есть время
+peu de temps après ~ вскорѣ после этого
 plus maintenant ~ not anymore
 plus que jamais
 pour l'instant | pour le moment
@@ -1569,7 +1583,7 @@ une énième fois ~ въ сотый разъ
 Ça tombe bien / mal ~ good / bad timing
 à chaque fois
 à jamais ~ навсегда
-à l'avance ~ заранѣе
+à l'avance | d'avance | en avance ~ заранѣе
 à l'heure qu'il est,
 à l'époque ~ back then
 à la longue ~ in the long run

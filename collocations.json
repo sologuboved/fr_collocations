@@ -197,10 +197,6 @@
       "trad": "срываться на кого-нибудь"
     },
     {
-      "mot": "se borner à qqch. | se ramener à qqch.",
-      "trad": "ограничиться чѣмъ-нибудь | сводиться къ чему-нибудь"
-    },
-    {
       "mot": "se conclure avec qqch.",
       "trad": null
     },
@@ -210,10 +206,6 @@
     },
     {
       "mot": "se fonder sur qqch.",
-      "trad": null
-    },
-    {
-      "mot": "se heurter à une nouvelle difficulté",
       "trad": null
     },
     {
@@ -263,10 +255,6 @@
     {
       "mot": "être censé faire qqch.",
       "trad": null
-    },
-    {
-      "mot": "être confronté à qqch. | faire face à qqch.",
-      "trad": "столкнуться"
     },
     {
       "mot": "être contraint de faire qqch.",
@@ -1203,6 +1191,10 @@
       "trad": "учитывая"
     },
     {
+      "mot": "en toute sûreté",
+      "trad": "съ полной увѣренностью"
+    },
+    {
       "mot": "envisager qqch. / de faire qqch.",
       "trad": "to consider"
     },
@@ -1921,6 +1913,10 @@
       "trad": "a little more closely"
     },
     {
+      "mot": "vu de près",
+      "trad": "при ближайшемъ рассмотреніи"
+    },
+    {
       "mot": "à deux pas de l'arrêt",
       "trad": "въ двухъ шагахъ отъ остановки"
     },
@@ -1931,6 +1927,10 @@
     {
       "mot": "à la radio • télé",
       "trad": null
+    },
+    {
+      "mot": "à mi-course",
+      "trad": "на полпути"
     },
     {
       "mot": "à notre retour",
@@ -2231,6 +2231,10 @@
       "trad": null
     },
     {
+      "mot": "en un clin d’œil",
+      "trad": "въ мгновеніе ока"
+    },
+    {
       "mot": "en vain",
       "trad": "напрасно"
     },
@@ -2371,8 +2375,20 @@
       "trad": null
     },
     {
+      "mot": "rester soustrait à qqch.",
+      "trad": "внѣ досягаемости для"
+    },
+    {
+      "mot": "sains d’esprit",
+      "trad": "въ здравомъ умѣ"
+    },
+    {
       "mot": "sans fin ni cesse",
       "trad": null
+    },
+    {
+      "mot": "sans peine",
+      "trad": "безъ труда"
     },
     {
       "mot": "se mettre à faire qqch.",
@@ -2613,6 +2629,10 @@
       "trad": null
     },
     {
+      "mot": "ne se distinguer en rien de",
+      "trad": "ничѣмъ не отличаться отъ"
+    },
+    {
       "mot": "pris(e/es) en particulier",
       "trad": "taken individually"
     },
@@ -2793,6 +2813,10 @@
       "trad": null
     },
     {
+      "mot": "la mise hors circuit de",
+      "trad": "отключеніе"
+    },
+    {
       "mot": "mettre au clair",
       "trad": "прояснить"
     },
@@ -2845,6 +2869,10 @@
       "trad": "to downplay <-> to highlight"
     },
     {
+      "mot": "mettre en évidence",
+      "trad": "выявлять"
+    },
+    {
       "mot": "mettre en œuvre",
       "trad": null
     },
@@ -2855,6 +2883,10 @@
     {
       "mot": "mettre les connaissances en commun",
       "trad": null
+    },
+    {
+      "mot": "mettre qqch. en route",
+      "trad": "пустить въ ходъ"
     },
     {
       "mot": "mettre qqch. à distance",
@@ -3315,6 +3347,10 @@
       "trad": "не лишено"
     },
     {
+      "mot": "Cette question est absurde en soi.",
+      "trad": "This question is absurd in itself."
+    },
+    {
       "mot": "Cette réserve faite,",
       "trad": "Съ этой оговоркой,"
     },
@@ -3461,6 +3497,10 @@
     {
       "mot": "Nous n’en sommes pas là.",
       "trad": "До этого намъ еще далеко."
+    },
+    {
+      "mot": "N’est-il pas singulier que",
+      "trad": null
     },
     {
       "mot": "On dirait",
@@ -3989,6 +4029,10 @@
       "trad": null
     },
     {
+      "mot": "Et l’on verra bien.",
+      "trad": "А тамъ видно будетъ."
+    },
+    {
       "mot": "Fais-moi signe quand tu peux te libérer.",
       "trad": "Let me know when you can get away."
     },
@@ -4167,6 +4211,10 @@
     {
       "mot": "Mais il manquait quelqu'un pour que la soirée soit vraiment parfaite.",
       "trad": "But someone was missing for the night to truly be perfect."
+    },
+    {
+      "mot": "Mais l’intérêt s’est porté ailleurs :",
+      "trad": "Но интересъ смѣстился:"
     },
     {
       "mot": "Mais tu ne laisses rien passer, toi, pas vrai ?",
@@ -5783,6 +5831,10 @@
       "trad": "nonexistent until then"
     },
     {
+      "mot": "jusqu’alors",
+      "trad": "до того момента"
+    },
+    {
       "mot": "la première fois que qqn. avait fait qqch.",
       "trad": null
     },
@@ -5841,6 +5893,10 @@
     {
       "mot": "pendant qu’il en est temps",
       "trad": "пока еще есть время"
+    },
+    {
+      "mot": "peu de temps après",
+      "trad": "вскорѣ после этого"
     },
     {
       "mot": "plus maintenant",
@@ -5939,7 +5995,7 @@
       "trad": "навсегда"
     },
     {
-      "mot": "à l'avance",
+      "mot": "à l'avance | d'avance | en avance",
       "trad": "заранѣе"
     },
     {
