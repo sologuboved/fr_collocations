@@ -137,6 +137,10 @@
       "trad": "couldn't care less"
     },
     {
+      "mot": "ne pas avoir à faire qqch.",
+      "trad": "not have to"
+    },
+    {
       "mot": "ne pas pouvoir se résoudre à faire qqch. / à ce que",
       "trad": null
     },
@@ -473,6 +477,10 @@
     {
       "mot": "immanquablement",
       "trad": "неизбежно, безошибочно"
+    },
+    {
+      "mot": "impunément",
+      "trad": "безнаказанно"
     },
     {
       "mot": "incontestablement",
@@ -1339,6 +1347,10 @@
       "trad": "media buzz"
     },
     {
+      "mot": "à coup sûr",
+      "trad": "навѣрняка"
+    },
+    {
       "mot": "à coup(s) de",
       "trad": "при помощи"
     },
@@ -1717,6 +1729,10 @@
     {
       "mot": "ni même qqn.",
       "trad": "ни даже такой-то"
+    },
+    {
+      "mot": "plus personne",
+      "trad": "больше никто"
     },
     {
       "mot": "pour autant",
@@ -2253,6 +2269,10 @@
     {
       "mot": "en temps réel",
       "trad": null
+    },
+    {
+      "mot": "en toute sécurité",
+      "trad": "in complete safety"
     },
     {
       "mot": "en un clin d’œil",
@@ -2845,6 +2865,10 @@
       "trad": "прояснить"
     },
     {
+      "mot": "mettre au pas",
+      "trad": "bring to heel"
+    },
+    {
       "mot": "mettre au point",
       "trad": "fine-tune"
     },
@@ -2867,6 +2891,10 @@
     {
       "mot": "mettre en lumière",
       "trad": "highlight"
+    },
+    {
+      "mot": "mettre en ordre",
+      "trad": "навести порядокъ"
     },
     {
       "mot": "mettre en pause",
@@ -3169,6 +3197,10 @@
     {
       "mot": "à l'inverse (de)",
       "trad": null
+    },
+    {
+      "mot": "à rebours",
+      "trad": "наоборотъ, задомъ напередъ"
     }
   ],
   "par": [
@@ -3809,6 +3841,10 @@
     {
       "mot": "pour ma part | en ce qui me concerne",
       "trad": "as for me"
+    },
+    {
+      "mot": "pour ne pas dire",
+      "trad": "чтобы не сказать"
     },
     {
       "mot": "pour être plus précise",
@@ -4825,6 +4861,10 @@
     {
       "mot": "faute d'entretien",
       "trad": "по недостатку ухода"
+    },
+    {
+      "mot": "laisser de côté les hypothèses relatives à la genèse des instincts",
+      "trad": "оставить въ сторонѣ"
     },
     {
       "mot": "lié à qqch.",

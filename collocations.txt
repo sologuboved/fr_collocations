@@ -33,6 +33,7 @@ forcer qqn. à faire qqch. | pousser qqn. à faire qqch. ~ drive smb. to do sth.
 ignorer n’avoir pas fait qqch. ~ be unaware of having failed to do something
 me / te / la traiter d'égoïste ~ называть эгоистомъ
 n'en avoir que faire ~ couldn't care less
+ne pas avoir à faire qqch. ~ not have to
 ne pas pouvoir se résoudre à faire qqch. / à ce que
 ne s'en laisser pas compter. ~ не давать себя въ обиду
 ne se douter pas que ~ не подозрѣвать
@@ -119,6 +120,7 @@ grammaticalement
 gratuitement ~ безплатно
 grossièrement ~ roughly
 immanquablement ~ неизбежно, безошибочно
+impunément ~ безнаказанно
 incontestablement ~ несомнѣнно, безспорно
 indépendamment
 infiniment ~ безконечно
@@ -347,6 +349,7 @@ tout à coup | tout d'un coup ~ внезапно
 un contrecoup de ~ отдача, послѣдствія,отголосокъ, отвѣтная реакція
 un coup de pouce ~ поддержка
 un coup médiatique ~ media buzz
+à coup sûr ~ навѣрняка
 à coup(s) de ~ при помощи
 à tous les coups ~ every time
 
@@ -445,6 +448,7 @@ en lui-même ~ само по себѣ
 et ainsi de suite ~ and so on
 les accepter tels qu'ils sont ~ accept them as they are
 ni même qqn. ~ ни даже такой-то
+plus personne ~ больше никто
 pour autant ~ however
 pour autant que je me souvienne | puisse en juger | pour autant que je sache, ~ as far as I remember / can judge / know
 puis, peu à peu
@@ -598,6 +602,7 @@ en réalité | en vérité
 en secret | en coulisse
 en sécurité ~ въ безопасности
 en temps réel
+en toute sécurité ~ in complete safety
 en un clin d’œil ~ въ мгновеніе ока
 en vain ~ напрасно
 en vrac
@@ -753,12 +758,14 @@ MISES
 On pourrait s'y mettre à plusieurs.
 la mise hors circuit de ~ отключеніе
 mettre au clair ~ прояснить
+mettre au pas ~ bring to heel
 mettre au point ~ fine-tune
 mettre en avant | mettre en valeur ~ highlight
 mettre en cause ~ ставить под сомнение
 mettre en gage / au clou ~ сдать въ ломбардъ
 mettre en jeu ~ пустить въ ходъ
 mettre en lumière ~ highlight
+mettre en ordre ~ навести порядокъ
 mettre en pause
 mettre en place ~ настраивать, размѣщать
 mettre en pratique
@@ -839,6 +846,7 @@ par contre
 sans quoi ~ иначе, въ противномъ случаѣ
 vice versa
 à l'inverse (de)
+à rebours ~ наоборотъ, задомъ напередъ
 
 PAR
 agir par intérêt ~ изъ корыстныхъ побужденій
@@ -1002,6 +1010,7 @@ pour autant que je puisse en juger
 pour employer un mot galvaudé / usé, mais pertinent
 pour le moins ~ мягко говоря, по меньшей мѣрѣ
 pour ma part | en ce qui me concerne ~ as for me
+pour ne pas dire ~ чтобы не сказать
 pour être plus précise
 pouvoir être tenue pour une présomption
 qqch. ne se dit pas en français / qqch. est dit vieilli
@@ -1034,7 +1043,7 @@ vu que ça approche ~ учитывая, что уже скоро
 à première vue,
 à proprement parler | au sens propre / figuré
 à proprement parler | proprement dit(e)
-à vrai dire ~ по правдѣ говоря
+à vrai dire | à dire vrai ~ по правдѣ говоря
 
 PHRASES
 (Il) faut ce qu'il faut ~ надо - значитъ надо
@@ -1262,6 +1271,7 @@ en tant que qqn. ~ as a
 envers qqn.
 face à ~ по отношенію къ
 faute d'entretien ~ по недостатку ухода
+laisser de côté les hypothèses relatives à la genèse des instincts ~ оставить въ сторонѣ
 lié à qqch. ~ связанный съ
 n'y faire exception ~ не исключеніе
 outre qqch./qqn. ~ помимо
