@@ -208,6 +208,10 @@
     "verbe": "prendre garde"
   },
   {
+    "préposition": "de (торопить)",
+    "verbe": "presser"
+  },
+  {
     "préposition": "de",
     "verbe": "profiter"
   },
@@ -297,6 +301,10 @@
   },
   {
     "préposition": "de",
+    "verbe": "s'empresser"
+  },
+  {
+    "préposition": "de",
     "verbe": "s'ennuyer"
   },
   {
@@ -317,7 +325,7 @@
   },
   {
     "préposition": "de",
-    "verbe": "se dépécher"
+    "verbe": "se dépêcher"
   },
   {
     "préposition": "à",
@@ -330,6 +338,10 @@
   {
     "préposition": "de",
     "verbe": "se garer"
+  },
+  {
+    "préposition": "de",
+    "verbe": "se hâter"
   },
   {
     "préposition": "à",
