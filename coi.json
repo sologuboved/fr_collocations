@@ -281,7 +281,15 @@
   },
   {
     "préposition": "à",
+    "verbe": "s'appliquer"
+  },
+  {
+    "préposition": "à",
     "verbe": "s'attendre"
+  },
+  {
+    "préposition": "de",
+    "verbe": "s'efforcer"
   },
   {
     "préposition": "de",
@@ -289,11 +297,11 @@
   },
   {
     "préposition": "à",
-    "verbe": "s’obstiner"
+    "verbe": "s'intéresser"
   },
   {
     "préposition": "à",
-    "verbe": "s'intéresser"
+    "verbe": "s’obstiner"
   },
   {
     "préposition": "de",
@@ -366,6 +374,14 @@
   {
     "préposition": "On tient à lui",
     "verbe": "tenir"
+  },
+  {
+    "préposition": "de",
+    "verbe": "tenter"
+  },
+  {
+    "préposition": "de",
+    "verbe": "triompher"
   },
   {
     "préposition": "à",
