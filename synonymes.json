@@ -26,6 +26,17 @@
     "<-> déplacé",
     "<-> malvenu"
   ],
+  "avoid": [
+    "(s')esquiver qqch.",
+    "(s')échapper à",
+    "s'enfuir",
+    "s'écarter de",
+    "se dérober à",
+    "se garer de",
+    "se soustraire à",
+    "éluder qqch.",
+    "éviter qqch."
+  ],
   "basic": [
     "basal",
     "basique",
