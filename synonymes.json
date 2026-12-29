@@ -74,6 +74,12 @@
     "hurluberlu",
     "loufoque"
   ],
+  "cunning": [
+    "artificieux",
+    "astucieux",
+    "insidieux",
+    "rusé"
+  ],
   "damage": [
     "l'effondrement",
     "la destruction",
@@ -250,6 +256,11 @@
     "se renseigner",
     "étudier"
   ],
+  "list": [
+    "dresser une liste",
+    "recenser",
+    "énumérer"
+  ],
   "miss an opportunity": [
     "laisser passer une occasion",
     "manquer une occasion",
@@ -290,6 +301,7 @@
   ],
   "provide": [
     "doter de",
+    "déchu de",
     "munir de",
     "pourvoir de",
     "fournir de",
