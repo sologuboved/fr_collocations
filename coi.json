@@ -293,6 +293,10 @@
   },
   {
     "préposition": "de",
+    "verbe": "s'indigner"
+  },
+  {
+    "préposition": "de",
     "verbe": "s'ennuyer"
   },
   {
@@ -301,7 +305,7 @@
   },
   {
     "préposition": "à",
-    "verbe": "s’obstiner"
+    "verbe": "s'obstiner"
   },
   {
     "préposition": "de",
@@ -309,11 +313,23 @@
   },
   {
     "préposition": "de",
+    "verbe": "s'écarter"
+  },
+  {
+    "préposition": "de",
     "verbe": "se dépécher"
+  },
+  {
+    "préposition": "à",
+    "verbe": "se dérober"
   },
   {
     "préposition": "On se fie à lui",
     "verbe": "se fier"
+  },
+  {
+    "préposition": "de",
+    "verbe": "se garer"
   },
   {
     "préposition": "à",
@@ -338,6 +354,10 @@
   {
     "préposition": "de",
     "verbe": "se servir"
+  },
+  {
+    "préposition": "à",
+    "verbe": "se soustraire"
   },
   {
     "préposition": "de",
