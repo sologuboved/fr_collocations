@@ -269,6 +269,10 @@
       "trad": "have to"
     },
     {
+      "mot": "être seul(e) à faire qqch.",
+      "trad": "be the only one who"
+    },
+    {
       "mot": "être sur le point | en passe de faire qqch.",
       "trad": null
     },
@@ -475,6 +479,10 @@
       "trad": "несомнѣнно, безспорно"
     },
     {
+      "mot": "indépendamment",
+      "trad": null
+    },
+    {
       "mot": "infiniment",
       "trad": "безконечно"
     },
@@ -553,6 +561,10 @@
     {
       "mot": "paisiblement",
       "trad": null
+    },
+    {
+      "mot": "patiemment",
+      "trad": "patiently"
     },
     {
       "mot": "pleinement",
@@ -769,6 +781,10 @@
     {
       "mot": "en cas de besoin",
       "trad": "въ случаѣ необходимости"
+    },
+    {
+      "mot": "en l'occurrence",
+      "trad": "in this specific instance, as it happens, as a matter of fact"
     },
     {
       "mot": "en tout cas",
@@ -1163,6 +1179,10 @@
     {
       "mot": "sauf si | excepté si | hormis celui de",
       "trad": null
+    },
+    {
+      "mot": "si et seulement si",
+      "trad": "iff"
     },
     {
       "mot": "si l’occasion lui en est donnée",
@@ -1969,6 +1989,10 @@
     {
       "mot": "Franchement, t’abuses ! | C’est abusé !",
       "trad": "Ты перегибаешь палку! | Это переборъ."
+    },
+    {
+      "mot": "Mlle Untel",
+      "trad": "мадемуазель такая-то"
     },
     {
       "mot": "[créer] de toutes pièces",
@@ -3415,6 +3439,10 @@
       "trad": null
     },
     {
+      "mot": "Et pour tout dire,",
+      "trad": "And to tell the whole truth,"
+    },
+    {
       "mot": "Il me paraît que cela explique...",
       "trad": null
     },
@@ -3721,6 +3749,10 @@
     {
       "mot": "et tout simplement",
       "trad": "и просто"
+    },
+    {
+      "mot": "j’ai beau dire ?",
+      "trad": "что ни говори"
     },
     {
       "mot": "laisser qqch. de côté",
@@ -4621,6 +4653,10 @@
       "trad": null
     },
     {
+      "mot": "vingt fois supérieur",
+      "trad": "twenty times superior"
+    },
+    {
       "mot": "à ce point",
       "trad": "до такой степени"
     },
@@ -4905,6 +4941,10 @@
     {
       "mot": "à respectivement 16, 13 et 3 kilomètres de distance",
       "trad": null
+    },
+    {
+      "mot": "à sa mesure",
+      "trad": "сообразно съ"
     },
     {
       "mot": "à ses yeux",
@@ -5775,6 +5815,10 @@
       "trad": null
     },
     {
+      "mot": "en d’autres temps",
+      "trad": "въ иныя времена"
+    },
+    {
       "mot": "en milieu d'après-midi",
       "trad": null
     },
@@ -5823,6 +5867,10 @@
       "trad": "нѣкогда, давнымъ-давно"
     },
     {
+      "mot": "jusqu'alors",
+      "trad": "до того момента"
+    },
+    {
       "mot": "jusqu'à présent | jusqu'ici",
       "trad": "so far"
     },
@@ -5833,10 +5881,6 @@
     {
       "mot": "jusque-là inexistant",
       "trad": "nonexistent until then"
-    },
-    {
-      "mot": "jusqu’alors",
-      "trad": "до того момента"
     },
     {
       "mot": "la première fois que qqn. avait fait qqch.",

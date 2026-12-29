@@ -66,6 +66,7 @@ y aller fort ~ перегибать палку
 être contraint de faire qqch. ~ быть вынужденнымъ
 être en train de faire qqch.
 être forcé de faire qqch. ~ have to
+être seul(e) à faire qqch. ~ be the only one who
 être sur le point | en passe de faire qqch.
 être taxé de légèreté ~ получить упрекъ въ
 
@@ -119,6 +120,7 @@ gratuitement ~ безплатно
 grossièrement ~ roughly
 immanquablement ~ неизбежно, безошибочно
 incontestablement ~ несомнѣнно, безспорно
+indépendamment
 infiniment ~ безконечно
 inlassablement ~ tirelessly
 intensément
@@ -139,6 +141,7 @@ notoirement ~ notoriously
 ordinairement
 outre mesure ~ ~ excessivement
 paisiblement
+patiemment ~ patiently
 pleinement ~ полностью
 pratiquement
 prioritairement ~ преимущественно
@@ -196,6 +199,7 @@ dans des cas de
 dans la majorité des cas
 dans le meilleur des cas ~ въ лучшемъ случаѣ
 en cas de besoin ~ въ случаѣ необходимости
+en l'occurrence ~ in this specific instance, as it happens, as a matter of fact
 en tout cas
 il n'en était pas ainsi ~ that was not the case
 le cas échéant ~ if applicable
@@ -299,6 +303,7 @@ Mon accord dépend de / implique
 pour peu que la patience ne lui manque pas ~ при условіи, что ему / ей хватитъ терпѣнія
 pourvu que ce soit ~ только бы (aussi ~ à condition que, provided)
 sauf si | excepté si | hormis celui de
+si et seulement si ~ iff
 si l’occasion lui en est donnée ~ если представится случай (это сдѣлать)
 à condition de / que
 à moins de / que
@@ -527,6 +532,7 @@ FIGÉ
 Bon débarras. ~ Good riddance.
 C’était chose facile :
 Franchement, t’abuses ! | C’est abusé ! ~ Ты перегибаешь палку! | Это переборъ.
+Mlle Untel ~ мадемуазель такая-то
 [créer] de toutes pièces ~ from scratch
 [ne pas changer] grand-chose
 allant de soi ~ being self-evident
@@ -758,12 +764,13 @@ mettre en place ~ настраивать, размѣщать
 mettre en pratique
 mettre en péril
 mettre en relation ~ связывать между собой
+mettre en route ~ пустить въ ходъ
 mettre en sourdine <-> en exergue | en relief ~ to downplay <-> to highlight
+mettre en train ~ set in motion
 mettre en évidence ~ выявлять
 mettre en œuvre
 mettre fin à ~ положить конецъ
 mettre les connaissances en commun
-mettre qqch. en route ~ пустить въ ходъ
 mettre qqch. à distance
 mettre qqn. au courant
 mettre qqn. en mesure de faire qqch. ~ to enable
@@ -902,6 +909,7 @@ Enfin | Pour finir | En conclusion | Bref,
 Enfin, pire de tout,
 Et le pompon, c'est que...
 Et nul doute que
+Et pour tout dire, ~ And to tell the whole truth,
 Il me paraît que cela explique...
 Il me semble que...
 Il n'en reste pas moins que ~ Фактъ остается фактомъ, что
@@ -979,6 +987,7 @@ en résumé ~ короче говоря
 en une phrase
 et plus proche qu’on ne pourrait croire de qqch. ~ чѣмъ можно было бы думать
 et tout simplement ~ и просто
+j’ai beau dire ? ~ что ни говори
 laisser qqch. de côté
 les explications prétendues naturelles ~ якобы естественныя наблюденія
 mazette ~ ухъ ты
@@ -1208,6 +1217,7 @@ un par un ~ одинъ за другимъ
 un sur deux ~ каждый второй
 un tant soit peu ~ ~peu
 une fois de plus
+vingt fois supérieur ~ twenty times superior
 à ce point ~ до такой степени
 à moitié ~ наполовину
 à peu de chose près ~ практически, въ той или иной степени
@@ -1281,6 +1291,7 @@ vu que ~ given that
 à mes frais | à mon détriment
 à mon égard ~ по отношенію ко мнѣ
 à respectivement 16, 13 et 3 kilomètres de distance
+à sa mesure ~ сообразно съ
 à ses yeux
 à tous égards | en tous points ~ in all respects
 
@@ -1503,13 +1514,14 @@ depuis tout ce temps-là ~ all this time
 du jour au lendemain ~ overnight
 durant l'enfance
 dès le départ ~ from the very start
-dès lors ~ since then
+dès lors ~ съ тѣхъ поръ
 dès que possible ~ ASAP
 dès que qqn. fait qqch. ~ какъ только
 désormais ~ from now on
 en 2026
 en août · au mois d'août prochain
 en ce moment
+en d’autres temps ~ въ иныя времена
 en milieu d'après-midi
 en même temps
 en permanence
@@ -1522,10 +1534,10 @@ et. ce jour-là,
 il y a pile un siècle ~ ровно 100 лет назад
 irrégulièrement
 jadis ~ нѣкогда, давнымъ-давно
+jusqu'alors ~ до того момента
 jusqu'à présent | jusqu'ici ~ so far
 jusque-là ~ until then
 jusque-là inexistant ~ nonexistent until then
-jusqu’alors ~ до того момента
 la première fois que qqn. avait fait qqch.
 la semaine derniere <-> la semaine précédente / avant
 le mois dernier <-> le mois précédent / avant
