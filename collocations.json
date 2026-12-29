@@ -2865,8 +2865,16 @@
       "trad": "связывать между собой"
     },
     {
+      "mot": "mettre en route",
+      "trad": "пустить въ ходъ"
+    },
+    {
       "mot": "mettre en sourdine <-> en exergue | en relief",
       "trad": "to downplay <-> to highlight"
+    },
+    {
+      "mot": "mettre en train",
+      "trad": "set in motion"
     },
     {
       "mot": "mettre en évidence",
@@ -2883,10 +2891,6 @@
     {
       "mot": "mettre les connaissances en commun",
       "trad": null
-    },
-    {
-      "mot": "mettre qqch. en route",
-      "trad": "пустить въ ходъ"
     },
     {
       "mot": "mettre qqch. à distance",
@@ -5744,7 +5748,7 @@
     },
     {
       "mot": "dès lors",
-      "trad": "since then"
+      "trad": "съ тѣхъ поръ"
     },
     {
       "mot": "dès que possible",

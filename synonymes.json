@@ -26,6 +26,15 @@
     "<-> déplacé",
     "<-> malvenu"
   ],
+  "begin": [
+    "amorcer qqch.",
+    "commencer à",
+    "entreprendre qqch.",
+    "initier qqch.",
+    "instaurer qqch.",
+    "lancer qqch.",
+    "établir qqch."
+  ],
   "collide": [
     "affronter qqch.",
     "faire face à qqch.",
@@ -269,6 +278,18 @@
     "aléatoire",
     "fortuit"
   ],
+  "recover": [
+    "guérir (une guérison)",
+    "recouvrer (un recouvrement)",
+    "remonter",
+    "remédier à (un remède)",
+    "récupérer (une récupération)",
+    "se redresser (un redressement)",
+    "se remmettre",
+    "se reprendre (une reprise)",
+    "se rétablir (un rétablissement)",
+    "un relèvement [de l'économie]"
+  ],
   "remarkable": [
     "marquant",
     "notable",
@@ -276,7 +297,7 @@
     "remarquable",
     "singulier"
   ],
-  "refute":  [
+  "refute": [
     "démentir",
     "nier",
     "réfuter"
