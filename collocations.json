@@ -221,20 +221,8 @@
       "trad": null
     },
     {
-      "mot": "se tenir à qqch.",
-      "trad": "to stick to something"
-    },
-    {
       "mot": "tendre vers qqch. | se diriger plutôt vers",
       "trad": "склоняться къ"
-    },
-    {
-      "mot": "tenir à qqn.",
-      "trad": "care about someone"
-    },
-    {
-      "mot": "tenu pour [adjectif]",
-      "trad": "be considered"
     },
     {
       "mot": "tout ce que nous n’aurions pas manqué de faire à leur place",
@@ -1704,7 +1692,7 @@
     },
     {
       "mot": "de même",
-      "trad": "аналогичнымъ образомъ"
+      "trad": "likewise"
     },
     {
       "mot": "du moins",
@@ -3851,10 +3839,6 @@
       "trad": null
     },
     {
-      "mot": "pouvoir être tenue pour une présomption",
-      "trad": null
-    },
-    {
       "mot": "qqch. ne se dit pas en français / qqch. est dit vieilli",
       "trad": null
     },
@@ -3929,10 +3913,6 @@
     {
       "mot": "Ça qui me frappe...",
       "trad": "Вотъ что мнѣ бросается въ глаза"
-    },
-    {
-      "mot": "Ça se tient.",
-      "trad": "It makes sense."
     },
     {
       "mot": "Ça y est !",
@@ -4267,10 +4247,6 @@
     {
       "mot": "Les gendarmes sont optimistes en prêtant de tels engins à l’armée.",
       "trad": "приписывать"
-    },
-    {
-      "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
-      "trad": null
     },
     {
       "mot": "L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare",
@@ -4921,10 +4897,6 @@
     {
       "mot": "tandis que",
       "trad": "whereas"
-    },
-    {
-      "mot": "tenir du miracle",
-      "trad": "сродни чуду"
     },
     {
       "mot": "tout ce qui touche à qqch.",
@@ -6145,6 +6117,60 @@
     {
       "mot": "être parti pour durer",
       "trad": "всерьезъ и надолго"
+    }
+  ],
+  "tenues": [
+    {
+      "mot": "tenir du miracle",
+      "trad": "сродни чуду"
+    },
+    {
+      "mot": "se tenir à qqch.",
+      "trad": "to stick to something"
+    },
+    {
+      "mot": "tenir à qqn.",
+      "trad": "care about someone"
+    },
+    {
+      "mot": "(se) tenir au courant",
+      "trad": null
+    },
+    {
+      "mot": "compte tenu de qqch.",
+      "trad": "учитывая"
+    },
+    {
+      "mot": "tenir compte de qqch.",
+      "trad": "to take something into account"
+    },
+    {
+      "mot": "tenir pour acquis",
+      "trad": "accept as a given"
+    },
+    {
+      "mot": "tenir pour nul",
+      "trad": "dismiss"
+    },
+    {
+      "mot": "tenu pour [adjectif]",
+      "trad": "be considered"
+    },
+    {
+      "mot": "Ça se tient.",
+      "trad": "It makes sense."
+    },
+    {
+      "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
+      "trad": null
+    },
+    {
+      "mot": "à quel point j'y tiens",
+      "trad": "насколько мнѣ это дорого"
+    },
+    {
+      "mot": "Qu'à cela ne tienne !",
+      "trad": "Peu importe !, ça ne fait rien, ну и пусть"
     }
   ],
   "événements": [
