@@ -2,8 +2,8 @@
   "absurd": [
     "aberrant",
     "absurde",
-    "dingue",
     "dérisoire",
+    "dingue",
     "extravagant",
     "ridicule",
     "saugrenu",
@@ -27,15 +27,15 @@
     "bien placé"
   ],
   "avoid": [
-    "(s')esquiver qqch.",
     "(s')échapper à",
-    "s'enfuir",
+    "(s')esquiver qqch.",
+    "éluder qqch.",
+    "éviter qqch.",
     "s'écarter de",
+    "s'enfuir",
     "se dérober à",
     "se garer de",
-    "se soustraire à",
-    "éluder qqch.",
-    "éviter qqch."
+    "se soustraire à"
   ],
   "basic": [
     "basal",
@@ -53,16 +53,16 @@
     "amorcer qqch.",
     "commencer à",
     "entreprendre qqch.",
+    "établir qqch.",
     "initier qqch.",
     "instaurer qqch.",
-    "lancer qqch.",
-    "établir qqch."
+    "lancer qqch."
   ],
   "collide": [
     "affronter qqch.",
+    "être confronté à qqch.",
     "faire face à qqch.",
-    "se heurter à qqch.",
-    "être confronté à qqch."
+    "se heurter à qqch."
   ],
   "confine": [
     "se borner à qqch.",
@@ -82,16 +82,16 @@
   ],
   "damage": [
     "l'effondrement",
-    "la destruction",
     "la déchéance",
     "la dégradation",
+    "la destruction",
     "la détérioration",
     "la dévastation",
     "la nuisance",
     "la ruine",
-    "le dommage",
     "le déclin",
     "le dégât",
+    "le dommage",
     "le ravage",
     "un méfait"
   ],
@@ -99,21 +99,21 @@
     "(s')amenuiser",
     "baisser",
     "chuter",
-    "diminuer",
     "décroître",
+    "diminuer",
     "réduire"
   ],
   "delete": [
     "abolir",
-    "annuler",
     "anéantir",
+    "annuler",
     "détruire",
     "effacer",
-    "enlever",
-    "estomper",
-    "supprimer",
     "éliminer",
-    "éradiquer"
+    "enlever",
+    "éradiquer",
+    "estomper",
+    "supprimer"
   ],
   "disadvantages": [
     "un atout <-> défaut",
@@ -125,31 +125,31 @@
   ],
   "distribute": [
     "colporter",
+    "déployer",
     "diffuser",
     "dispenser",
     "distribuer",
     "diviser",
-    "déployer",
+    "émettre",
     "partager",
     "propager",
     "ramifier",
     "répandre",
-    "répartir",
-    "émettre"
+    "répartir"
   ],
   "ephemeral": [
+    "éphémère",
     "fugace",
     "fugitif",
     "passager",
-    "transitoire",
-    "éphémère"
+    "transitoire"
   ],
   "extent": [
     "un créateur de la taille de Wagner",
     "une ampleur",
+    "une échelle",
     "une envergure",
-    "une taille",
-    "une échelle"
+    "une taille"
   ],
   "fearless": [
     "audacieux",
@@ -164,13 +164,13 @@
     "déconcerté",
     "décontenancé",
     "dérouté",
+    "étonné",
+    "étourdi",
     "frappé",
     "perplexe",
     "perturbé",
     "sidéré",
-    "stupéfié",
-    "étonné",
-    "étourdi"
+    "stupéfié"
   ],
   "gap": [
     "un décalage",
@@ -197,10 +197,10 @@
     "Ce truc touche à la psychologie."
   ],
   "hurry": [
+    "être pressé | se presser de",
     "s'empresser de",
     "se dépêcher de",
-    "se hâter de",
-    "être pressé | se presser de"
+    "se hâter de"
   ],
   "implement": [
     "accomplir qqch.",
@@ -251,16 +251,16 @@
   ],
   "investigate": [
     "enquêter | faire une enquête",
+    "étudier",
     "examiner",
     "explorer",
     "rechercher | faire des recherches",
-    "se renseigner",
-    "étudier"
+    "se renseigner"
   ],
   "list": [
     "dresser une liste",
-    "recenser",
-    "énumérer"
+    "énumérer",
+    "recenser"
   ],
   "miss an opportunity": [
     "laisser passer une occasion",
@@ -270,8 +270,8 @@
   ],
   "moderate": [
     "frugal",
-    "modique",
     "modéré",
+    "modique",
     "retenu",
     "tempéré"
   ],
@@ -279,11 +279,11 @@
     "le baratin",
     "les billevesées",
     "les broutilles",
+    "les élucubrations",
     "les fadaises",
     "les ragots <m>",
     "les sornettes",
     "les sottises",
-    "les élucubrations",
     "une bagatelle"
   ],
   "passions": [
@@ -304,13 +304,13 @@
     "<-> démunir de",
     "<-> dépourvoir de",
     "<-> priver de",
-    "doter de",
     "déchu de",
+    "doter de",
+    "équiper de",
     "fournir de",
     "munir de",
     "pourvoir de",
-    "subvenir à",
-    "équiper de"
+    "subvenir à"
   ],
   "quarrel": [
     "une dispute",
@@ -324,9 +324,9 @@
   "recover": [
     "guérir (une guérison)",
     "recouvrer (un recouvrement)",
-    "remonter",
-    "remédier à (un remède)",
     "récupérer (une récupération)",
+    "remédier à (un remède)",
+    "remonter",
     "se redresser (un redressement)",
     "se remmettre",
     "se reprendre (une reprise)",
@@ -346,9 +346,9 @@
     "singulier"
   ],
   "resent": [
+    "être / se mettre en colère contre / à cause de",
     "s'indigner de",
-    "se fâcher contre / à cause de",
-    "être / se mettre en colère contre / à cause de"
+    "se fâcher contre / à cause de"
   ],
   "reserved": [
     "coincé",

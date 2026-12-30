@@ -84,6 +84,10 @@
     "verbe": "continuer"
   },
   {
+    "préposition": "de faire qqch. / qqn. à faire qqch.",
+    "verbe": "décider"
+  },
+  {
     "préposition": "à ... de",
     "verbe": "demander ... qqn. ... faire qqch."
   },
@@ -100,8 +104,12 @@
     "verbe": "donner"
   },
   {
-    "préposition": "de faire qqch. / qqn. à faire qqch.",
-    "verbe": "décider"
+    "préposition": "à",
+    "verbe": "échapper"
+  },
+  {
+    "préposition": "à",
+    "verbe": "écrire"
   },
   {
     "préposition": "à",
@@ -116,8 +124,36 @@
     "verbe": "envoyer"
   },
   {
+    "préposition": "à",
+    "verbe": "équivaloir"
+  },
+  {
     "préposition": "de",
     "verbe": "essayer"
+  },
+  {
+    "préposition": "de",
+    "verbe": "être accompagné ... qqn. / qqch."
+  },
+  {
+    "préposition": "de",
+    "verbe": "être content"
+  },
+  {
+    "préposition": "de",
+    "verbe": "être contraint ... faire qqch."
+  },
+  {
+    "préposition": "à",
+    "verbe": "être habituer"
+  },
+  {
+    "préposition": "de",
+    "verbe": "être pressé"
+  },
+  {
+    "préposition": "à",
+    "verbe": "être prêt"
   },
   {
     "préposition": "à",
@@ -164,16 +200,16 @@
     "verbe": "manquer"
   },
   {
+    "préposition": "à qqch.",
+    "verbe": "mélanger"
+  },
+  {
     "préposition": "de",
     "verbe": "menacer"
   },
   {
     "préposition": "de",
     "verbe": "munir"
-  },
-  {
-    "préposition": "à qqch.",
-    "verbe": "mélanger"
   },
   {
     "préposition": "à",
@@ -220,8 +256,16 @@
     "verbe": "prendre garde"
   },
   {
+    "préposition": "On présente qqch. à lui",
+    "verbe": "présenter"
+  },
+  {
     "préposition": "de (торопить)",
     "verbe": "presser"
+  },
+  {
+    "préposition": "à",
+    "verbe": "prêter"
   },
   {
     "préposition": "de",
@@ -230,14 +274,6 @@
   {
     "préposition": "à ... de",
     "verbe": "proposer ... qqn. ... faire qqch."
-  },
-  {
-    "préposition": "On présente qqch. à lui",
-    "verbe": "présenter"
-  },
-  {
-    "préposition": "à",
-    "verbe": "prêter"
   },
   {
     "préposition": "On recourt à lui",
@@ -260,20 +296,20 @@
     "verbe": "renoncer"
   },
   {
+    "préposition": "à",
+    "verbe": "répondre"
+  },
+  {
     "préposition": "à ... de",
     "verbe": "reprocher ... qqn. ... faire qqch."
   },
   {
     "préposition": "à",
-    "verbe": "ressembler"
-  },
-  {
-    "préposition": "à",
-    "verbe": "répondre"
-  },
-  {
-    "préposition": "à",
     "verbe": "résister"
+  },
+  {
+    "préposition": "à",
+    "verbe": "ressembler"
   },
   {
     "préposition": "à",
@@ -305,6 +341,10 @@
   },
   {
     "préposition": "de",
+    "verbe": "s'écarter"
+  },
+  {
+    "préposition": "de",
     "verbe": "s'efforcer"
   },
   {
@@ -330,10 +370,6 @@
   {
     "préposition": "de",
     "verbe": "s'occuper"
-  },
-  {
-    "préposition": "de",
-    "verbe": "s'écarter"
   },
   {
     "préposition": "de",
@@ -368,12 +404,12 @@
     "verbe": "se rapprocher"
   },
   {
-    "préposition": "à",
-    "verbe": "se risquer"
-  },
-  {
     "préposition": "de",
     "verbe": "se réjouir"
+  },
+  {
+    "préposition": "à",
+    "verbe": "se risquer"
   },
   {
     "préposition": "de",
@@ -416,6 +452,10 @@
     "verbe": "taxer"
   },
   {
+    "préposition": "à",
+    "verbe": "téléphoner"
+  },
+  {
     "préposition": "On tient à lui",
     "verbe": "tenir"
   },
@@ -426,45 +466,5 @@
   {
     "préposition": "de",
     "verbe": "triompher"
-  },
-  {
-    "préposition": "à",
-    "verbe": "téléphoner"
-  },
-  {
-    "préposition": "à",
-    "verbe": "échapper"
-  },
-  {
-    "préposition": "à",
-    "verbe": "écrire"
-  },
-  {
-    "préposition": "à",
-    "verbe": "équivaloir"
-  },
-  {
-    "préposition": "de",
-    "verbe": "être accompagné ... qqn. / qqch."
-  },
-  {
-    "préposition": "de",
-    "verbe": "être content"
-  },
-  {
-    "préposition": "de",
-    "verbe": "être contraint ... faire qqch."
-  },
-  {
-    "préposition": "à",
-    "verbe": "être habituer"
-  },
-  {
-    "préposition": "de",
-    "verbe": "être pressé"
-  },
-  {
-    "préposition": "à",
-    "verbe": "être prêt"
   }
 ]
