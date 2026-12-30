@@ -22,9 +22,9 @@
     "(in)approprié",
     "(in)convenable",
     "(un)opportun",
-    "bien placé",
     "<-> déplacé",
-    "<-> malvenu"
+    "<-> malvenu",
+    "bien placé"
   ],
   "avoid": [
     "(s')esquiver qqch.",
@@ -83,13 +83,13 @@
   "damage": [
     "l'effondrement",
     "la destruction",
+    "la déchéance",
     "la dégradation",
     "la détérioration",
     "la dévastation",
     "la nuisance",
     "la ruine",
     "le dommage",
-    "la déchéance",
     "le déclin",
     "le dégât",
     "le ravage",
@@ -109,11 +109,11 @@
     "anéantir",
     "détruire",
     "effacer",
-    "éliminer",
     "enlever",
-    "éradiquer",
     "estomper",
-    "supprimer"
+    "supprimer",
+    "éliminer",
+    "éradiquer"
   ],
   "disadvantages": [
     "un atout <-> défaut",
@@ -164,30 +164,30 @@
     "déconcerté",
     "décontenancé",
     "dérouté",
-    "étonné",
-    "étourdi",
     "frappé",
     "perplexe",
     "perturbé",
     "sidéré",
-    "stupéfié"
+    "stupéfié",
+    "étonné",
+    "étourdi"
   ],
   "gap": [
-    "un écart",
     "un décalage",
+    "un écart",
     "une brèche",
     "une fosse"
   ],
   "go out together": [
     "se fréquenter",
+    "se mettre en couple",
     "se voir",
-    "sortir ensemble",
-    "se mettre en couple"
+    "sortir ensemble"
   ],
   "harvest": [
     "amasser",
-    "récolter",
-    "cueillir"
+    "cueillir",
+    "récolter"
   ],
   "have to do": [
     "Ce truc a à voir avec...",
@@ -219,8 +219,8 @@
   ],
   "inclinations": [
     "avoir un faible pour qqch.",
-    "avoir un penchant pour la boisson",
     "avoir un goût de l’ascèse",
+    "avoir un penchant pour la boisson",
     "avoir une tendance à qqch."
   ],
   "include": [
@@ -245,8 +245,8 @@
   ],
   "ingenious": [
     "astucieux",
-    "inventif",
     "ingénieux",
+    "inventif",
     "rusé"
   ],
   "investigate": [
@@ -269,14 +269,13 @@
     "rater une occasion"
   ],
   "moderate": [
-    "modéré",
-    "modique",
-    "retenu",
     "frugal",
+    "modique",
+    "modéré",
+    "retenu",
     "tempéré"
   ],
   "nonsense": [
-    "une bagatelle",
     "le baratin",
     "les billevesées",
     "les broutilles",
@@ -284,7 +283,8 @@
     "les ragots <m>",
     "les sornettes",
     "les sottises",
-    "les élucubrations"
+    "les élucubrations",
+    "une bagatelle"
   ],
   "passions": [
     "convoitise",
@@ -301,16 +301,16 @@
     "jouer l'offusqué"
   ],
   "provide": [
-    "doter de",
-    "déchu de",
-    "munir de",
-    "pourvoir de",
-    "fournir de",
-    "équiper de",
-    "subvenir à",
     "<-> démunir de",
     "<-> dépourvoir de",
-    "<-> priver de"
+    "<-> priver de",
+    "doter de",
+    "déchu de",
+    "fournir de",
+    "munir de",
+    "pourvoir de",
+    "subvenir à",
+    "équiper de"
   ],
   "quarrel": [
     "une dispute",
@@ -333,17 +333,17 @@
     "se rétablir (un rétablissement)",
     "un relèvement [de l'économie]"
   ],
+  "refute": [
+    "démentir",
+    "nier",
+    "réfuter"
+  ],
   "remarkable": [
     "marquant",
     "notable",
     "particulier",
     "remarquable",
     "singulier"
-  ],
-  "refute": [
-    "démentir",
-    "nier",
-    "réfuter"
   ],
   "resent": [
     "s'indigner de",
@@ -371,10 +371,10 @@
     "satisfaire"
   ],
   "shrubs": [
-    "une arbrisseau",
     "un buisson",
     "un fourré",
-    "un maquis"
+    "un maquis",
+    "une arbrisseau"
   ],
   "skim": [
     "feuilleter",
@@ -423,8 +423,8 @@
     "ennuyer",
     "fâcher",
     "mécontenter",
-    "tracasser",
-    "tourmenter"
+    "tourmenter",
+    "tracasser"
   ],
   "weighty": [
     "accablant",
