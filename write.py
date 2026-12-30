@@ -13,7 +13,8 @@ import smtplib
 from pymongo import MongoClient
 
 from config import COLLOCATIONS, DB_NAME, FILE_PATH, LOCALHOST, PORT
-from helpers import CsvWriter, load_utf_json, read_csv, order
+from helpers import CsvWriter, load_utf_json, read_csv
+from order import order
 from userinfo import EMAIL, EPSWRD
 
 

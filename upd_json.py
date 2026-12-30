@@ -1,6 +1,7 @@
 from operator import itemgetter
 
-from helpers import dump_utf_json, load_utf_json, order, read_csv
+from helpers import dump_utf_json, load_utf_json, read_csv
+from order import order
 
 
 def add_tag(tag, fname='collocations.json'):

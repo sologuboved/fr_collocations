@@ -4,9 +4,6 @@ import locale
 import os
 
 
-locale.setlocale(locale.LC_COLLATE, "fr_FR.UTF-8")
-
-
 class SpreadsheetWriter:
     def __init__(self, filename, headers=None):
         print(f"Downloading {filename}...")
@@ -99,11 +96,3 @@ def load_utf_json(json_file, verbose=False):
     if verbose:
         print(f"Loaded {len(data)} entries.")
     return data
-
-
-def order(iterable, key=None, reverse=False):
-    if key is None:
-        sort_by = locale.strxfrm
-    else:
-        sort_by = lambda x: locale.strxfrm(key(x))
-    return sorted(iterable, key=sort_by, reverse=reverse)
