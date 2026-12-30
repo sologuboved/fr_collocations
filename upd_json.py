@@ -1,6 +1,6 @@
 from operator import itemgetter
 
-from helpers import dump_utf_json, load_utf_json, read_csv
+from helpers import dump_utf_json, load_utf_json, order, read_csv
 
 
 def add_tag(tag, fname='collocations.json'):
@@ -39,7 +39,7 @@ def from_csv(src_fname='mots_temp.csv', target_fname='collocations.json', drop=F
                 continue
     print(f"Finally, {sum(len(val) for val in collocations.values())} entries")
     for tag in list(collocations.keys()):
-        collocations[tag] = sorted(collocations[tag], key=itemgetter('mot'))
+        collocations[tag] = order(collocations[tag], key=itemgetter('mot'))
     dump_utf_json(collocations, target_fname)
 
 
