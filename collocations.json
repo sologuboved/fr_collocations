@@ -205,7 +205,7 @@
       "trad": "планировать"
     },
     {
-      "mot": "pris la peine de",
+      "mot": "prendre la peine de",
       "trad": "удосужиться"
     },
     {
@@ -753,6 +753,40 @@
       "trad": null
     }
   ],
+  "avis": [
+    {
+      "mot": "selon qqn. / qqch.",
+      "trad": null
+    },
+    {
+      "mot": "d'après qqn.",
+      "trad": null
+    },
+    {
+      "mot": "à en croire qqn. / qqch.",
+      "trad": null
+    },
+    {
+      "mot": "aux yeux de",
+      "trad": null
+    },
+    {
+      "mot": "à mon avis",
+      "trad": null
+    },
+    {
+      "mot": "de mon point de vue,",
+      "trad": null
+    },
+    {
+      "mot": "à mon sens",
+      "trad": null
+    },
+    {
+      "mot": "pour autant que je me souvienne | puisse en juger | pour autant que je sache,",
+      "trad": "as far as I remember / can judge / know"
+    }
+  ],
   "cas": [
     {
       "mot": "à l'occasion de",
@@ -811,11 +845,7 @@
       "trad": "ни въ коемъ случаѣ"
     },
     {
-      "mot": "selon le cas",
-      "trad": "depending on the case"
-    },
-    {
-      "mot": "suivant le cas / selon les cas",
+      "mot": "suivant le cas / selon le cas",
       "trad": null
     }
   ],
@@ -1328,7 +1358,7 @@
     },
     {
       "mot": "pour le coup",
-      "trad": "dans ce cas précis"
+      "trad": "на этотъ разъ"
     },
     {
       "mot": "sur le coup",
@@ -1733,10 +1763,6 @@
     {
       "mot": "pour autant",
       "trad": "however"
-    },
-    {
-      "mot": "pour autant que je me souvienne | puisse en juger | pour autant que je sache,",
-      "trad": "as far as I remember / can judge / know"
     },
     {
       "mot": "puis, peu à peu",
@@ -3939,10 +3965,6 @@
       "trad": "With all due respect"
     },
     {
-      "mot": "selon | d'après | à en croire | aux yeux de",
-      "trad": null
-    },
-    {
       "mot": "Selon l’expression consacrée,",
       "trad": "Какъ говорится,"
     },
@@ -4037,7 +4059,7 @@
       "trad": "Это отстой. [fam.]"
     },
     {
-      "mot": "C'est retour à la case départ.",
+      "mot": "C'est retour à la case départ. | On revient donc à zéro.",
       "trad": "Back to square one."
     },
     {
@@ -5851,7 +5873,7 @@
       "trad": "какъ только"
     },
     {
-      "mot": "désormais",
+      "mot": "désormais | dorénavant",
       "trad": "from now on"
     },
     {
