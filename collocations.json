@@ -635,6 +635,10 @@
       "trad": null
     },
     {
+      "mot": "symétriquement",
+      "trad": null
+    },
+    {
       "mot": "systématiquement",
       "trad": null
     },
@@ -2199,6 +2203,10 @@
       "trad": "совмѣстно, заодно"
     },
     {
+      "mot": "en contrebande",
+      "trad": "тайкомъ"
+    },
+    {
       "mot": "en courant",
       "trad": "на бѣгу / бѣгомъ"
     },
@@ -2509,6 +2517,10 @@
     {
       "mot": "à charge à moi-même",
       "trad": "въ тягость себѣ"
+    },
+    {
+      "mot": "à clef",
+      "trad": "зашифрованный"
     },
     {
       "mot": "à dessein",
@@ -3699,6 +3711,10 @@
       "trad": "стоитъ за"
     },
     {
+      "mot": "cela va de soi",
+      "trad": "само собой"
+    },
+    {
       "mot": "certainement | certes",
       "trad": null
     },
@@ -3856,6 +3872,10 @@
     },
     {
       "mot": "regarder sans en croire ses yeux",
+      "trad": null
+    },
+    {
+      "mot": "selon ses propres paroles",
       "trad": null
     },
     {
@@ -4235,6 +4255,10 @@
     {
       "mot": "Le courant est bien passé.",
       "trad": "Мы сразу нашли общій языкъ."
+    },
+    {
+      "mot": "Le tour est très subtil.",
+      "trad": "Очень тонкій ходъ."
     },
     {
       "mot": "Les choses ne se sont pas réellement passées de la sorte.",
@@ -5117,6 +5141,10 @@
       "trad": null
     },
     {
+      "mot": "avoir grand-peine à faire qqch.",
+      "trad": "съ большимъ трудомъ"
+    },
+    {
       "mot": "donner le meilleur de lui-même | faire de son mieux",
       "trad": "do one's best"
     },
@@ -5435,7 +5463,7 @@
       "trad": "подвергать"
     },
     {
-      "mot": "subir",
+      "mot": "subir | pâtir [lit.]",
       "trad": "подвергаться, претерпѣвать"
     },
     {
@@ -5673,6 +5701,10 @@
     {
       "mot": "au printemps · en été · en automne · en hiver",
       "trad": null
+    },
+    {
+      "mot": "au terme des trois ans",
+      "trad": "по истеченіи трехъ лѣтъ"
     },
     {
       "mot": "auparavant",
@@ -6121,28 +6153,32 @@
   ],
   "tenues": [
     {
-      "mot": "tenir du miracle",
-      "trad": "сродни чуду"
-    },
-    {
-      "mot": "se tenir à qqch.",
-      "trad": "to stick to something"
-    },
-    {
-      "mot": "tenir à qqn.",
-      "trad": "care about someone"
-    },
-    {
       "mot": "(se) tenir au courant",
       "trad": null
+    },
+    {
+      "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
+      "trad": null
+    },
+    {
+      "mot": "Qu'à cela ne tienne !",
+      "trad": "Peu importe !, ça ne fait rien, ну и пусть"
     },
     {
       "mot": "compte tenu de qqch.",
       "trad": "учитывая"
     },
     {
+      "mot": "se tenir à qqch.",
+      "trad": "to stick to something"
+    },
+    {
       "mot": "tenir compte de qqch.",
       "trad": "to take something into account"
+    },
+    {
+      "mot": "tenir du miracle",
+      "trad": "сродни чуду"
     },
     {
       "mot": "tenir pour acquis",
@@ -6153,6 +6189,14 @@
       "trad": "dismiss"
     },
     {
+      "mot": "tenir qqch. pour qqch.",
+      "trad": "считать"
+    },
+    {
+      "mot": "tenir à qqn.",
+      "trad": "care about someone"
+    },
+    {
       "mot": "tenu pour [adjectif]",
       "trad": "be considered"
     },
@@ -6161,16 +6205,8 @@
       "trad": "It makes sense."
     },
     {
-      "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
-      "trad": null
-    },
-    {
       "mot": "à quel point j'y tiens",
       "trad": "насколько мнѣ это дорого"
-    },
-    {
-      "mot": "Qu'à cela ne tienne !",
-      "trad": "Peu importe !, ça ne fait rien, ну и пусть"
     }
   ],
   "événements": [

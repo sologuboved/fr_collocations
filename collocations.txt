@@ -54,10 +54,7 @@ se donner à voir comme ~ показывать себя как
 se fonder sur qqch.
 se passer de qqch. / ne pas pouvoir s'en passer.
 se refuser de faire qqch.
-se tenir à qqch. ~ to stick to something
 tendre vers qqch. | se diriger plutôt vers ~ склоняться къ
-tenir à qqn. ~ care about someone
-tenu pour [adjectif] ~ be considered
 tout ce que nous n’aurions pas manqué de faire à leur place ~ всё то, что мы не преминули бы сдѣлать на ихъ мѣстѣ
 venir de faire qqch.
 y aller fort ~ перегибать палку
@@ -162,6 +159,7 @@ spécialement
 successivement ~ постепенно
 succinctement ~ лаконично
 suffisamment
+symétriquement
 systématiquement
 techniquement
 textuellement ~ verbatim, буквально
@@ -441,7 +439,7 @@ autant que possible ~ насколько возможно
 avant tout ~ прежде всего
 certains d'entre eux / certains parmi eux ~ нѣкоторые изъ нихъ
 d'autant (plus) que ~ тѣмъ болѣе что
-de même ~ аналогичнымъ образомъ
+de même ~ likewise
 du moins ~ по крайней мѣрѣ
 du sien ~ on one's own
 en lui-même ~ само по себѣ
@@ -587,6 +585,7 @@ en boucle ~ по кругу
 en carton ~ бутафорскій, карманный
 en chœur ~ хоромъ
 en concert avec ~ совмѣстно, заодно
+en contrebande ~ тайкомъ
 en courant ~ на бѣгу / бѣгомъ
 en direct ~ въ прямомъ эфирѣ
 en déplacement ~ въ дорогѣ
@@ -665,6 +664,7 @@ utile en soi ~ самоцѣнный
 voyer tout en noir
 à brûle-pourpoint ~ сходу, спонтанно, безъ подготовки
 à charge à moi-même ~ въ тягость себѣ
+à clef ~ зашифрованный
 à dessein ~ намѣренно
 à force de qqch. ~ въ силу, въ ходѣ
 à jeun ~ натощакъ
@@ -977,6 +977,7 @@ au sens strict du terme
 au-delà de ce que l’on imagine ~ beyond what one might imagine
 autrement dit ~ иными словами
 ce qu’il y a derrière l’orthoténie ~ стоитъ за
+cela va de soi ~ само собой
 certainement | certes
 citons ~ достаточно упомянуть
 d'abord | premièrement - deuxièmement | troisièmement | ensuite | après
@@ -1012,12 +1013,12 @@ pour le moins ~ мягко говоря, по меньшей мѣрѣ
 pour ma part | en ce qui me concerne ~ as for me
 pour ne pas dire ~ чтобы не сказать
 pour être plus précise
-pouvoir être tenue pour une présomption
 qqch. ne se dit pas en français / qqch. est dit vieilli
 qqch., j'entends qqch. ~ я подразумѣваю
 que je sache ~ насколько мнѣ извѣстно
 rebelote ~ here we go again
 regarder sans en croire ses yeux
+selon ses propres paroles
 selon ses termes ~ по его словамъ
 selon | d'après | à en croire | aux yeux de
 vu que ça approche ~ учитывая, что уже скоро
@@ -1032,7 +1033,6 @@ vu que ça approche ~ учитывая, что уже скоро
 Ça n'a pas de sens. | Ça ne veut rien dire.
 Ça ne vous regarde pas ! ~ Васъ это не касается!
 Ça qui me frappe... ~ Вотъ что мнѣ бросается въ глаза
-Ça se tient. ~ It makes sense.
 Ça y est ! ~ Наконецъ-то.
 à ce que je sache | à ma connaissance ~ afaik
 à commencer par
@@ -1115,10 +1115,10 @@ La qualité laisse à désirer.
 La réponse ne va pas de soi. ~ The answer is not obvious.
 La tour Eiffel a dû choquer au début.
 Le courant est bien passé. ~ Мы сразу нашли общій языкъ.
+Le tour est très subtil. ~ Очень тонкій ходъ.
 Les choses ne se sont pas réellement passées de la sorte. ~ Things didn't actually happen that way.
 Les deux me vont. ~ Either is fine.
 Les gendarmes sont optimistes en prêtant de tels engins à l’armée. ~ приписывать
-Les partisans de cette théorie tiennent le raisonnement suivant
 L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare ~ въ зависимости отъ
 Mais croyez-moi, s’ils savaient ce que l’on en a fait, ils ne seraient pas contents !
 Mais il manquait quelqu'un pour que la soirée soit vraiment parfaite. ~ But someone was missing for the night to truly be perfect.
@@ -1286,7 +1286,6 @@ se rapporter à ~ относиться
 semblable à ~ похожій на
 sur ce coup ~ по этому поводу
 tandis que ~ whereas
-tenir du miracle ~ сродни чуду
 tout ce qui touche à qqch.
 un gris sombre tirant sur le bleu | bleuâtre
 vis-à-vis de
@@ -1346,6 +1345,7 @@ Le ministre a bien fait de prendre cette décision.
 Mais je n'y parviens pas.
 Si jamais on y parvient, ~ Если когда-нибудь это удастся,
 avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.
+avoir grand-peine à faire qqch. ~ съ большимъ трудомъ
 donner le meilleur de lui-même | faire de son mieux ~ do one's best
 faire le mieux possible
 faire mieux de faire qqch.
@@ -1430,7 +1430,7 @@ se sentir + adjectif | ressentir + nom | éprouver + nom | sentir + que
 se sentir + adjectif | ressentir / éprouver + nom | sentir que
 se soucier peu de qqch. ~ мало безпокоиться
 soumettre ~ подвергать
-subir ~ подвергаться, претерпѣвать
+subir | pâtir [lit.] ~ подвергаться, претерпѣвать
 sujet à qqch. ~ быть подверженнымъ / склоннымъ къ чему-либо
 susciter ~ вызывать
 vivre des épreuves ~ пережить испытанія
@@ -1493,6 +1493,7 @@ au fur et à mesure que / de | tant que | aussi longtemps que ~ по мѣрѣ
 au jour le jour ~ day by day
 au plus tôt ~ самое раннее
 au printemps · en été · en automne · en hiver
+au terme des trois ans ~ по истеченіи трехъ лѣтъ
 auparavant
 aussitôt ~ right away
 aussitôt | immédiatement | sur l'heure | tout de suite ~ immediately
@@ -1621,6 +1622,22 @@ une énième fois ~ въ сотый разъ
 à temps | à l'heure ~ своевременно | вовремя
 à tout moment ~ at any time
 être parti pour durer ~ всерьезъ и надолго
+
+TENUES
+(se) tenir au courant
+Les partisans de cette théorie tiennent le raisonnement suivant
+Qu'à cela ne tienne ! ~ Peu importe !, ça ne fait rien, ну и пусть
+compte tenu de qqch. ~ учитывая
+se tenir à qqch. ~ to stick to something
+tenir compte de qqch. ~ to take something into account
+tenir du miracle ~ сродни чуду
+tenir pour acquis ~ accept as a given
+tenir pour nul ~ dismiss
+tenir qqch. pour qqch. ~ считать
+tenir à qqn. ~ care about someone
+tenu pour [adjectif] ~ be considered
+Ça se tient. ~ It makes sense.
+à quel point j'y tiens ~ насколько мнѣ это дорого
 
 ÉVÉNEMENTS
 Comment ça a pu arriver ?
