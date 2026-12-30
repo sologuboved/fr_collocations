@@ -13,7 +13,7 @@ import smtplib
 from pymongo import MongoClient
 
 from config import COLLOCATIONS, DB_NAME, FILE_PATH, LOCALHOST, PORT
-from helpers import CsvWriter, load_utf_json, read_csv
+from helpers import CsvWriter, load_utf_json, read_csv, order
 from userinfo import EMAIL, EPSWRD
 
 
@@ -68,10 +68,10 @@ def to_email(file_path=FILE_PATH):
 def to_txt(entries, file_path):
     tag_count = mot_count = 0
     text = str()
-    for tag in sorted(entries.keys()):
+    for tag in order(entries.keys()):
         tag_count += 1
         text += tag.upper() + '\n'
-        for entry in sorted(entries[tag], key=itemgetter('mot')):
+        for entry in order(entries[tag], key=itemgetter('mot')):
             try:
                 text += " ~ ".join((entry['mot'], entry['trad'])) + '\n'
             except TypeError:
@@ -87,7 +87,7 @@ def to_txt(entries, file_path):
 def db_to_txt(file_path=FILE_PATH):
     target = MongoClient(LOCALHOST, PORT)[DB_NAME][COLLOCATIONS]
     return to_txt(
-        entries={tag: target.find({'tag': tag}) for tag in sorted(target.distinct('tag'))},
+        entries={tag: target.find({'tag': tag}) for tag in order(target.distinct('tag'))},
         file_path=file_path,
     )
 
