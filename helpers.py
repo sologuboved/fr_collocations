@@ -1,6 +1,10 @@
 import csv
 import json
+import locale
 import os
+
+
+locale.setlocale(locale.LC_COLLATE, "fr_FR.UTF-8")
 
 
 class SpreadsheetWriter:
@@ -82,19 +86,24 @@ def read_csv(csv_fname, as_dict, delimiter=',', has_headers=True):
                 yield row
 
 
-def dump_utf_json(entries, json_file):
-    print(f"Dumping {len(entries)} entries into {json_file}...")
+def dump_utf_json(entries, json_file, verbose=True):
+    if verbose:
+        print(f"Dumping {len(entries)} entries into {json_file}...")
     with open(get_abs_path(json_file), 'w', encoding='utf-8') as handler:
         json.dump(entries, handler, ensure_ascii=False, sort_keys=True, indent=2)
 
 
-def load_utf_json(json_file):
+def load_utf_json(json_file, verbose=False):
     with open(json_file, encoding='utf8') as data:
-        return json.load(data)
+        data = json.load(data)
+    if verbose:
+        print(f"Loaded {len(data)} entries.")
+    return data
 
 
-def upsert_mongo_entry(coll, entry):
-    try:
-        coll.replace_one({'_id': entry['_id']}, entry)
-    except KeyError:
-        coll.insert_one(entry)
+def order(iterable, key=None, reverse=False):
+    if key is None:
+        sort_by = locale.strxfrm
+    else:
+        sort_by = lambda x: locale.strxfrm(key(x))
+    return sorted(iterable, key=sort_by, reverse=reverse)
