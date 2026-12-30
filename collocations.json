@@ -105,10 +105,6 @@
       "trad": "возвести что-н. к кому-н./чему-н."
     },
     {
-      "mot": "forcer qqn. à faire qqch. | pousser qqn. à faire qqch.",
-      "trad": "drive smb. to do sth."
-    },
-    {
       "mot": "ignorer n’avoir pas fait qqch.",
       "trad": "be unaware of having failed to do something"
     },
@@ -1417,6 +1413,10 @@
     {
       "mot": "contraindre qqn. à faire qqch. / être contraint de faire qqch.",
       "trad": null
+    },
+    {
+      "mot": "forcer qqn. à faire qqch. | pousser qqn. à faire qqch.",
+      "trad": "drive smb. to do sth."
     },
     {
       "mot": "qqch. n'ai plus à faire",
