@@ -189,6 +189,10 @@
       "trad": "чтобы тебѣ развѣяться"
     },
     {
+      "mot": "prendre la peine de",
+      "trad": "удосужиться"
+    },
+    {
       "mot": "prendre qqch. pour qqch.",
       "trad": null
     },
@@ -203,10 +207,6 @@
     {
       "mot": "prévoir de | compter faire qqch.",
       "trad": "планировать"
-    },
-    {
-      "mot": "prendre la peine de",
-      "trad": "удосужиться"
     },
     {
       "mot": "qqch. est à faire qqch.",
@@ -455,12 +455,20 @@
       "trad": "annoyingly"
     },
     {
+      "mot": "farouchement",
+      "trad": "яростно"
+    },
+    {
       "mot": "financièrement",
       "trad": null
     },
     {
       "mot": "follement",
       "trad": "безумно"
+    },
+    {
+      "mot": "foncièrement",
+      "trad": "fundamentally"
     },
     {
       "mot": "froidement",
@@ -755,19 +763,7 @@
   ],
   "avis": [
     {
-      "mot": "selon qqn. / qqch.",
-      "trad": null
-    },
-    {
-      "mot": "d'après qqn.",
-      "trad": null
-    },
-    {
       "mot": "à en croire qqn. / qqch.",
-      "trad": null
-    },
-    {
-      "mot": "aux yeux de",
       "trad": null
     },
     {
@@ -775,16 +771,32 @@
       "trad": null
     },
     {
-      "mot": "de mon point de vue,",
+      "mot": "à mon sens",
       "trad": null
     },
     {
-      "mot": "à mon sens",
+      "mot": "aux yeux de",
+      "trad": null
+    },
+    {
+      "mot": "comme j’inclinerais à le penser",
+      "trad": "as I should be inclined to think"
+    },
+    {
+      "mot": "d'après qqn.",
+      "trad": null
+    },
+    {
+      "mot": "de mon point de vue,",
       "trad": null
     },
     {
       "mot": "pour autant que je me souvienne | puisse en juger | pour autant que je sache,",
       "trad": "as far as I remember / can judge / know"
+    },
+    {
+      "mot": "selon qqn. / qqch.",
+      "trad": null
     }
   ],
   "cas": [
@@ -947,6 +959,10 @@
       "trad": null
     },
     {
+      "mot": "de ce fait",
+      "trad": "такимъ образомъ"
+    },
+    {
       "mot": "de la sorte",
       "trad": "такимъ образомъ"
     },
@@ -1027,11 +1043,19 @@
       "trad": null
     },
     {
+      "mot": "Il s’en suit que",
+      "trad": "отсюда слѣдуетъ, что"
+    },
+    {
       "mot": "n’impliquer nullement que",
       "trad": "does not in any way imply that"
     },
     {
       "mot": "occasionner",
+      "trad": null
+    },
+    {
+      "mot": "par conséquent",
       "trad": null
     },
     {
@@ -1171,6 +1195,10 @@
     {
       "mot": "ou tout au moins",
       "trad": "или, по крайней мѣрѣ"
+    },
+    {
+      "mot": "Quand bien même ce serait le cas,",
+      "trad": "even if"
     },
     {
       "mot": "quand même | en tout cas",
@@ -1729,6 +1757,10 @@
       "trad": "I'm stuck here for a week, might as well make the most of it!"
     },
     {
+      "mot": "la prudence même",
+      "trad": "само благоразуміе"
+    },
+    {
       "mot": "les accepter tels qu'ils sont",
       "trad": "accept them as they are"
     },
@@ -1809,6 +1841,10 @@
     {
       "mot": "à la radio • télé",
       "trad": null
+    },
+    {
+      "mot": "à l’arrière-plan",
+      "trad": "на заднемъ планѣ"
     },
     {
       "mot": "à mi-course",
@@ -2987,6 +3023,10 @@
       "trad": null
     },
     {
+      "mot": "mettre les points sur les i",
+      "trad": null
+    },
+    {
       "mot": "mettre qqch. à distance",
       "trad": null
     },
@@ -3293,6 +3333,10 @@
     {
       "mot": "par essence",
       "trad": "by nature"
+    },
+    {
+      "mot": "par excellence",
+      "trad": "по преимуществу"
     },
     {
       "mot": "par hasard",
@@ -3895,6 +3939,10 @@
     {
       "mot": "Pour introduire plus de clarté dans ce dédale dialectique,",
       "trad": null
+    },
+    {
+      "mot": "pour la commodité de l’exposé",
+      "trad": "ради удобства изложенія"
     },
     {
       "mot": "pour le moins",

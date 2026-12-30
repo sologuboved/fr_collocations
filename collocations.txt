@@ -46,11 +46,11 @@ ne se douter pas que ~ не подозрѣвать
 Nous aviserons plus tard. | J'aviserai. ~ We'll decide later. | Тогда и подумаю.
 Pas que j'aie spécialement fait qqch. ... ~ Не то чтобы я особенно (въ прошломъ)
 pour te changer les idées ~ чтобы тебѣ развѣяться
+prendre la peine de ~ удосужиться
 prendre qqch. pour qqch.
 prétendre avoir vu
 pretendre faire qqch.
 prévoir de | compter faire qqch. ~ планировать
-pris la peine de ~ удосужиться
 qqch. est à faire qqch. ~ слѣдуетъ
 qqch. n'est pas en reste ~ не отставать
 renoncer à faire qqch. ~ отказаться отъ намѣренія
@@ -114,8 +114,10 @@ exagérément ~ exaggeratedly
 explicitement ~ explicitely
 extrêmement
 fâcheusement ~ annoyingly
+farouchement ~ яростно
 financièrement
 follement ~ безумно
+foncièrement ~ fundamentally
 froidement ~ холодно
 furtivement <-> ouvertement
 grammaticalement
@@ -191,6 +193,17 @@ quoi qu'il arrive ~ что бы ни случилось
 T'est-il déjà arrivé de faire qqch. ?
 Vous est-il déjà arrivé de faire qqch. ?
 
+AVIS
+à en croire qqn. / qqch.
+à mon avis
+à mon sens
+aux yeux de
+comme j’inclinerais à le penser ~ as I should be inclined to think
+d'après qqn.
+de mon point de vue,
+pour autant que je me souvienne | puisse en juger | pour autant que je sache, ~ as far as I remember / can judge / know
+selon qqn. / qqch.
+
 CAS
 à l'occasion de ~ по случаю
 à la rigueur ~ strictly speaking
@@ -206,8 +219,7 @@ en tout cas
 il n'en était pas ainsi ~ that was not the case
 le cas échéant ~ if applicable
 ne faire qqch. en aucun cas ~ ни въ коемъ случаѣ
-selon le cas ~ depending on the case
-suivant le cas / selon les cas
+suivant le cas / selon le cas
 
 CAUSALITÉ
 (a)mener à
@@ -234,6 +246,7 @@ conduire à
 créer
 d'où [...] ~ отсюда
 dans le but de faire qqch. | Dans quel but ?
+de ce fait ~ такимъ образомъ
 de la sorte ~ такимъ образомъ
 de sorte que ~ cъ тѣмъ, чтобы
 découler de проистекать
@@ -254,8 +267,10 @@ favoriser ; Le site est favorisé par de nombreux transports. ~ способст
 grâce à
 Il en résulte de... ~ This has resulted in
 Il résulte de tout cela que
+Il s’en suit que ~ отсюда слѣдуетъ, что
 n’impliquer nullement que ~ does not in any way imply that
 occasionner
+par conséquent
 permettre de
 prêter à conséquences
 prévoir de faire qqch. ~ планировать
@@ -292,6 +307,7 @@ Les hommes ont beau dire qu'ils font la cuisine et la vaisselle, ce sont presque
 malgré tout
 Même si les partis politiques revendiquent la parité, il y a trop peu de femmes élues.
 ou tout au moins ~ или, по крайней мѣрѣ
+Quand bien même ce serait le cas, ~ even if
 quand même | en tout cas ~ anyway
 quoi que je fasse ~ no matter what I do
 quoi que vous fassiez ~ whatever you do
@@ -344,7 +360,7 @@ d'un (seul) coup ~ рѣзко, однимъ махомъ, разомъ
 du coup ~ therefore
 du même coup ~ by the same token, заодно
 mais en effet, un coup d’œil s’impose ~ it is certainly worth taking a look
-pour le coup ~ dans ce cas précis
+pour le coup ~ на этотъ разъ
 sur le coup ~ at the time, on the spur of the moment
 tout à coup | tout d'un coup ~ внезапно
 un contrecoup de ~ отдача, послѣдствія,отголосокъ, отвѣтная реакція
@@ -391,6 +407,7 @@ Je n'y manquerai pas ! ~ I certainly will!
 Je n'y suis pour personne. ~ Меня ни для кого нѣтъ.
 Je n'y suis pour rien. ~ Я тутъ ни при чемъ.
 Je suis coincée ici pour une semaine, autant en profiter ! ~ I'm stuck here for a week, might as well make the most of it!
+la prudence même ~ само благоразуміе
 les accepter tels qu'ils sont ~ accept them as they are
 Mais je crois qu’il y a bien autre chose. ~ quite different
 Mais s'il en est ainsi, ~ But if that is the case,
@@ -400,7 +417,6 @@ On s'y fait. ~ It gets better.
 On y va ! ~ Here we go!
 plus personne ~ больше никто
 pour autant ~ however
-pour autant que je me souvienne | puisse en juger | pour autant que je sache, ~ as far as I remember / can judge / know
 puis, peu à peu
 quitte à faire qqch. ~ even if it means to, if only to, at the risk of, разъ ужъ
 quoi que ce soit ~ что бы то ни было
@@ -414,6 +430,7 @@ DÉPLACEMENTS
 à deux pas de l'arrêt ~ въ двухъ шагахъ отъ остановки
 à haute altitude <-> à basse altitude
 à la radio • télé
+à l’arrière-plan ~ на заднемъ планѣ
 à mi-course ~ на полпути
 à notre retour ~ upon our return
 à quelques kilomètres de distance
@@ -845,6 +862,7 @@ mettre en sourdine <-> en exergue | en relief ~ to downplay <-> to highlight
 mettre en train ~ set in motion
 mettre fin à ~ положить конецъ
 mettre les connaissances en commun
+mettre les points sur les i
 mettre qqch. à distance
 mettre qqn. au courant
 mettre qqn. en mesure de faire qqch. ~ to enable
@@ -889,6 +907,7 @@ par élimination ~ методомъ исключенія
 par ennui ~ со скуки
 par envie ~ по желанію
 par essence ~ by nature
+par excellence ~ по преимуществу
 par hasard ~ случайно
 par la suite ~ впослѣдствіи
 par le passé ~ въ прошломъ
@@ -1041,6 +1060,7 @@ pour autant que je puisse en juger
 pour employer un mot galvaudé / usé, mais pertinent
 pour être plus précise
 Pour introduire plus de clarté dans ce dédale dialectique,
+pour la commodité de l’exposé ~ ради удобства изложенія
 pour le moins ~ мягко говоря, по меньшей мѣрѣ
 pour ma part | en ce qui me concerne ~ as for me
 pour ne pas dire ~ чтобы не сказать
@@ -1058,7 +1078,6 @@ rebelote ~ here we go again
 regarder sans en croire ses yeux
 S'agissant de l’Ancien Régime, il importe de...
 Sauf son / votre respect ~ With all due respect
-selon | d'après | à en croire | aux yeux de
 Selon l’expression consacrée, ~ Какъ говорится,
 selon ses propres paroles
 selon ses termes ~ по его словамъ
@@ -1084,7 +1103,7 @@ C'est au tour de qqn. à faire qqch.
 C'est comme ça et pas autrement !
 C'est le seul moyen ? - Je n'en vois pas d'autre.
 C'est nul. ~ Это отстой. [fam.]
-C'est retour à la case départ. ~ Back to square one.
+C'est retour à la case départ. | On revient donc à zéro. ~ Back to square one.
 C'est vraiment très gentil.
 Ça devrait aller mieux. ~ Things should get better.
 Ça fait longtemps que je fais qqch. Ça fait deux fois que je fais qqch.
@@ -1554,7 +1573,7 @@ dès le départ ~ from the very start
 dès lors ~ съ тѣхъ поръ
 dès que possible ~ ASAP
 dès que qqn. fait qqch. ~ какъ только
-désormais ~ from now on
+désormais | dorénavant ~ from now on
 D’ici l’année prochaine, elle aura terminé  ses études. ~ by next year
 du jour au lendemain ~ overnight
 durant l'enfance

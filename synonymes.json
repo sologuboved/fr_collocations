@@ -144,6 +144,11 @@
     "passager",
     "transitoire"
   ],
+  "exhausted": [
+    "abattu",
+    "épuisé",
+    "exténué"
+  ],
   "extent": [
     "un créateur de la taille de Wagner",
     "une ampleur",
@@ -162,6 +167,7 @@
   "flabbergasted": [
     "consterné",
     "déconcerté",
+    "déconfit",
     "décontenancé",
     "dérouté",
     "étonné",
@@ -370,21 +376,21 @@
     "rassasier",
     "satisfaire"
   ],
+  "scary": [
+    "affreux",
+    "atroce",
+    "effrayant",
+    "effroyable",
+    "épouvantable",
+    "horrible",
+    "terrible",
+    "terrifiant"
+  ],
   "shrubs": [
     "un buisson",
     "un fourré",
     "un maquis",
     "une arbrisseau"
-  ],
-  "scary": [
-    "atroce",
-    "affreux",
-    "terrible",
-    "horrible",
-    "terrifiant",
-    "effroyable",
-    "épouvantable",
-    "effrayant"
   ],
   "skim": [
     "feuilleter",
@@ -415,6 +421,14 @@
     "s'attaquer à",
     "s'occuper de",
     "trancher"
+  ],
+  "tangle": [
+    "<-> débrouiller",
+    "<-> démêler",
+    "<-> dénouer",
+    "embrouiller",
+    "emmêler",
+    "enchevêtrer"
   ],
   "try": [
     "chercher à",
