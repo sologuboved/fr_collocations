@@ -1119,6 +1119,10 @@
       "trad": null
     },
     {
+      "mot": "se traduire par",
+      "trad": "привѣсти къ, проявиться въ"
+    },
+    {
       "mot": "sous l’effet de qqch.",
       "trad": "подъ воздѣйствіемъ"
     },
@@ -1407,6 +1411,16 @@
     {
       "mot": "un coup médiatique",
       "trad": "media buzz"
+    }
+  ],
+  "devoirs": [
+    {
+      "mot": "contraindre qqn. à faire qqch. / être contraint de faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "qqch. n'ai plus à faire",
+      "trad": "нѣчто уже не нужно дѣлать"
     }
   ],
   "divers": [
@@ -2627,6 +2641,10 @@
     {
       "mot": "sous forme de qqch.",
       "trad": "въ формѣ"
+    },
+    {
+      "mot": "sous le couvert de qqch.",
+      "trad": "подъ видомъ, подъ прикрытіемъ"
     },
     {
       "mot": "sous pretéxte que",
@@ -5061,6 +5079,96 @@
       "trad": "given that"
     }
   ],
+  "registre": [
+    {
+      "mot": "bouffer • manger • se restaurer",
+      "trad": null
+    },
+    {
+      "mot": "casse-pied • ennuyeux • fâcheux",
+      "trad": null
+    },
+    {
+      "mot": "cavaler • se sauver • s'enfuir",
+      "trad": null
+    },
+    {
+      "mot": "cinglé • fou • aliéné",
+      "trad": null
+    },
+    {
+      "mot": "crêcher • habiter • loger",
+      "trad": null
+    },
+    {
+      "mot": "drôle • marrant • désopilant",
+      "trad": null
+    },
+    {
+      "mot": "flemmard • paresseux • indolent",
+      "trad": null
+    },
+    {
+      "mot": "friqué • riche • opulent",
+      "trad": null
+    },
+    {
+      "mot": "la trouille • la peur • l'appréhension",
+      "trad": null
+    },
+    {
+      "mot": "moche • laid • hideux",
+      "trad": null
+    },
+    {
+      "mot": "piger • comprendre • discerner",
+      "trad": null
+    },
+    {
+      "mot": "piquer • voler • dérober",
+      "trad": null
+    },
+    {
+      "mot": "se gourer • se tromper • se fourvoyer",
+      "trad": null
+    },
+    {
+      "mot": "se pieuter • se coucher • s'aliter",
+      "trad": null
+    },
+    {
+      "mot": "un boulot • un travail • un profession",
+      "trad": null
+    },
+    {
+      "mot": "un bouquin • un livre • un ouvrage",
+      "trad": null
+    },
+    {
+      "mot": "un pépin • un ennui • un désagrément",
+      "trad": null
+    },
+    {
+      "mot": "une bagnole • une voiture • un véhicule",
+      "trad": null
+    },
+    {
+      "mot": "une baraque • une maison • une demeure",
+      "trad": null
+    },
+    {
+      "mot": "une bécane • un vélo • une bicyclette",
+      "trad": null
+    },
+    {
+      "mot": "une pompe • une chaussure • un soulier",
+      "trad": null
+    },
+    {
+      "mot": "une veine • une chance • une fortune",
+      "trad": null
+    }
+  ],
   "rien": [
     {
       "mot": "Ça n'a rien à faire ici.",
@@ -5547,96 +5655,6 @@
     {
       "mot": "vivre des épreuves",
       "trad": "пережить испытанія"
-    }
-  ],
-  "style": [
-    {
-      "mot": "bouffer • manger • se restaurer",
-      "trad": null
-    },
-    {
-      "mot": "casse-pied • ennuyeux • fâcheux",
-      "trad": null
-    },
-    {
-      "mot": "cavaler • se sauver • s'enfuir",
-      "trad": null
-    },
-    {
-      "mot": "cinglé • fou • aliéné",
-      "trad": null
-    },
-    {
-      "mot": "crêcher • habiter • loger",
-      "trad": null
-    },
-    {
-      "mot": "drôle • marrant • désopilant",
-      "trad": null
-    },
-    {
-      "mot": "flemmard • paresseux • indolent",
-      "trad": null
-    },
-    {
-      "mot": "friqué • riche • opulent",
-      "trad": null
-    },
-    {
-      "mot": "la trouille • la peur • l'appréhension",
-      "trad": null
-    },
-    {
-      "mot": "moche • laid • hideux",
-      "trad": null
-    },
-    {
-      "mot": "piger • comprendre • discerner",
-      "trad": null
-    },
-    {
-      "mot": "piquer • voler • dérober",
-      "trad": null
-    },
-    {
-      "mot": "se gourer • se tromper • se fourvoyer",
-      "trad": null
-    },
-    {
-      "mot": "se pieuter • se coucher • s'aliter",
-      "trad": null
-    },
-    {
-      "mot": "un boulot • un travail • un profession",
-      "trad": null
-    },
-    {
-      "mot": "un bouquin • un livre • un ouvrage",
-      "trad": null
-    },
-    {
-      "mot": "un pépin • un ennui • un désagrément",
-      "trad": null
-    },
-    {
-      "mot": "une bagnole • une voiture • un véhicule",
-      "trad": null
-    },
-    {
-      "mot": "une baraque • une maison • une demeure",
-      "trad": null
-    },
-    {
-      "mot": "une bécane • un vélo • une bicyclette",
-      "trad": null
-    },
-    {
-      "mot": "une pompe • une chaussure • un soulier",
-      "trad": null
-    },
-    {
-      "mot": "une veine • une chance • une fortune",
-      "trad": null
     }
   ],
   "temps": [

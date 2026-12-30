@@ -286,6 +286,7 @@ Résultat, ~ Въ рѣзультатѣ
 résulter de
 s'efforcer de faire qqch. ~ стремиться, стараться
 s'expliquer par
+se traduire par ~ привѣсти къ, проявиться въ
 sous l’effet de qqch. ~ подъ воздѣйствіемъ
 venir | provenir de
 viser à faire qqch.
@@ -495,6 +496,10 @@ un petit village à 32 kilomètres à vol d’oiseau au nord-est de Besançon
 un peu partout ~ just about everywhere
 voir qqch. d’un peu plus près ~ a little more closely
 vu de près ~ при ближайшемъ рассмотреніи
+
+DEVOIRS
+contraindre qqn. à faire qqch. / être contraint de faire qqch.
+qqch. n'ai plus à faire ~ нѣчто уже не нужно дѣлать
 
 DIVERS
 , à tort d’ailleurs ~ къ тому же ошибочный
@@ -717,6 +722,7 @@ sans fin ni cesse
 sans peine ~ безъ труда
 se mettre à faire qqch. ~ приняться за
 sous forme de qqch. ~ въ формѣ
+sous le couvert de qqch. ~ подъ видомъ, подъ прикрытіемъ
 sous pretéxte que
 sous toutes les coutures ~ from every angle
 sur la pointe des pieds ~ на цыпочкахъ
@@ -1352,6 +1358,30 @@ comporter (deux phases) ~ состоять изъ
 dresser (une liste) ~ составить
 renfermer (une collection unique) ~ содержать
 
+REGISTRE
+bouffer • manger • se restaurer
+casse-pied • ennuyeux • fâcheux
+cavaler • se sauver • s'enfuir
+cinglé • fou • aliéné
+crêcher • habiter • loger
+drôle • marrant • désopilant
+flemmard • paresseux • indolent
+friqué • riche • opulent
+la trouille • la peur • l'appréhension
+moche • laid • hideux
+piger • comprendre • discerner
+piquer • voler • dérober
+se gourer • se tromper • se fourvoyer
+se pieuter • se coucher • s'aliter
+un boulot • un travail • un profession
+un bouquin • un livre • un ouvrage
+un pépin • un ennui • un désagrément
+une bagnole • une voiture • un véhicule
+une baraque • une maison • une demeure
+une bécane • un vélo • une bicyclette
+une pompe • une chaussure • un soulier
+une veine • une chance • une fortune
+
 RÉUSSITES
 avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.
 avoir grand-peine à faire qqch. ~ съ большимъ трудомъ
@@ -1477,30 +1507,6 @@ subir | pâtir [lit.] ~ подвергаться, претерпѣвать
 sujet à qqch. ~ быть подверженнымъ / склоннымъ къ чему-либо
 susciter ~ вызывать
 vivre des épreuves ~ пережить испытанія
-
-STYLE
-bouffer • manger • se restaurer
-casse-pied • ennuyeux • fâcheux
-cavaler • se sauver • s'enfuir
-cinglé • fou • aliéné
-crêcher • habiter • loger
-drôle • marrant • désopilant
-flemmard • paresseux • indolent
-friqué • riche • opulent
-la trouille • la peur • l'appréhension
-moche • laid • hideux
-piger • comprendre • discerner
-piquer • voler • dérober
-se gourer • se tromper • se fourvoyer
-se pieuter • se coucher • s'aliter
-un boulot • un travail • un profession
-un bouquin • un livre • un ouvrage
-un pépin • un ennui • un désagrément
-une bagnole • une voiture • un véhicule
-une baraque • une maison • une demeure
-une bécane • un vélo • une bicyclette
-une pompe • une chaussure • un soulier
-une veine • une chance • une fortune
 
 TEMPS
 (deux fois) de suite ~ подрядъ
