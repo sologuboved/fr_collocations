@@ -40,7 +40,7 @@ def main(order_collocations=True, order_synonymes=True, order_coi=True):
 
 if __name__ == '__main__':
     main(
-        # order_collocations=False,
-        order_synonymes=False,
-        order_coi=False,
+        order_collocations=False,
+        # order_synonymes=False,
+        # order_coi=False,
     )

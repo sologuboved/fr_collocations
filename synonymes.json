@@ -276,6 +276,11 @@
     "rechercher | faire des recherches",
     "se renseigner"
   ],
+  "learn": [
+    "(s')enquérir de",
+    "(se) renseigner sur",
+    "s'instruire de / dans / par [source] sur [cible]"
+  ],
   "list": [
     "dresser une liste",
     "énumérer",
