@@ -1,66 +1,6 @@
 {
   "actions": [
     {
-      "mot": "Bien fait pour lui.",
-      "trad": "Serves him right."
-    },
-    {
-      "mot": "C’est l’opinion vers laquelle je penche actuellement.",
-      "trad": "This is the opinion I currently lean toward."
-    },
-    {
-      "mot": "Il faudra que je fasse avec.",
-      "trad": "I'll have to deal with it."
-    },
-    {
-      "mot": "Il n'en fallait pas plus pour faire qqch.",
-      "trad": "Ничего больше не нужно было, чтобы..."
-    },
-    {
-      "mot": "Il nous tarde déjà !",
-      "trad": "Мы уже с нетерпением ждем!"
-    },
-    {
-      "mot": "J'ai cru voir un fantôme.",
-      "trad": null
-    },
-    {
-      "mot": "J'ai dû faire qqch.",
-      "trad": "Должно быть, я..."
-    },
-    {
-      "mot": "Je n'en suis pas à faire qqch.",
-      "trad": "I'm not at the point yet of doing sth."
-    },
-    {
-      "mot": "Je ne t'avais jamais vu cet air.",
-      "trad": "I had never seen you look like that."
-    },
-    {
-      "mot": "Je verrais bien qqn. faire qqch.",
-      "trad": "Легко могу себѣ представить, какъ..."
-    },
-    {
-      "mot": "J’ai cru tout d’abord à une comète d’un genre spécial.",
-      "trad": null
-    },
-    {
-      "mot": "Ma sœur me fait de la peine.",
-      "trad": "Мнѣ жаль мою сестру."
-    },
-    {
-      "mot": "Nous aviserons plus tard. | J'aviserai.",
-      "trad": "We'll decide later. | Тогда и подумаю."
-    },
-    {
-      "mot": "Pas que j'aie spécialement fait qqch. ...",
-      "trad": "Не то чтобы я особенно (въ прошломъ)"
-    },
-    {
-      "mot": "Vous n'avez plus de faire qqch.",
-      "trad": "Вамъ больше не нужно..."
-    },
-    {
       "mot": "actionner un moyen de défense",
       "trad": "задѣйствовать"
     },
@@ -81,6 +21,22 @@
       "trad": null
     },
     {
+      "mot": "avoir tout intérêt à faire qqch.",
+      "trad": "it is in his best interest"
+    },
+    {
+      "mot": "Bien fait pour lui.",
+      "trad": "Serves him right."
+    },
+    {
+      "mot": "C'est l'opinion vers laquelle je penche actuellement.",
+      "trad": "This is the opinion I currently lean toward."
+    },
+    {
+      "mot": "décider qqn. à faire qqch.",
+      "trad": "убѣдить, сподвигнуть"
+    },
+    {
       "mot": "dispenser qqn. de faire qqch.",
       "trad": "освобождать отъ обязанности"
     },
@@ -89,8 +45,40 @@
       "trad": null
     },
     {
-      "mot": "décider qqn. à faire qqch.",
-      "trad": "убѣдить, сподвигнуть"
+      "mot": "être bien décidée à s'en occuper",
+      "trad": "твердо рѣшить этимъ заняться"
+    },
+    {
+      "mot": "être bien placée pour faire qqch.",
+      "trad": "быть вправѣ"
+    },
+    {
+      "mot": "être censé faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "être contraint de faire qqch.",
+      "trad": "быть вынужденнымъ"
+    },
+    {
+      "mot": "être en train de faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "être forcé de faire qqch.",
+      "trad": "have to"
+    },
+    {
+      "mot": "être seul(e) à faire qqch.",
+      "trad": "be the only one who"
+    },
+    {
+      "mot": "être sur le point | en passe de faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "être taxé de légèreté",
+      "trad": "получить упрекъ въ"
     },
     {
       "mot": "faire confiance à qqch. | ne pas s'y fier beaucoup.",
@@ -121,12 +109,48 @@
       "trad": "возвести что-н. к кому-н./чему-н."
     },
     {
-      "mot": "forcer qqn. à faire qqch. | pousser qqn. à faire qqch.",
-      "trad": "drive smb. to do sth."
+      "mot": "ignorer n'avoir pas fait qqch.",
+      "trad": "be unaware of having failed to do something"
     },
     {
-      "mot": "ignorer n’avoir pas fait qqch.",
-      "trad": "be unaware of having failed to do something"
+      "mot": "Il faudra que je fasse avec.",
+      "trad": "I'll have to deal with it."
+    },
+    {
+      "mot": "Il n'en fallait pas plus pour faire qqch.",
+      "trad": "Ничего больше не нужно было, чтобы..."
+    },
+    {
+      "mot": "Il nous tarde déjà !",
+      "trad": "Мы уже с нетерпением ждем!"
+    },
+    {
+      "mot": "J'ai cru tout d'abord à une comète d'un genre spécial.",
+      "trad": null
+    },
+    {
+      "mot": "J'ai cru voir un fantôme.",
+      "trad": null
+    },
+    {
+      "mot": "J'ai dû faire qqch.",
+      "trad": "Должно быть, я..."
+    },
+    {
+      "mot": "Je n'en suis pas à faire qqch.",
+      "trad": "I'm not at the point yet of doing sth."
+    },
+    {
+      "mot": "Je ne t'avais jamais vu cet air.",
+      "trad": "I had never seen you look like that."
+    },
+    {
+      "mot": "Je verrais bien qqn. faire qqch.",
+      "trad": "Легко могу себѣ представить, какъ..."
+    },
+    {
+      "mot": "Ma sœur me fait de la peine.",
+      "trad": "Мнѣ жаль мою сестру."
     },
     {
       "mot": "me / te / la traiter d'égoïste",
@@ -135,6 +159,10 @@
     {
       "mot": "n'en avoir que faire",
       "trad": "couldn't care less"
+    },
+    {
+      "mot": "ne pas avoir à faire qqch.",
+      "trad": "not have to"
     },
     {
       "mot": "ne pas pouvoir se résoudre à faire qqch. / à ce que",
@@ -149,23 +177,31 @@
       "trad": "не подозрѣвать"
     },
     {
+      "mot": "Nous aviserons plus tard. | J'aviserai.",
+      "trad": "We'll decide later. | Тогда и подумаю."
+    },
+    {
+      "mot": "Pas que j'aie spécialement fait qqch. ...",
+      "trad": "Не то чтобы я особенно (въ прошломъ)"
+    },
+    {
       "mot": "pour te changer les idées",
       "trad": "чтобы тебѣ развѣяться"
+    },
+    {
+      "mot": "prendre la peine de",
+      "trad": "удосужиться"
     },
     {
       "mot": "prendre qqch. pour qqch.",
       "trad": null
     },
     {
-      "mot": "pretendre faire qqch.",
+      "mot": "prétendre avoir vu",
       "trad": null
     },
     {
-      "mot": "pris la peine de",
-      "trad": "удосужиться"
-    },
-    {
-      "mot": "prétendre avoir vu",
+      "mot": "pretendre faire qqch.",
       "trad": null
     },
     {
@@ -217,23 +253,15 @@
       "trad": null
     },
     {
-      "mot": "se tenir à qqch.",
-      "trad": "to stick to something"
+      "mot": "se soucier peu de faire qqch.",
+      "trad": "мало заботиться о томъ, чтобы"
     },
     {
       "mot": "tendre vers qqch. | se diriger plutôt vers",
       "trad": "склоняться къ"
     },
     {
-      "mot": "tenir à qqn.",
-      "trad": "care about someone"
-    },
-    {
-      "mot": "tenu pour [adjectif]",
-      "trad": "be considered"
-    },
-    {
-      "mot": "tout ce que nous n’aurions pas manqué de faire à leur place",
+      "mot": "tout ce que nous n'aurions pas manqué de faire à leur place",
       "trad": "всё то, что мы не преминули бы сдѣлать на ихъ мѣстѣ"
     },
     {
@@ -241,40 +269,12 @@
       "trad": null
     },
     {
+      "mot": "Vous n'avez plus de faire qqch.",
+      "trad": "Вамъ больше не нужно..."
+    },
+    {
       "mot": "y aller fort",
       "trad": "перегибать палку"
-    },
-    {
-      "mot": "être bien décidée à s'en occuper",
-      "trad": "твердо рѣшить этимъ заняться"
-    },
-    {
-      "mot": "être bien placée pour faire qqch.",
-      "trad": "быть вправѣ"
-    },
-    {
-      "mot": "être censé faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "être contraint de faire qqch.",
-      "trad": "быть вынужденнымъ"
-    },
-    {
-      "mot": "être en train de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "être forcé de faire qqch.",
-      "trad": "have to"
-    },
-    {
-      "mot": "être sur le point | en passe de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "être taxé de légèreté",
-      "trad": "получить упрекъ въ"
     }
   ],
   "adverbes": [
@@ -287,20 +287,32 @@
       "trad": "distinctly"
     },
     {
-      "mot": "Je crois fermement que",
-      "trad": null
-    },
-    {
       "mot": "[J'aime] particulièrement",
       "trad": null
     },
     {
-      "mot": "[la présence de cathares en Navarre n’est] aucunement [avérée]",
+      "mot": "[la présence de cathares en Navarre n'est] aucunement [avérée]",
       "trad": null
     },
     {
       "mot": "[se consacrer] uniquement [à]",
       "trad": null
+    },
+    {
+      "mot": "à l'unanimité",
+      "trad": "единодушно"
+    },
+    {
+      "mot": "à la demande",
+      "trad": "по требованію"
+    },
+    {
+      "mot": "à la légère",
+      "trad": "легкомысленно, легко"
+    },
+    {
+      "mot": "à tâtons",
+      "trad": "наощупь"
     },
     {
       "mot": "accessoirement",
@@ -351,6 +363,10 @@
       "trad": "совмѣстно"
     },
     {
+      "mot": "consciemment",
+      "trad": null
+    },
+    {
       "mot": "conserver précieusement",
       "trad": "бережно хранить"
     },
@@ -395,8 +411,16 @@
       "trad": "hopelessly"
     },
     {
+      "mot": "diamétralement opposé",
+      "trad": null
+    },
+    {
       "mot": "dûment",
       "trad": "duly"
+    },
+    {
+      "mot": "écarter dédaigneusement qqch.",
+      "trad": "презрительно отмахнуться отъ"
     },
     {
       "mot": "effectivement",
@@ -423,6 +447,10 @@
       "trad": null
     },
     {
+      "mot": "éventuellement",
+      "trad": "по обстоятельствамъ, возможно"
+    },
+    {
       "mot": "exagérément",
       "trad": "exaggeratedly"
     },
@@ -431,8 +459,20 @@
       "trad": "explicitely"
     },
     {
+      "mot": "expressément",
+      "trad": "эксплицитно; нарочно, специально"
+    },
+    {
       "mot": "extrêmement",
       "trad": null
+    },
+    {
+      "mot": "fâcheusement",
+      "trad": "annoyingly"
+    },
+    {
+      "mot": "farouchement",
+      "trad": "яростно"
     },
     {
       "mot": "financièrement",
@@ -443,16 +483,16 @@
       "trad": "безумно"
     },
     {
+      "mot": "foncièrement",
+      "trad": "fundamentally"
+    },
+    {
       "mot": "froidement",
       "trad": "холодно"
     },
     {
       "mot": "furtivement <-> ouvertement",
       "trad": null
-    },
-    {
-      "mot": "fâcheusement",
-      "trad": "annoyingly"
     },
     {
       "mot": "grammaticalement",
@@ -471,8 +511,16 @@
       "trad": "неизбежно, безошибочно"
     },
     {
+      "mot": "impunément",
+      "trad": "безнаказанно"
+    },
+    {
       "mot": "incontestablement",
       "trad": "несомнѣнно, безспорно"
+    },
+    {
+      "mot": "indépendamment",
+      "trad": null
     },
     {
       "mot": "infiniment",
@@ -491,8 +539,20 @@
       "trad": null
     },
     {
+      "mot": "Je crois fermement que",
+      "trad": null
+    },
+    {
       "mot": "joliment",
       "trad": "beautifully"
+    },
+    {
+      "mot": "latéralement",
+      "trad": "сбоку"
+    },
+    {
+      "mot": "légitimement",
+      "trad": null
     },
     {
       "mot": "lentement et sûrement",
@@ -504,10 +564,6 @@
     },
     {
       "mot": "logiquement",
-      "trad": null
-    },
-    {
-      "mot": "légitimement",
       "trad": null
     },
     {
@@ -527,12 +583,12 @@
       "trad": null
     },
     {
-      "mot": "modestement",
-      "trad": "скромно"
-    },
-    {
       "mot": "mélancoliquement",
       "trad": null
+    },
+    {
+      "mot": "modestement",
+      "trad": "скромно"
     },
     {
       "mot": "notamment",
@@ -555,11 +611,23 @@
       "trad": null
     },
     {
+      "mot": "patiemment",
+      "trad": "patiently"
+    },
+    {
       "mot": "pleinement",
       "trad": "полностью"
     },
     {
       "mot": "pratiquement",
+      "trad": null
+    },
+    {
+      "mot": "précipitamment | en hâte",
+      "trad": "поспѣшно"
+    },
+    {
+      "mot": "prématurément",
       "trad": null
     },
     {
@@ -575,14 +643,6 @@
       "trad": null
     },
     {
-      "mot": "précipitamment | en hâte",
-      "trad": "поспѣшно"
-    },
-    {
-      "mot": "prématurément",
-      "trad": null
-    },
-    {
       "mot": "quasiment",
       "trad": "практически, почти что"
     },
@@ -593,6 +653,10 @@
     {
       "mot": "rigoureusement",
       "trad": null
+    },
+    {
+      "mot": "signifier au concret",
+      "trad": "mean concretely"
     },
     {
       "mot": "silencieusement <-> à voix haute",
@@ -611,6 +675,10 @@
       "trad": null
     },
     {
+      "mot": "solennellement",
+      "trad": "solemnly"
+    },
+    {
       "mot": "spécialement",
       "trad": null
     },
@@ -624,6 +692,10 @@
     },
     {
       "mot": "suffisamment",
+      "trad": null
+    },
+    {
+      "mot": "symétriquement",
       "trad": null
     },
     {
@@ -673,33 +745,17 @@
     {
       "mot": "vraisemblablement",
       "trad": "presumably"
-    },
-    {
-      "mot": "à la demande",
-      "trad": "по требованію"
-    },
-    {
-      "mot": "à la légère",
-      "trad": "легкомысленно, легко"
-    },
-    {
-      "mot": "à l’unanimité",
-      "trad": "единодушно"
-    },
-    {
-      "mot": "à tâtons",
-      "trad": "наощупь"
-    },
-    {
-      "mot": "écarter dédaigneusement qqch.",
-      "trad": "презрительно отмахнуться отъ"
-    },
-    {
-      "mot": "éventuellement",
-      "trad": "по обстоятельствамъ, возможно"
     }
   ],
   "arrivées": [
+    {
+      "mot": "à laquelle, esprit curieux, il lui était arrivé de penser",
+      "trad": null
+    },
+    {
+      "mot": "ce qui lui est arrivé",
+      "trad": null
+    },
     {
       "mot": "Comment ça a pu arriver ?",
       "trad": null
@@ -713,8 +769,16 @@
       "trad": "I happen to / I occasionally ..."
     },
     {
+      "mot": "n'arriver pas à faire qqch.",
+      "trad": null
+    },
+    {
       "mot": "Qu'est-ce qui est arrivé ?",
       "trad": null
+    },
+    {
+      "mot": "quoi qu'il arrive",
+      "trad": "что бы ни случилось"
     },
     {
       "mot": "T'est-il déjà arrivé de faire qqch. ?",
@@ -723,25 +787,55 @@
     {
       "mot": "Vous est-il déjà arrivé de faire qqch. ?",
       "trad": null
-    },
+    }
+  ],
+  "avis": [
     {
-      "mot": "ce qui lui est arrivé",
+      "mot": "à en croire qqn. / qqch.",
       "trad": null
     },
     {
-      "mot": "n'arriver pas à faire qqch.",
+      "mot": "à mon avis",
       "trad": null
     },
     {
-      "mot": "quoi qu'il arrive",
-      "trad": "что бы ни случилось"
+      "mot": "à mon sens",
+      "trad": null
     },
     {
-      "mot": "à laquelle, esprit curieux, il lui était arrivé de penser",
+      "mot": "aux yeux de qqn. | à travers les yeux de qqn.",
+      "trad": null
+    },
+    {
+      "mot": "comme j'inclinerais à le penser",
+      "trad": "as I should be inclined to think"
+    },
+    {
+      "mot": "d'après qqn.",
+      "trad": null
+    },
+    {
+      "mot": "de mon point de vue,",
+      "trad": null
+    },
+    {
+      "mot": "pour autant que je me souvienne | puisse en juger | pour autant que je sache,",
+      "trad": "as far as I remember / can judge / know"
+    },
+    {
+      "mot": "selon qqn. / qqch.",
       "trad": null
     }
   ],
   "cas": [
+    {
+      "mot": "à l'occasion de",
+      "trad": "по случаю"
+    },
+    {
+      "mot": "à la rigueur",
+      "trad": "strictly speaking"
+    },
     {
       "mot": "au cas où | à tout hasard",
       "trad": "just in case"
@@ -771,6 +865,10 @@
       "trad": "въ случаѣ необходимости"
     },
     {
+      "mot": "en l'occurrence",
+      "trad": "in this specific instance, as it happens, as a matter of fact"
+    },
+    {
       "mot": "en tout cas",
       "trad": null
     },
@@ -787,20 +885,8 @@
       "trad": "ни въ коемъ случаѣ"
     },
     {
-      "mot": "selon le cas",
-      "trad": "depending on the case"
-    },
-    {
-      "mot": "suivant le cas / selon les cas",
+      "mot": "suivant le cas / selon le cas",
       "trad": null
-    },
-    {
-      "mot": "à l'occasion de",
-      "trad": "по случаю"
-    },
-    {
-      "mot": "à la rigueur",
-      "trad": "strictly speaking"
     }
   ],
   "causalité": [
@@ -809,36 +895,24 @@
       "trad": null
     },
     {
-      "mot": "C'est bien pour ça que",
-      "trad": "Именно поэтому"
-    },
-    {
-      "mot": "C'est que [indicatif]",
-      "trad": "this is because"
-    },
-    {
-      "mot": "Et le but où nous tendons, qui nous dit que d’autres ne l’ont pas déjà atteint ?",
+      "mot": "à cause de",
       "trad": null
     },
     {
-      "mot": "Il en résulte de...",
-      "trad": "This has resulted in"
-    },
-    {
-      "mot": "Il résulte de tout cela que",
+      "mot": "à l'intention de",
       "trad": null
     },
     {
-      "mot": "Quelle est la cause | l'origine | la raison de ... ?",
-      "trad": null
+      "mot": "à la clef",
+      "trad": "въ видѣ неизбежнаго слѣдствія"
     },
     {
-      "mot": "Quelle raison lui trouver ?",
-      "trad": "Какъ его объяснить?"
+      "mot": "à la suite de",
+      "trad": "въ результатѣ"
     },
     {
-      "mot": "Résultat,",
-      "trad": "Въ рѣзультатѣ"
+      "mot": "à vouloir ainsi faire qqch.",
+      "trad": "изъ-за такихъ-то дѣйствій"
     },
     {
       "mot": "aboutir à des spéculations prématurées",
@@ -877,6 +951,14 @@
       "trad": null
     },
     {
+      "mot": "C'est bien pour ça que",
+      "trad": "Именно поэтому"
+    },
+    {
+      "mot": "C'est que [indicatif]",
+      "trad": "this is because"
+    },
+    {
       "mot": "causer",
       "trad": null
     },
@@ -905,6 +987,10 @@
       "trad": null
     },
     {
+      "mot": "de ce fait",
+      "trad": "такимъ образомъ"
+    },
+    {
       "mot": "de la sorte",
       "trad": "такимъ образомъ"
     },
@@ -913,15 +999,15 @@
       "trad": "cъ тѣмъ, чтобы"
     },
     {
+      "mot": "découler de проистекать",
+      "trad": null
+    },
+    {
       "mot": "des conséquences | effets | suites",
       "trad": null
     },
     {
       "mot": "developper",
-      "trad": null
-    },
-    {
-      "mot": "découler de проистекать",
       "trad": null
     },
     {
@@ -933,6 +1019,10 @@
       "trad": null
     },
     {
+      "mot": "Et le but où nous tendons, qui nous dit que d'autres ne l'ont pas déjà atteint ?",
+      "trad": null
+    },
+    {
       "mot": "et pour cause",
       "trad": "и небезпричинно"
     },
@@ -941,107 +1031,11 @@
       "trad": "and for a good reason"
     },
     {
-      "mot": "favoriser ; Le site est favorisé par de nombreux transports.",
-      "trad": "способствовать"
-    },
-    {
-      "mot": "grâce à",
-      "trad": null
-    },
-    {
-      "mot": "n’impliquer nullement que",
-      "trad": "does not in any way imply that"
-    },
-    {
-      "mot": "occasionner",
-      "trad": null
-    },
-    {
-      "mot": "permettre de",
-      "trad": null
-    },
-    {
-      "mot": "procurer",
-      "trad": null
-    },
-    {
-      "mot": "produire",
-      "trad": null
-    },
-    {
-      "mot": "projeter de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "provoquer",
-      "trad": null
-    },
-    {
-      "mot": "prévoir de faire qqch.",
-      "trad": "планировать"
-    },
-    {
-      "mot": "prêter à conséquences",
-      "trad": null
-    },
-    {
-      "mot": "puisque",
-      "trad": "поскольку"
-    },
-    {
-      "mot": "rendre + adjectif",
-      "trad": null
-    },
-    {
-      "mot": "résulter de",
-      "trad": null
-    },
-    {
-      "mot": "s'efforcer de faire qqch.",
-      "trad": "стремиться, стараться"
-    },
-    {
-      "mot": "s'expliquer par",
-      "trad": null
-    },
-    {
-      "mot": "sous l’effet de qqch.",
-      "trad": "подъ воздѣйствіемъ"
-    },
-    {
-      "mot": "venir | provenir de",
-      "trad": null
-    },
-    {
-      "mot": "viser qqn.",
-      "trad": "быть направленным на кого-нибудь"
-    },
-    {
-      "mot": "viser à faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "à cause de",
-      "trad": null
-    },
-    {
-      "mot": "à l'intention de",
-      "trad": null
-    },
-    {
-      "mot": "à la clef",
-      "trad": "въ видѣ неизбежнаго слѣдствія"
-    },
-    {
-      "mot": "à la suite de",
-      "trad": "въ результатѣ"
-    },
-    {
-      "mot": "à vouloir ainsi faire qqch.",
-      "trad": "изъ-за такихъ-то дѣйствій"
-    },
-    {
       "mot": "étant donné que",
+      "trad": null
+    },
+    {
+      "mot": "être à l'origine de",
       "trad": null
     },
     {
@@ -1061,11 +1055,127 @@
       "trad": null
     },
     {
-      "mot": "être à l'origine de",
+      "mot": "favoriser ; Le site est favorisé par de nombreux transports.",
+      "trad": "способствовать"
+    },
+    {
+      "mot": "grâce à | à la faveur de",
       "trad": null
+    },
+    {
+      "mot": "Il en résulte de...",
+      "trad": "This has resulted in"
+    },
+    {
+      "mot": "Il résulte de tout cela que",
+      "trad": null
+    },
+    {
+      "mot": "Il s'en suit que",
+      "trad": "отсюда слѣдуетъ, что"
+    },
+    {
+      "mot": "n'impliquer nullement que",
+      "trad": "does not in any way imply that"
+    },
+    {
+      "mot": "occasionner",
+      "trad": null
+    },
+    {
+      "mot": "par conséquent",
+      "trad": null
+    },
+    {
+      "mot": "permettre de",
+      "trad": null
+    },
+    {
+      "mot": "prêter à conséquences",
+      "trad": null
+    },
+    {
+      "mot": "prévoir de faire qqch.",
+      "trad": "планировать"
+    },
+    {
+      "mot": "procurer",
+      "trad": null
+    },
+    {
+      "mot": "produire",
+      "trad": null
+    },
+    {
+      "mot": "projeter de faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "provoquer",
+      "trad": null
+    },
+    {
+      "mot": "puisque",
+      "trad": "поскольку"
+    },
+    {
+      "mot": "Quelle est la cause | l'origine | la raison de ... ?",
+      "trad": null
+    },
+    {
+      "mot": "Quelle raison lui trouver ?",
+      "trad": "Какъ его объяснить?"
+    },
+    {
+      "mot": "rendre + adjectif",
+      "trad": null
+    },
+    {
+      "mot": "Résultat,",
+      "trad": "Въ рѣзультатѣ"
+    },
+    {
+      "mot": "résulter de",
+      "trad": null
+    },
+    {
+      "mot": "s'efforcer de faire qqch.",
+      "trad": "стремиться, стараться"
+    },
+    {
+      "mot": "s'expliquer par",
+      "trad": null
+    },
+    {
+      "mot": "se traduire par",
+      "trad": "привѣсти къ, проявиться въ"
+    },
+    {
+      "mot": "sous l'effet de qqch.",
+      "trad": "подъ воздѣйствіемъ"
+    },
+    {
+      "mot": "venir | provenir de",
+      "trad": null
+    },
+    {
+      "mot": "viser à faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "viser qqn.",
+      "trad": "быть направленным на кого-нибудь"
     }
   ],
   "concessions": [
+    {
+      "mot": "alors que",
+      "trad": "даромъ что, тогда какъ"
+    },
+    {
+      "mot": "au mépris des",
+      "trad": "не считаясь съ"
+    },
     {
       "mot": "Aucune femme n'a été élue présidente de la République en France quoique Ségolène Royal ait failli l'être en 2007.",
       "trad": null
@@ -1077,6 +1187,18 @@
     {
       "mot": "Bien que n'étant pas vraiment un mathématicien professionnel, il...",
       "trad": null
+    },
+    {
+      "mot": "cependant | néanmoins | pour autant | pourtant | toutefois",
+      "trad": "however"
+    },
+    {
+      "mot": "de toute manière | de toute façon | en tout état de cause | quoi qu'il en soit",
+      "trad": "anyway"
+    },
+    {
+      "mot": "en dépit de",
+      "trad": "in spite of"
     },
     {
       "mot": "Encore que ceux qui ont une formation réussissent très bien.",
@@ -1095,36 +1217,20 @@
       "trad": "сколько бы ни / как бы ни"
     },
     {
-      "mot": "Même si les partis politiques revendiquent la parité, il y a trop peu de femmes élues.",
+      "mot": "malgré tout",
       "trad": null
     },
     {
-      "mot": "alors que",
-      "trad": "даромъ что, тогда какъ"
-    },
-    {
-      "mot": "au mépris des",
-      "trad": "не считаясь съ"
-    },
-    {
-      "mot": "cependant | néanmoins | pour autant | pourtant | toutefois",
-      "trad": "however"
-    },
-    {
-      "mot": "de toute manière | de toute façon | en tout état de cause | quoi qu'il en soit",
-      "trad": "anyway"
-    },
-    {
-      "mot": "en dépit de",
-      "trad": "in spite of"
-    },
-    {
-      "mot": "malgré tout",
+      "mot": "Même si les partis politiques revendiquent la parité, il y a trop peu de femmes élues.",
       "trad": null
     },
     {
       "mot": "ou tout au moins",
       "trad": "или, по крайней мѣрѣ"
+    },
+    {
+      "mot": "Quand bien même ce serait le cas,",
+      "trad": "even if"
     },
     {
       "mot": "quand même | en tout cas",
@@ -1140,6 +1246,14 @@
     }
   ],
   "conditions": [
+    {
+      "mot": "à condition de / que",
+      "trad": null
+    },
+    {
+      "mot": "à moins de / que",
+      "trad": null
+    },
     {
       "mot": "J'accepte votre proposition, sous réserve que",
       "trad": null
@@ -1165,16 +1279,12 @@
       "trad": null
     },
     {
-      "mot": "si l’occasion lui en est donnée",
+      "mot": "si et seulement si",
+      "trad": "iff"
+    },
+    {
+      "mot": "si l'occasion lui en est donnée",
       "trad": "если представится случай (это сдѣлать)"
-    },
-    {
-      "mot": "à condition de / que",
-      "trad": null
-    },
-    {
-      "mot": "à moins de / que",
-      "trad": null
     }
   ],
   "considérations": [
@@ -1185,6 +1295,14 @@
     {
       "mot": "(se) tenir au courant",
       "trad": null
+    },
+    {
+      "mot": "À croire que",
+      "trad": "It was as if"
+    },
+    {
+      "mot": "Comment croire que...",
+      "trad": "Какъ можно повѣрить, что..."
     },
     {
       "mot": "compte tenu de qqch.",
@@ -1233,10 +1351,6 @@
     {
       "mot": "tenir pour nul",
       "trad": "dismiss"
-    },
-    {
-      "mot": "À croire que",
-      "trad": "It was as if"
     }
   ],
   "coopération": [
@@ -1267,6 +1381,18 @@
       "trad": "рывками"
     },
     {
+      "mot": "à coup sûr",
+      "trad": "навѣрняка"
+    },
+    {
+      "mot": "à coup(s) de",
+      "trad": "при помощи"
+    },
+    {
+      "mot": "à tous les coups",
+      "trad": "every time"
+    },
+    {
       "mot": "après coup",
       "trad": "заднимъ числомъ, постфактумъ"
     },
@@ -1291,12 +1417,12 @@
       "trad": "by the same token, заодно"
     },
     {
-      "mot": "mais en effet, un coup d’œil s’impose",
+      "mot": "mais en effet, un coup d'œil s'impose",
       "trad": "it is certainly worth taking a look"
     },
     {
       "mot": "pour le coup",
-      "trad": "dans ce cas précis"
+      "trad": "на этотъ разъ"
     },
     {
       "mot": "sur le coup",
@@ -1317,36 +1443,54 @@
     {
       "mot": "un coup médiatique",
       "trad": "media buzz"
+    }
+  ],
+  "devoirs": [
+    {
+      "mot": "avoir à faire qqch.",
+      "trad": null
     },
     {
-      "mot": "à coup(s) de",
-      "trad": "при помощи"
+      "mot": "contraindre qqn. à faire qqch. / être contraint de faire qqch.",
+      "trad": null
     },
     {
-      "mot": "à tous les coups",
-      "trad": "every time"
+      "mot": "forcer qqn. à faire qqch. | pousser qqn. à faire qqch.",
+      "trad": "drive smb. to do sth."
+    },
+    {
+      "mot": "qqch. n'ai plus à faire",
+      "trad": "нѣчто уже не нужно дѣлать"
+    },
+    {
+      "mot": "s'astreindre à",
+      "trad": "impose on oneself"
     }
   ],
   "divers": [
     {
-      "mot": ", à tort d’ailleurs",
+      "mot": ", à tort d'ailleurs",
       "trad": "къ тому же ошибочный"
-    },
-    {
-      "mot": "Elle ne fait que faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "Elle ne pouvait que faire X, à défaut de faire Y.",
-      "trad": "за невозможностью"
-    },
-    {
-      "mot": "Faute de [mieux, je fais avec ce que j'ai.]",
-      "trad": "For lack of anything better, I make do with what I have."
     },
     {
       "mot": "[en demander] encore davantage",
       "trad": "even more"
+    },
+    {
+      "mot": "à l'instar de",
+      "trad": "наподобіе"
+    },
+    {
+      "mot": "à la place de",
+      "trad": null
+    },
+    {
+      "mot": "à répétition",
+      "trad": "повторяющійся"
+    },
+    {
+      "mot": "à titre de",
+      "trad": "въ знакъ"
     },
     {
       "mot": "au hasard",
@@ -1365,7 +1509,7 @@
       "trad": "въ техникѣ лицевой глади"
     },
     {
-      "mot": "autrement qu’en faisant qqch.",
+      "mot": "autrement qu'en faisant qqch.",
       "trad": "инымъ образомъ, нежели"
     },
     {
@@ -1381,8 +1525,20 @@
       "trad": "скорѣе ..., нежели ..."
     },
     {
-      "mot": "de surcroît | de surplus",
+      "mot": "De fait,",
+      "trad": "In fact,"
+    },
+    {
+      "mot": "de surcroît | de surplus | au surplus",
       "trad": "болѣе того"
+    },
+    {
+      "mot": "Elle ne fait que faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "Elle ne pouvait que faire X, à défaut de faire Y.",
+      "trad": "за невозможностью"
     },
     {
       "mot": "en contrepartie",
@@ -1417,6 +1573,10 @@
       "trad": "and so on"
     },
     {
+      "mot": "Faute de [mieux, je fais avec ce que j'ai.]",
+      "trad": "For lack of anything better, I make do with what I have."
+    },
+    {
       "mot": "guère",
       "trad": null
     },
@@ -1433,7 +1593,7 @@
       "trad": "или даже"
     },
     {
-      "mot": "par ailleurs | en outre",
+      "mot": "par ailleurs | en outre | du reste",
       "trad": "moreover"
     },
     {
@@ -1485,6 +1645,10 @@
       "trad": null
     },
     {
+      "mot": "tout à fait",
+      "trad": "quite"
+    },
+    {
       "mot": "tout comme",
       "trad": "такъ же какъ и"
     },
@@ -1493,38 +1657,30 @@
       "trad": "still, all the same, even so"
     },
     {
-      "mot": "tout à fait",
-      "trad": "quite"
-    },
-    {
       "mot": "voire",
       "trad": "and even"
-    },
-    {
-      "mot": "à la place de",
-      "trad": null
-    },
-    {
-      "mot": "à l’instar de",
-      "trad": "наподобіе"
-    },
-    {
-      "mot": "à répétition",
-      "trad": "повторяющійся"
-    },
-    {
-      "mot": "à titre de",
-      "trad": "въ знакъ"
     }
   ],
   "déixis": [
+    {
+      "mot": ", à peu de chose près,",
+      "trad": "практически"
+    },
     {
       "mot": "(exactement) tel quel",
       "trad": "as is"
     },
     {
-      "mot": ", à peu de chose près,",
-      "trad": "практически"
+      "mot": "À bien y penser...",
+      "trad": "Come to think of it..."
+    },
+    {
+      "mot": "à peu près ça | un truc du genre",
+      "trad": null
+    },
+    {
+      "mot": "À tout le moins,",
+      "trad": "if nothing else"
     },
     {
       "mot": "Ah ! J'y suis.",
@@ -1535,8 +1691,20 @@
       "trad": null
     },
     {
-      "mot": "Alors autant s’y mettre.",
+      "mot": "Alors autant s'y mettre.",
       "trad": "Might just as well get started."
+    },
+    {
+      "mot": "autant qqch. que qqch.",
+      "trad": "въ той же мѣрѣ ..., что и ..."
+    },
+    {
+      "mot": "autant que possible",
+      "trad": "насколько возможно"
+    },
+    {
+      "mot": "avant tout",
+      "trad": "прежде всего"
     },
     {
       "mot": "C'est aussi quelque part un...",
@@ -1551,8 +1719,36 @@
       "trad": "that doesn't mean"
     },
     {
-      "mot": "Cette méthode n’en est qu’à ses débuts.",
+      "mot": "certains d'entre eux / certains parmi eux",
+      "trad": "нѣкоторые изъ нихъ"
+    },
+    {
+      "mot": "Cette méthode n'en est qu'à ses débuts.",
       "trad": "достичь (нѣкоей фазы)"
+    },
+    {
+      "mot": "d'autant (plus) que",
+      "trad": "тѣмъ болѣе что"
+    },
+    {
+      "mot": "de même",
+      "trad": "likewise"
+    },
+    {
+      "mot": "du moins",
+      "trad": "по крайней мѣрѣ"
+    },
+    {
+      "mot": "du sien",
+      "trad": "on one's own"
+    },
+    {
+      "mot": "en lui-même",
+      "trad": "само по себѣ"
+    },
+    {
+      "mot": "et ainsi de suite",
+      "trad": "and so on"
     },
     {
       "mot": "Il est fatigué mais il travaille pour autant",
@@ -1571,7 +1767,7 @@
       "trad": "Онъ въ этомъ понимаетъ."
     },
     {
-      "mot": "Il serait inexplicable qu’il n’en ait pas été ainsi.",
+      "mot": "Il serait inexplicable qu'il n'en ait pas été ainsi.",
       "trad": "Было бы необъяснимо, если бы дѣло обстояло иначе."
     },
     {
@@ -1623,7 +1819,15 @@
       "trad": "I'm stuck here for a week, might as well make the most of it!"
     },
     {
-      "mot": "Mais je crois qu’il y a bien autre chose.",
+      "mot": "la prudence même",
+      "trad": "само благоразуміе"
+    },
+    {
+      "mot": "les accepter tels qu'ils sont",
+      "trad": "accept them as they are"
+    },
+    {
+      "mot": "Mais je crois qu'il y a bien autre chose.",
       "trad": "quite different"
     },
     {
@@ -1632,7 +1836,11 @@
     },
     {
       "mot": "Ne vous en faites pas. · Il s'en fait.",
-      "trad": "Don't worry about it. · He’s worrying about it."
+      "trad": "Don't worry about it. · He's worrying about it."
+    },
+    {
+      "mot": "ni même qqn.",
+      "trad": "ни даже такой-то"
     },
     {
       "mot": "On s'y fait.",
@@ -1643,68 +1851,12 @@
       "trad": "Here we go!"
     },
     {
-      "mot": "Tant mieux.",
-      "trad": "Тѣмъ лучше."
-    },
-    {
-      "mot": "Voilà, ça y est !",
-      "trad": "Готово!"
-    },
-    {
-      "mot": "autant qqch. que qqch.",
-      "trad": "въ той же мѣрѣ ..., что и ..."
-    },
-    {
-      "mot": "autant que possible",
-      "trad": "насколько возможно"
-    },
-    {
-      "mot": "avant tout",
-      "trad": "прежде всего"
-    },
-    {
-      "mot": "certains d'entre eux / certains parmi eux",
-      "trad": "нѣкоторые изъ нихъ"
-    },
-    {
-      "mot": "d'autant (plus) que",
-      "trad": "тѣмъ болѣе что"
-    },
-    {
-      "mot": "de même",
-      "trad": "аналогичнымъ образомъ"
-    },
-    {
-      "mot": "du moins",
-      "trad": "по крайней мѣрѣ"
-    },
-    {
-      "mot": "du sien",
-      "trad": "on one's own"
-    },
-    {
-      "mot": "en lui-même",
-      "trad": "само по себѣ"
-    },
-    {
-      "mot": "et ainsi de suite",
-      "trad": "and so on"
-    },
-    {
-      "mot": "les accepter tels qu'ils sont",
-      "trad": "accept them as they are"
-    },
-    {
-      "mot": "ni même qqn.",
-      "trad": "ни даже такой-то"
+      "mot": "plus personne",
+      "trad": "больше никто"
     },
     {
       "mot": "pour autant",
       "trad": "however"
-    },
-    {
-      "mot": "pour autant que je me souvienne | puisse en juger | pour autant que je sache,",
-      "trad": "as far as I remember / can judge / know"
     },
     {
       "mot": "puis, peu à peu",
@@ -1719,7 +1871,11 @@
       "trad": "что бы то ни было"
     },
     {
-      "mot": "tous ceux (dont j’étais à l’époque)",
+      "mot": "Tant mieux.",
+      "trad": "Тѣмъ лучше."
+    },
+    {
+      "mot": "tous ceux (dont j'étais à l'époque)",
       "trad": "всѣ тѣ (и я въ томъ числѣ тогда)"
     },
     {
@@ -1731,191 +1887,11 @@
       "trad": "давай"
     },
     {
-      "mot": "À bien y penser...",
-      "trad": "Come to think of it..."
-    },
-    {
-      "mot": "À tout le moins,",
-      "trad": "if nothing else"
-    },
-    {
-      "mot": "à peu près ça | un truc du genre",
-      "trad": null
+      "mot": "Voilà, ça y est !",
+      "trad": "Готово!"
     }
   ],
   "déplacements": [
-    {
-      "mot": "Enfin, on allait peut-être en voir une de près !",
-      "trad": "Наконец-то, возможно, удастся рассмотреть одну из них вблизи!"
-    },
-    {
-      "mot": "Est-il temps d'y aller ?",
-      "trad": "Time to go?"
-    },
-    {
-      "mot": "Il va jusqu'a croisement.\nIl traverse sur le passage piétons.\nIl tourne dans la rue, à droite.\nIl monte en haut de l'escalier.\nIl arrive en bas de son immeuble.\nIl est chez lui.",
-      "trad": null
-    },
-    {
-      "mot": "ailleurs • partout • quelque part • nulle part",
-      "trad": null
-    },
-    {
-      "mot": "au Proche-Orient | Moyen-Orient | Extrême-Orient",
-      "trad": null
-    },
-    {
-      "mot": "au carré",
-      "trad": "²"
-    },
-    {
-      "mot": "au début de <-> au bout de",
-      "trad": null
-    },
-    {
-      "mot": "au sol",
-      "trad": "on the ground"
-    },
-    {
-      "mot": "comme ailleurs",
-      "trad": "as elsewhere"
-    },
-    {
-      "mot": "côté à côté",
-      "trad": "side by side"
-    },
-    {
-      "mot": "d'en face",
-      "trad": "across the street"
-    },
-    {
-      "mot": "dans le lointain",
-      "trad": "вдали"
-    },
-    {
-      "mot": "dans le nord / au nord de",
-      "trad": null
-    },
-    {
-      "mot": "dans le sens (inverse) des aiguilles d'une montre",
-      "trad": null
-    },
-    {
-      "mot": "dans l’autre sens",
-      "trad": "въ другомъ направленіи"
-    },
-    {
-      "mot": "dans un fauteil • le journal • la rue • le train",
-      "trad": null
-    },
-    {
-      "mot": "de fond en comble",
-      "trad": "сверху донизу"
-    },
-    {
-      "mot": "derrière <-> devant\nsous <-> sur\nprès de | à côté de | en face de <-> loin de\nen bas de <-> en haut de\nà gauche <-> à droite\nà l'intérieur de <-> à l'extérieur de\nle long de\nau bord de\nau centre de | au milieu de | au sein de\nau fond de\nau-dessus <-> au-dessous\ndedans <-> dehors",
-      "trad": null
-    },
-    {
-      "mot": "défiler en file indienne",
-      "trad": "гуськомъ"
-    },
-    {
-      "mot": "en chemin",
-      "trad": "по пути"
-    },
-    {
-      "mot": "en contrebas",
-      "trad": "там внизу"
-    },
-    {
-      "mot": "en long et en large",
-      "trad": "вдоль и поперекъ"
-    },
-    {
-      "mot": "en route",
-      "trad": "по дорогѣ"
-    },
-    {
-      "mot": "hors d’atteinte pour qqn.",
-      "trad": "внѣ досягаемости"
-    },
-    {
-      "mot": "ici • là • là bas",
-      "trad": null
-    },
-    {
-      "mot": "par ici",
-      "trad": "this way"
-    },
-    {
-      "mot": "par là",
-      "trad": "over there"
-    },
-    {
-      "mot": "par l’intérieur",
-      "trad": "изнутри"
-    },
-    {
-      "mot": "s'arrêter sur place",
-      "trad": "остановиться на мѣстѣ"
-    },
-    {
-      "mot": "se mettre en route",
-      "trad": "отправиться въ путь"
-    },
-    {
-      "mot": "sous la parapluie",
-      "trad": null
-    },
-    {
-      "mot": "sur Internet • le boulevard • une chaise • la photo • la place",
-      "trad": null
-    },
-    {
-      "mot": "sur la route",
-      "trad": "по дорогѣ"
-    },
-    {
-      "mot": "s’arrêter sur place",
-      "trad": "stopp in one's tracks"
-    },
-    {
-      "mot": "tourner qqch. de six degrés",
-      "trad": "повернуть на 6 градусовъ"
-    },
-    {
-      "mot": "tout autour de toi",
-      "trad": null
-    },
-    {
-      "mot": "tout droit",
-      "trad": "straight ahead"
-    },
-    {
-      "mot": "travailler / étudier dans ce lieu",
-      "trad": null
-    },
-    {
-      "mot": "traverser la France de bout en bout",
-      "trad": null
-    },
-    {
-      "mot": "un petit village à 32 kilomètres à vol d’oiseau au nord-est de Besançon",
-      "trad": null
-    },
-    {
-      "mot": "un peu partout",
-      "trad": "just about everywhere"
-    },
-    {
-      "mot": "voir qqch. d’un peu plus près",
-      "trad": "a little more closely"
-    },
-    {
-      "mot": "vu de près",
-      "trad": "при ближайшемъ рассмотреніи"
-    },
     {
       "mot": "à deux pas de l'arrêt",
       "trad": "въ двухъ шагахъ отъ остановки"
@@ -1923,6 +1899,10 @@
     {
       "mot": "à haute altitude <-> à basse altitude",
       "trad": null
+    },
+    {
+      "mot": "à l'arrière-plan",
+      "trad": "на заднемъ планѣ"
     },
     {
       "mot": "à la radio • télé",
@@ -1947,28 +1927,188 @@
     {
       "mot": "à une vitesse vertigineuse",
       "trad": null
+    },
+    {
+      "mot": "ailleurs • partout • quelque part • nulle part",
+      "trad": null
+    },
+    {
+      "mot": "au carré",
+      "trad": "²"
+    },
+    {
+      "mot": "au début de <-> au bout de",
+      "trad": null
+    },
+    {
+      "mot": "au Proche-Orient | Moyen-Orient | Extrême-Orient",
+      "trad": null
+    },
+    {
+      "mot": "au sol",
+      "trad": "on the ground"
+    },
+    {
+      "mot": "comme ailleurs",
+      "trad": "as elsewhere"
+    },
+    {
+      "mot": "côté à côté",
+      "trad": "side by side"
+    },
+    {
+      "mot": "d'en face",
+      "trad": "across the street"
+    },
+    {
+      "mot": "dans l'autre sens",
+      "trad": "въ другомъ направленіи"
+    },
+    {
+      "mot": "dans le lointain",
+      "trad": "вдали"
+    },
+    {
+      "mot": "dans le nord / au nord de",
+      "trad": null
+    },
+    {
+      "mot": "dans le sens (inverse) des aiguilles d'une montre",
+      "trad": null
+    },
+    {
+      "mot": "dans un fauteil • le journal • la rue • le train",
+      "trad": null
+    },
+    {
+      "mot": "de fond en comble",
+      "trad": "сверху донизу"
+    },
+    {
+      "mot": "défiler en file indienne",
+      "trad": "гуськомъ"
+    },
+    {
+      "mot": "derrière <-> devant\nsous <-> sur\nprès de | à côté de | en face de <-> loin de\nen bas de <-> en haut de\nà gauche <-> à droite\nà l'intérieur de <-> à l'extérieur de\nle long de\nau bord de\nau centre de | au milieu de | au sein de\nau fond de\nau-dessus <-> au-dessous\ndedans <-> dehors",
+      "trad": null
+    },
+    {
+      "mot": "en chemin",
+      "trad": "по пути"
+    },
+    {
+      "mot": "en contrebas",
+      "trad": "там внизу"
+    },
+    {
+      "mot": "en long et en large",
+      "trad": "вдоль и поперекъ"
+    },
+    {
+      "mot": "en route",
+      "trad": "по дорогѣ"
+    },
+    {
+      "mot": "Enfin, on allait peut-être en voir une de près !",
+      "trad": "Наконец-то, возможно, удастся рассмотреть одну из них вблизи!"
+    },
+    {
+      "mot": "Est-il temps d'y aller ?",
+      "trad": "Time to go?"
+    },
+    {
+      "mot": "hors d'atteinte pour qqn.",
+      "trad": "внѣ досягаемости"
+    },
+    {
+      "mot": "ici • là • là bas",
+      "trad": null
+    },
+    {
+      "mot": "Il va jusqu'a croisement.\nIl traverse sur le passage piétons.\nIl tourne dans la rue, à droite.\nIl monte en haut de l'escalier.\nIl arrive en bas de son immeuble.\nIl est chez lui.",
+      "trad": null
+    },
+    {
+      "mot": "par ici",
+      "trad": "this way"
+    },
+    {
+      "mot": "par l'intérieur",
+      "trad": "изнутри"
+    },
+    {
+      "mot": "par là",
+      "trad": "over there"
+    },
+    {
+      "mot": "s'arrêter sur place",
+      "trad": "остановиться на мѣстѣ"
+    },
+    {
+      "mot": "s'arrêter sur place",
+      "trad": "stopp in one's tracks"
+    },
+    {
+      "mot": "se mettre en route",
+      "trad": "отправиться въ путь"
+    },
+    {
+      "mot": "sous la parapluie",
+      "trad": null
+    },
+    {
+      "mot": "sur Internet • le boulevard • une chaise • la photo • la place",
+      "trad": null
+    },
+    {
+      "mot": "sur la route",
+      "trad": "по дорогѣ"
+    },
+    {
+      "mot": "tourner qqch. de six degrés",
+      "trad": "повернуть на 6 градусовъ"
+    },
+    {
+      "mot": "tout autour de toi",
+      "trad": null
+    },
+    {
+      "mot": "tout droit",
+      "trad": "straight ahead"
+    },
+    {
+      "mot": "travailler / étudier dans ce lieu",
+      "trad": null
+    },
+    {
+      "mot": "traverser la France de bout en bout",
+      "trad": null
+    },
+    {
+      "mot": "un petit village à 32 kilomètres à vol d'oiseau au nord-est de Besançon",
+      "trad": null
+    },
+    {
+      "mot": "un peu partout",
+      "trad": "just about everywhere"
+    },
+    {
+      "mot": "voir qqch. d'un peu plus près",
+      "trad": "a little more closely"
+    },
+    {
+      "mot": "vu de près",
+      "trad": "при ближайшемъ рассмотреніи"
     }
   ],
   "figé": [
-    {
-      "mot": "(ne pas) faire son âge",
-      "trad": "выглядѣть на свой возраст"
-    },
     {
       "mot": ", à tort,",
       "trad": null
     },
     {
-      "mot": "Bon débarras.",
-      "trad": "Good riddance."
-    },
-    {
-      "mot": "C’était chose facile :",
-      "trad": null
-    },
-    {
-      "mot": "Franchement, t’abuses ! | C’est abusé !",
-      "trad": "Ты перегибаешь палку! | Это переборъ."
+      "mot": "(ne pas) faire son âge",
+      "trad": "выглядѣть на свой возраст"
     },
     {
       "mot": "[créer] de toutes pièces",
@@ -1979,8 +2119,112 @@
       "trad": null
     },
     {
+      "mot": "à brûle-pourpoint",
+      "trad": "сходу, спонтанно, безъ подготовки"
+    },
+    {
+      "mot": "à charge à moi-même",
+      "trad": "въ тягость себѣ"
+    },
+    {
+      "mot": "à clef",
+      "trad": "зашифрованный"
+    },
+    {
+      "mot": "à dessein | exprès | expressément",
+      "trad": "намѣренно"
+    },
+    {
+      "mot": "à force de qqch.",
+      "trad": "въ силу, въ ходѣ"
+    },
+    {
+      "mot": "à jeun",
+      "trad": "натощакъ"
+    },
+    {
+      "mot": "à l'envers",
+      "trad": "шиворотъ-навыворотъ"
+    },
+    {
+      "mot": "à l'identique",
+      "trad": null
+    },
+    {
+      "mot": "à l'infini",
+      "trad": null
+    },
+    {
+      "mot": "à l'insu de | sans le savoir",
+      "trad": "unwittingly"
+    },
+    {
+      "mot": "à l'occurrence",
+      "trad": "въ данномъ случаѣ"
+    },
+    {
+      "mot": "à l'œil nu",
+      "trad": "невооруженнымъ взглядомъ"
+    },
+    {
+      "mot": "à la base",
+      "trad": "въ основѣ"
+    },
+    {
+      "mot": "à la décharge de qqn.",
+      "trad": "въ оправданіе, къ чести"
+    },
+    {
+      "mot": "à la dure",
+      "trad": "the hard way"
+    },
+    {
+      "mot": "à la fin",
+      "trad": "in the end"
+    },
+    {
+      "mot": "à la hâte",
+      "trad": "наспѣхъ"
+    },
+    {
+      "mot": "à la limite d'agressif",
+      "trad": null
+    },
+    {
+      "mot": "à la main",
+      "trad": "вручную"
+    },
+    {
+      "mot": "à la pointe (de la technologie)",
+      "trad": "at the cutting edge"
+    },
+    {
+      "mot": "à mi-chemin entre qqch. et qqch.",
+      "trad": null
+    },
+    {
+      "mot": "à part entière",
+      "trad": "полноправный"
+    },
+    {
+      "mot": "à part soi | en pensée",
+      "trad": "про себя"
+    },
+    {
+      "mot": "à quelques exceptions près",
+      "trad": "за нѣкоторыми исключеніями"
+    },
+    {
+      "mot": "à toutes fins utiles",
+      "trad": "for all intents and purposes"
+    },
+    {
       "mot": "allant de soi",
       "trad": "being self-evident"
+    },
+    {
+      "mot": "aller au détail",
+      "trad": "вдаваться въ подробности"
     },
     {
       "mot": "aller bien au-delà",
@@ -2039,6 +2283,10 @@
       "trad": "за счет"
     },
     {
+      "mot": "avant la lettre",
+      "trad": "before the term existed"
+    },
+    {
       "mot": "avec force détail",
       "trad": "во всѣхъ подробностяхъ"
     },
@@ -2055,12 +2303,20 @@
       "trad": "good riddance"
     },
     {
+      "mot": "Bon débarras.",
+      "trad": "Good riddance."
+    },
+    {
       "mot": "bon gré mal gré",
       "trad": null
     },
     {
       "mot": "bon vieux",
       "trad": "good old"
+    },
+    {
+      "mot": "C'était chose facile :",
+      "trad": null
     },
     {
       "mot": "chemin faisant",
@@ -2079,12 +2335,16 @@
       "trad": null
     },
     {
+      "mot": "d'égal à l'égal",
+      "trad": "на равныхъ"
+    },
+    {
       "mot": "d'elle-même",
       "trad": "on her own"
     },
     {
-      "mot": "d'égal à l'égal",
-      "trad": "на равныхъ"
+      "mot": "dans l'affirmative",
+      "trad": "въ случаѣ, если да"
     },
     {
       "mot": "dans l'ordre",
@@ -2097,10 +2357,6 @@
     {
       "mot": "dans les moindres détails",
       "trad": null
-    },
-    {
-      "mot": "dans l’affirmative",
-      "trad": "въ случаѣ, если да"
     },
     {
       "mot": "de l'extérieur",
@@ -2131,7 +2387,7 @@
       "trad": null
     },
     {
-      "mot": "deux hommes normaux par la taille et l’aspect",
+      "mot": "deux hommes normaux par la taille et l'aspect",
       "trad": null
     },
     {
@@ -2171,16 +2427,24 @@
       "trad": "совмѣстно, заодно"
     },
     {
+      "mot": "en contrebande",
+      "trad": "тайкомъ"
+    },
+    {
       "mot": "en courant",
       "trad": "на бѣгу / бѣгомъ"
+    },
+    {
+      "mot": "en déplacement",
+      "trad": "въ дорогѣ"
     },
     {
       "mot": "en direct",
       "trad": "въ прямомъ эфирѣ"
     },
     {
-      "mot": "en déplacement",
-      "trad": "въ дорогѣ"
+      "mot": "en échange de",
+      "trad": null
     },
     {
       "mot": "en filigrane",
@@ -2211,11 +2475,11 @@
       "trad": null
     },
     {
-      "mot": "en retour",
+      "mot": "en réalité | en vérité",
       "trad": null
     },
     {
-      "mot": "en réalité | en vérité",
+      "mot": "en retour",
       "trad": null
     },
     {
@@ -2231,7 +2495,11 @@
       "trad": null
     },
     {
-      "mot": "en un clin d’œil",
+      "mot": "en toute sécurité",
+      "trad": "in complete safety"
+    },
+    {
+      "mot": "en un clin d'œil",
       "trad": "въ мгновеніе ока"
     },
     {
@@ -2243,8 +2511,36 @@
       "trad": null
     },
     {
-      "mot": "en échange de",
+      "mot": "être à court de",
+      "trad": "be short of"
+    },
+    {
+      "mot": "être au cœur de qqch.",
       "trad": null
+    },
+    {
+      "mot": "être au tour de qqn. de faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "être de sa faute",
+      "trad": null
+    },
+    {
+      "mot": "être en droit de faire qqch.",
+      "trad": "имѣть право"
+    },
+    {
+      "mot": "être en tête",
+      "trad": null
+    },
+    {
+      "mot": "être pris au dépourvu",
+      "trad": "to be caught off guard"
+    },
+    {
+      "mot": "être sur le qui-vive",
+      "trad": "быть начеку"
     },
     {
       "mot": "faire exprès de faire qqch.",
@@ -2255,16 +2551,20 @@
       "trad": "скипнуть"
     },
     {
-      "mot": "faute de mieux",
-      "trad": "за неимѣніемъ лучшаго"
-    },
-    {
       "mot": "faute de | par manque de",
       "trad": "за недостаткомъ"
     },
     {
+      "mot": "faute de mieux",
+      "trad": "за неимѣніемъ лучшаго"
+    },
+    {
       "mot": "finir dans les délais",
       "trad": null
+    },
+    {
+      "mot": "Franchement, t'abuses ! | C'est abusé !",
+      "trad": "Ты перегибаешь палку! | Это переборъ."
     },
     {
       "mot": "hors d'atteinte",
@@ -2291,24 +2591,28 @@
       "trad": "довести до конца"
     },
     {
+      "mot": "Mlle Untel",
+      "trad": "мадемуазель такая-то"
+    },
+    {
       "mot": "n'y est pas étranger",
       "trad": "имеет к этому отношение, один из факторов"
+    },
+    {
+      "mot": "né méfiant",
+      "trad": "отъ природы"
     },
     {
       "mot": "ne pas poser un problème | ne pas être un souci",
       "trad": null
     },
     {
-      "mot": "ne quitter guère l’objet des yeux",
+      "mot": "ne quitter guère l'objet des yeux",
       "trad": "почти не сводить глазъ съ предмета"
     },
     {
       "mot": "nez à nez",
       "trad": "face to face"
-    },
-    {
-      "mot": "né méfiant",
-      "trad": "отъ природы"
     },
     {
       "mot": "par acquit de conscience",
@@ -2321,6 +2625,10 @@
     {
       "mot": "par-dessus la marché",
       "trad": "въ придачу"
+    },
+    {
+      "mot": "pêle-mêle",
+      "trad": "вперемешку"
     },
     {
       "mot": "perdre du temps à faire qqch.",
@@ -2343,16 +2651,12 @@
       "trad": null
     },
     {
-      "mot": "pousser à fond l’enquête",
+      "mot": "pousser à fond l'enquête",
       "trad": "to pursue the investigation to the fullest"
     },
     {
       "mot": "prendre en défaut",
       "trad": "to catch out"
-    },
-    {
-      "mot": "pêle-mêle",
-      "trad": "вперемешку"
     },
     {
       "mot": "qqch. de rechange",
@@ -2379,7 +2683,7 @@
       "trad": "внѣ досягаемости для"
     },
     {
-      "mot": "sains d’esprit",
+      "mot": "sains d'esprit",
       "trad": "въ здравомъ умѣ"
     },
     {
@@ -2399,6 +2703,10 @@
       "trad": "въ формѣ"
     },
     {
+      "mot": "sous le couvert de qqch.",
+      "trad": "подъ видомъ, подъ прикрытіемъ"
+    },
+    {
       "mot": "sous pretéxte que",
       "trad": null
     },
@@ -2411,12 +2719,16 @@
       "trad": "на цыпочкахъ"
     },
     {
-      "mot": "sur le ton que l’on devine",
+      "mot": "sur le ton que l'on devine",
       "trad": "в тоне, который легко угадать"
     },
     {
       "mot": "sur le vif",
       "trad": "непосредственно"
+    },
+    {
+      "mot": "sur un fond de",
+      "trad": "на фонѣ"
     },
     {
       "mot": "sur-le-champ",
@@ -2469,133 +2781,29 @@
     {
       "mot": "voyer tout en noir",
       "trad": null
-    },
-    {
-      "mot": "à brûle-pourpoint",
-      "trad": "сходу, спонтанно, безъ подготовки"
-    },
-    {
-      "mot": "à charge à moi-même",
-      "trad": "въ тягость себѣ"
-    },
-    {
-      "mot": "à dessein",
-      "trad": "намѣренно"
-    },
-    {
-      "mot": "à force de qqch.",
-      "trad": "въ силу, въ ходѣ"
-    },
-    {
-      "mot": "à jeun",
-      "trad": "натощакъ"
-    },
-    {
-      "mot": "à l'envers",
-      "trad": "шиворотъ-навыворотъ"
-    },
-    {
-      "mot": "à l'identique",
-      "trad": null
-    },
-    {
-      "mot": "à l'infini",
-      "trad": null
-    },
-    {
-      "mot": "à l'insu de | sans le savoir",
-      "trad": "unwittingly"
-    },
-    {
-      "mot": "à l'occurrence",
-      "trad": "въ данномъ случаѣ"
-    },
-    {
-      "mot": "à la base",
-      "trad": "въ основѣ"
-    },
-    {
-      "mot": "à la dure",
-      "trad": "the hard way"
-    },
-    {
-      "mot": "à la décharge de qqn.",
-      "trad": "въ оправданіе, къ чести"
-    },
-    {
-      "mot": "à la fin",
-      "trad": "in the end"
-    },
-    {
-      "mot": "à la hâte",
-      "trad": "наспѣхъ"
-    },
-    {
-      "mot": "à la limite d'agressif",
-      "trad": null
-    },
-    {
-      "mot": "à la main",
-      "trad": "вручную"
-    },
-    {
-      "mot": "à la pointe (de la technologie)",
-      "trad": "at the cutting edge"
-    },
-    {
-      "mot": "à l’œil nu",
-      "trad": "невооруженнымъ взглядомъ"
-    },
-    {
-      "mot": "à mi-chemin entre qqch. et qqch.",
-      "trad": null
-    },
-    {
-      "mot": "à part entière",
-      "trad": "полноправный"
-    },
-    {
-      "mot": "à part soi | en pensée",
-      "trad": "про себя"
-    },
-    {
-      "mot": "à quelques exceptions près",
-      "trad": "за нѣкоторыми исключеніями"
-    },
-    {
-      "mot": "à toutes fins utiles",
-      "trad": "for all intents and purposes"
-    },
-    {
-      "mot": "être au cœur de qqch.",
-      "trad": null
-    },
-    {
-      "mot": "être au tour de qqn. de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "être de sa faute",
-      "trad": null
-    },
-    {
-      "mot": "être en droit de faire qqch.",
-      "trad": "имѣть право"
-    },
-    {
-      "mot": "être en tête",
-      "trad": null
-    },
-    {
-      "mot": "être pris au dépourvu",
-      "trad": "to be caught off guard"
-    },
-    {
-      "mot": "être sur le qui-vive",
-      "trad": "быть начеку"
     }
   ],
   "généralisations": [
+    {
+      "mot": "dans l'ensemble",
+      "trad": "въ цѣломъ"
+    },
+    {
+      "mot": "du même type",
+      "trad": null
+    },
+    {
+      "mot": "être de plus en plus nombreux à faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "être seul(e)(s) à observer...",
+      "trad": null
+    },
+    {
+      "mot": "figurer parmi les plus importants du monde",
+      "trad": null
+    },
     {
       "mot": "Il est de ces personnes qui..,",
       "trad": null
@@ -2613,22 +2821,6 @@
       "trad": null
     },
     {
-      "mot": "Tout cela fait beaucoup de coïncidences.",
-      "trad": null
-    },
-    {
-      "mot": "dans l'ensemble",
-      "trad": "въ цѣломъ"
-    },
-    {
-      "mot": "du même type",
-      "trad": null
-    },
-    {
-      "mot": "figurer parmi les plus importants du monde",
-      "trad": null
-    },
-    {
       "mot": "ne se distinguer en rien de",
       "trad": "ничѣмъ не отличаться отъ"
     },
@@ -2641,37 +2833,21 @@
       "trad": "who is one of my friends"
     },
     {
+      "mot": "Tout cela fait beaucoup de coïncidences.",
+      "trad": null
+    },
+    {
       "mot": "une espèce de qqch.",
       "trad": "своего рода"
-    },
-    {
-      "mot": "être de plus en plus nombreux à faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "être seul(e)(s) à observer...",
-      "trad": null
     }
   ],
   "importe": [
     {
+      "mot": "Ça m'importait.",
+      "trad": "Мнѣ это было важно."
+    },
+    {
       "mot": "L'important est de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "Qu'importe ce que...",
-      "trad": "Какая разница"
-    },
-    {
-      "mot": "Qu'importe le reste.",
-      "trad": "The rest doesn't matter."
-    },
-    {
-      "mot": "Qu'à cela ne tienne !",
-      "trad": "Peu importe !, ça ne fait rien, ну и пусть"
-    },
-    {
-      "mot": "Que t'importe ?",
       "trad": null
     },
     {
@@ -2683,11 +2859,27 @@
       "trad": null
     },
     {
-      "mot": "Ça m'importait.",
-      "trad": "Мнѣ это было важно."
+      "mot": "Qu'à cela ne tienne !",
+      "trad": "Peu importe !, ça ne fait rien, ну и пусть"
+    },
+    {
+      "mot": "Qu'importe ce que...",
+      "trad": "Какая разница"
+    },
+    {
+      "mot": "Qu'importe le reste.",
+      "trad": "The rest doesn't matter."
+    },
+    {
+      "mot": "Que t'importe ?",
+      "trad": null
     }
   ],
   "intros": [
+    {
+      "mot": "à l'égard de",
+      "trad": null
+    },
     {
       "mot": "concernant qqch.",
       "trad": null
@@ -2725,30 +2917,26 @@
       "trad": null
     },
     {
-      "mot": "à l'égard de",
+      "mot": "Un petit fait encore :",
       "trad": null
     }
   ],
   "manières": [
     {
-      "mot": "De quelle façon ... ?",
-      "trad": "Какимъ образомъ"
-    },
-    {
-      "mot": "Et vous allez trouver ce budget de quelle manière ?",
-      "trad": "Какимъ образомъ?"
-    },
-    {
-      "mot": "Et, d’une certaine manière, c'est ce qui s'est produit.",
-      "trad": "Cela est arrivé."
-    },
-    {
       "mot": "d'une certaine manière",
       "trad": "въ своемъ родѣ"
     },
     {
+      "mot": "d'une façon qui prête à réflexion",
+      "trad": "in a way that gives food for thought"
+    },
+    {
       "mot": "de cette façon",
       "trad": "такимъ образомъ"
+    },
+    {
+      "mot": "de façon éclatante",
+      "trad": "in a striking manner"
     },
     {
       "mot": "de façon générale | d'une façon plus générale",
@@ -2767,10 +2955,6 @@
       "trad": "strikingly"
     },
     {
-      "mot": "de façon éclatante",
-      "trad": "in a striking manner"
-    },
-    {
       "mot": "de la même manière",
       "trad": null
     },
@@ -2783,16 +2967,24 @@
       "trad": "разными способами"
     },
     {
+      "mot": "De quelle façon ... ?",
+      "trad": "Какимъ образомъ"
+    },
+    {
       "mot": "de toute manière, | de toute façon,",
       "trad": "въ любомъ случаѣ"
     },
     {
-      "mot": "d’une façon qui prête à réflexion",
-      "trad": "in a way that gives food for thought"
-    },
-    {
       "mot": "en quelque sorte",
       "trad": "въ своемъ родѣ"
+    },
+    {
+      "mot": "Et vous allez trouver ce budget de quelle manière ?",
+      "trad": "Какимъ образомъ?"
+    },
+    {
+      "mot": "Et, d'une certaine manière, c'est ce qui s'est produit.",
+      "trad": "Cela est arrivé."
     },
     {
       "mot": "n'être en aucune façon [adjectif]",
@@ -2809,116 +3001,12 @@
       "trad": "положимъ,"
     },
     {
-      "mot": "On pourrait s'y mettre à plusieurs.",
+      "mot": "être / mettre aux prises avec qqch.",
       "trad": null
     },
     {
       "mot": "la mise hors circuit de",
       "trad": "отключеніе"
-    },
-    {
-      "mot": "mettre au clair",
-      "trad": "прояснить"
-    },
-    {
-      "mot": "mettre au point",
-      "trad": "fine-tune"
-    },
-    {
-      "mot": "mettre en avant | mettre en valeur",
-      "trad": "highlight"
-    },
-    {
-      "mot": "mettre en cause",
-      "trad": "ставить под сомнение"
-    },
-    {
-      "mot": "mettre en gage / au clou",
-      "trad": "сдать въ ломбардъ"
-    },
-    {
-      "mot": "mettre en jeu",
-      "trad": "пустить въ ходъ"
-    },
-    {
-      "mot": "mettre en lumière",
-      "trad": "highlight"
-    },
-    {
-      "mot": "mettre en pause",
-      "trad": null
-    },
-    {
-      "mot": "mettre en place",
-      "trad": "настраивать, размѣщать"
-    },
-    {
-      "mot": "mettre en pratique",
-      "trad": null
-    },
-    {
-      "mot": "mettre en péril",
-      "trad": null
-    },
-    {
-      "mot": "mettre en relation",
-      "trad": "связывать между собой"
-    },
-    {
-      "mot": "mettre en sourdine <-> en exergue | en relief",
-      "trad": "to downplay <-> to highlight"
-    },
-    {
-      "mot": "mettre en évidence",
-      "trad": "выявлять"
-    },
-    {
-      "mot": "mettre en œuvre",
-      "trad": null
-    },
-    {
-      "mot": "mettre fin à",
-      "trad": "положить конецъ"
-    },
-    {
-      "mot": "mettre les connaissances en commun",
-      "trad": null
-    },
-    {
-      "mot": "mettre qqch. en route",
-      "trad": "пустить въ ходъ"
-    },
-    {
-      "mot": "mettre qqch. à distance",
-      "trad": null
-    },
-    {
-      "mot": "mettre qqn. au courant",
-      "trad": null
-    },
-    {
-      "mot": "mettre qqn. en mesure de faire qqch.",
-      "trad": "to enable"
-    },
-    {
-      "mot": "mettre sur pied un projet",
-      "trad": "воплотить въ жизнь"
-    },
-    {
-      "mot": "mettre tout le monde d’accord",
-      "trad": null
-    },
-    {
-      "mot": "mettre un certain temps  / si longtemps à faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "mettre un point final à",
-      "trad": null
-    },
-    {
-      "mot": "mettre une heure de plus pour faire qqch.",
-      "trad": "понадобится на часъ больше"
     },
     {
       "mot": "mettre à distance",
@@ -2937,8 +3025,132 @@
       "trad": "take advantage"
     },
     {
+      "mot": "mettre au clair",
+      "trad": "прояснить"
+    },
+    {
+      "mot": "mettre au pas",
+      "trad": "bring to heel"
+    },
+    {
+      "mot": "mettre au point",
+      "trad": "fine-tune"
+    },
+    {
+      "mot": "mettre en avant | mettre en valeur",
+      "trad": "highlight"
+    },
+    {
+      "mot": "mettre en cause",
+      "trad": "ставить под сомнение"
+    },
+    {
+      "mot": "mettre en évidence",
+      "trad": "выявлять"
+    },
+    {
+      "mot": "mettre en gage / au clou",
+      "trad": "сдать въ ломбардъ"
+    },
+    {
+      "mot": "mettre en jeu",
+      "trad": "пустить въ ходъ"
+    },
+    {
+      "mot": "mettre en lumière",
+      "trad": "highlight"
+    },
+    {
+      "mot": "mettre en œuvre",
+      "trad": null
+    },
+    {
+      "mot": "mettre en ordre",
+      "trad": "навести порядокъ"
+    },
+    {
+      "mot": "mettre en pause",
+      "trad": null
+    },
+    {
+      "mot": "mettre en péril",
+      "trad": null
+    },
+    {
+      "mot": "mettre en place",
+      "trad": "настраивать, размѣщать"
+    },
+    {
+      "mot": "mettre en pratique",
+      "trad": null
+    },
+    {
+      "mot": "mettre en relation",
+      "trad": "связывать между собой"
+    },
+    {
+      "mot": "mettre en route",
+      "trad": "пустить въ ходъ"
+    },
+    {
+      "mot": "mettre en sourdine <-> en exergue | en relief",
+      "trad": "to downplay <-> to highlight"
+    },
+    {
+      "mot": "mettre en train",
+      "trad": "set in motion"
+    },
+    {
+      "mot": "mettre fin à",
+      "trad": "положить конецъ"
+    },
+    {
+      "mot": "mettre les connaissances en commun",
+      "trad": null
+    },
+    {
+      "mot": "mettre les points sur les i",
+      "trad": null
+    },
+    {
+      "mot": "mettre qqch. à distance",
+      "trad": null
+    },
+    {
+      "mot": "mettre qqn. au courant",
+      "trad": null
+    },
+    {
+      "mot": "mettre qqn. en mesure de faire qqch.",
+      "trad": "to enable"
+    },
+    {
+      "mot": "mettre sur pied un projet",
+      "trad": "воплотить въ жизнь"
+    },
+    {
+      "mot": "mettre tout le monde d'accord",
+      "trad": null
+    },
+    {
+      "mot": "mettre un certain temps  / si longtemps à faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "mettre un point final à",
+      "trad": null
+    },
+    {
+      "mot": "mettre une heure de plus pour faire qqch.",
+      "trad": "понадобится на часъ больше"
+    },
+    {
       "mot": "ne pas savoir mettre les formes",
       "trad": "смягчать углы"
+    },
+    {
+      "mot": "On pourrait s'y mettre à plusieurs.",
+      "trad": null
     },
     {
       "mot": "se mettre en tête",
@@ -2947,15 +3159,15 @@
     {
       "mot": "se remettre en question",
       "trad": "to question oneself"
-    },
-    {
-      "mot": "être / mettre aux prises avec qqch.",
-      "trad": null
     }
   ],
   "mémoire": [
     {
       "mot": "Désolé, c'est un oubli.",
+      "trad": null
+    },
+    {
+      "mot": "évoquer un souvenir",
       "trad": null
     },
     {
@@ -2977,10 +3189,6 @@
     {
       "mot": "s'ôter de l'esprit qqch.",
       "trad": "выбросить изъ головы"
-    },
-    {
-      "mot": "évoquer un souvenir",
-      "trad": null
     }
   ],
   "météo": [
@@ -3013,12 +3221,12 @@
       "trad": null
     },
     {
-      "mot": "Il grèle.",
-      "trad": "Идёт градъ."
-    },
-    {
       "mot": "Il gèle.",
       "trad": "Морозъ."
+    },
+    {
+      "mot": "Il grèle.",
+      "trad": "Идёт градъ."
     },
     {
       "mot": "Il neige. | Il y a de la neige. | Il tombe de la neige. | Le neige tombe.",
@@ -3033,12 +3241,12 @@
       "trad": null
     },
     {
-      "mot": "Il y a des orages.",
-      "trad": "There is a thunderstorm."
-    },
-    {
       "mot": "Il y a des éclairs.",
       "trad": "Сверкаютъ молніи."
+    },
+    {
+      "mot": "Il y a des orages.",
+      "trad": "There is a thunderstorm."
     },
     {
       "mot": "Il y a du brouillard. · Il y a de la brume. | Le temps est brumeux.",
@@ -3089,12 +3297,12 @@
       "trad": null
     },
     {
-      "mot": "Quel temps fait-il ? | Il fair quel temps ?",
-      "trad": null
-    },
-    {
       "mot": "pleuvoir | neiger dru",
       "trad": "to rain / snow hard"
+    },
+    {
+      "mot": "Quel temps fait-il ? | Il fair quel temps ?",
+      "trad": null
     }
   ],
   "oppositions": [
@@ -3107,7 +3315,19 @@
       "trad": null
     },
     {
-      "mot": "C’est même exactement le contraire qui est vrai.",
+      "mot": "à l'encontre du",
+      "trad": "противъ, въ противоположность"
+    },
+    {
+      "mot": "à l'inverse (de)",
+      "trad": null
+    },
+    {
+      "mot": "à rebours",
+      "trad": "наоборотъ, задомъ напередъ"
+    },
+    {
+      "mot": "C'est même exactement le contraire qui est vrai.",
       "trad": null
     },
     {
@@ -3136,10 +3356,6 @@
     },
     {
       "mot": "vice versa",
-      "trad": null
-    },
-    {
-      "mot": "à l'inverse (de)",
       "trad": null
     }
   ],
@@ -3173,10 +3389,6 @@
       "trad": "въ отличіе отъ"
     },
     {
-      "mot": "par devoir",
-      "trad": "по обязанности"
-    },
-    {
       "mot": "par défaut",
       "trad": "by default"
     },
@@ -3187,6 +3399,18 @@
     {
       "mot": "par dépit",
       "trad": "out of spite"
+    },
+    {
+      "mot": "par devoir",
+      "trad": "по обязанности"
+    },
+    {
+      "mot": "par écrit",
+      "trad": null
+    },
+    {
+      "mot": "par élimination",
+      "trad": "методомъ исключенія"
     },
     {
       "mot": "par ennui",
@@ -3201,8 +3425,16 @@
       "trad": "by nature"
     },
     {
+      "mot": "par excellence",
+      "trad": "по преимуществу"
+    },
+    {
       "mot": "par hasard",
       "trad": "случайно"
+    },
+    {
+      "mot": "par ignorance",
+      "trad": "по незнанію"
     },
     {
       "mot": "par la suite",
@@ -3235,21 +3467,9 @@
     {
       "mot": "par sécurité",
       "trad": "for safety"
-    },
-    {
-      "mot": "par écrit",
-      "trad": null
-    },
-    {
-      "mot": "par élimination",
-      "trad": "методомъ исключенія"
     }
   ],
   "paroles": [
-    {
-      "mot": "(c’est le cas de le dire)",
-      "trad": "pun intended"
-    },
     {
       "mot": ", au premier abord,",
       "trad": "въ первомъ приближеніи"
@@ -3287,584 +3507,12 @@
       "trad": "наводить на мысль, что"
     },
     {
-      "mot": "Admettons que...",
-      "trad": null
-    },
-    {
-      "mot": "Affaire de lecture :",
-      "trad": "вопросъ интерпретаціи"
-    },
-    {
-      "mot": "Allons donc ! C'est impossible.",
-      "trad": "Да ну!"
-    },
-    {
-      "mot": "Alors franchement",
-      "trad": "Честно говоря"
-    },
-    {
-      "mot": "Alors à mon tour,",
-      "trad": "Въ свою очередь, я"
-    },
-    {
-      "mot": "C'est bien ce que je pensais !",
-      "trad": null
-    },
-    {
-      "mot": "C'est dans ce sens que...",
-      "trad": null
-    },
-    {
-      "mot": "C'est dur à dire.",
-      "trad": null
-    },
-    {
-      "mot": "C'est déplacé.",
-      "trad": "This is uncalled for."
-    },
-    {
-      "mot": "C'est hors de question !",
-      "trad": null
-    },
-    {
-      "mot": "C'est toi qui vois. | À toi de voir.",
-      "trad": "Up to you."
-    },
-    {
-      "mot": "Ce point de vue en vaut bien un autre.",
-      "trad": "This viewpoint is as valid as any other."
-    },
-    {
-      "mot": "Cela ne veut pas dire que",
-      "trad": "Это не значитъ, что"
-    },
-    {
-      "mot": "Cela va de soi.",
-      "trad": "That goes without saying."
-    },
-    {
-      "mot": "Cette observation ne manque pas d’intérêt",
-      "trad": "не лишено"
-    },
-    {
-      "mot": "Cette question est absurde en soi.",
-      "trad": "This question is absurd in itself."
-    },
-    {
-      "mot": "Cette réserve faite,",
-      "trad": "Съ этой оговоркой,"
-    },
-    {
-      "mot": "Comme dit plus haut",
-      "trad": null
-    },
-    {
-      "mot": "Comme tu dis.",
-      "trad": "Именно такъ."
-    },
-    {
-      "mot": "Comment dit-on \"...\" en français ?",
-      "trad": null
-    },
-    {
-      "mot": "Côté de...,",
-      "trad": null
-    },
-    {
-      "mot": "C’est autant dire qu’on ne comprendrait plus rien à rien.",
-      "trad": "That would amount to saying that one would understand nothing about anything anymore."
-    },
-    {
-      "mot": "Dieu seul le sait.",
-      "trad": null
-    },
-    {
-      "mot": "Eh bien moi, je pense que",
-      "trad": null
-    },
-    {
-      "mot": "En clair,",
-      "trad": "иными словами"
-    },
-    {
-      "mot": "En effet !",
-      "trad": "И дѣйствительно!"
-    },
-    {
-      "mot": "En somme,",
-      "trad": "Короче говоря"
-    },
-    {
-      "mot": "Enfin | Pour finir | En conclusion | Bref,",
-      "trad": null
-    },
-    {
-      "mot": "Enfin, pire de tout,",
-      "trad": null
-    },
-    {
-      "mot": "Et le pompon, c'est que...",
-      "trad": null
-    },
-    {
-      "mot": "Et nul doute que",
-      "trad": null
-    },
-    {
-      "mot": "Il me paraît que cela explique...",
-      "trad": null
-    },
-    {
-      "mot": "Il me semble que...",
-      "trad": null
-    },
-    {
-      "mot": "Il n'en reste pas moins que",
-      "trad": "Фактъ остается фактомъ, что"
-    },
-    {
-      "mot": "Il s'en faut de beaucoup.",
-      "trad": "Far from it."
-    },
-    {
-      "mot": "Il s'est avéré que...",
-      "trad": null
-    },
-    {
-      "mot": "Inutile de dire que",
-      "trad": "Разумѣется,"
-    },
-    {
-      "mot": "J'avoue / dois avouer que / avoir fait qqch.",
-      "trad": null
-    },
-    {
-      "mot": "J'en suis persuadée | C'est ma conviction",
-      "trad": null
-    },
-    {
-      "mot": "Je ne peux parler que pour moi-même.",
-      "trad": null
-    },
-    {
-      "mot": "Je ne suis pas certaine de comprendre.",
-      "trad": null
-    },
-    {
-      "mot": "Je ne veux pas te vexer, mais non merci.",
-      "trad": null
-    },
-    {
-      "mot": "Je te signale que moi, je...",
-      "trad": "Заметь, что я..."
-    },
-    {
-      "mot": "Le hic,",
-      "trad": "Вотъ въ чемъ проблема"
-    },
-    {
-      "mot": "Les amis, faut qu'on se parle.",
-      "trad": null
-    },
-    {
-      "mot": "Loin de là.",
-      "trad": "Far from that."
-    },
-    {
-      "mot": "L’essentiel est de ...",
-      "trad": null
-    },
-    {
-      "mot": "Mais il faut noter aussi que...",
-      "trad": null
-    },
-    {
-      "mot": "Mais passons sur ces bagatelles.",
-      "trad": "Пренебрежем этими пустяками."
-    },
-    {
-      "mot": "Mais que de [qqch.] faut-il supposer pour [faire qqch.] !",
-      "trad": "But what a...!"
-    },
-    {
-      "mot": "Non seulement ... mais encore (aussi)...",
-      "trad": null
-    },
-    {
-      "mot": "Nous n’avons pas avancé d’un pas.",
-      "trad": null
-    },
-    {
-      "mot": "Nous n’en sommes pas là.",
-      "trad": "До этого намъ еще далеко."
-    },
-    {
-      "mot": "N’est-il pas singulier que",
-      "trad": null
-    },
-    {
-      "mot": "On dirait",
-      "trad": null
-    },
-    {
-      "mot": "On dirait que",
-      "trad": "Похоже,"
-    },
-    {
-      "mot": "On en était où ?",
-      "trad": "Гдѣ мы остановились?"
-    },
-    {
-      "mot": "On peut en définir trois avec assez de netteté :",
-      "trad": "Можно довольно четко выделить три из них:"
-    },
-    {
-      "mot": "On sait que...",
-      "trad": null
-    },
-    {
-      "mot": "On voit bien que...",
-      "trad": "We can clearly see..."
-    },
-    {
-      "mot": "Ou bien, variante,",
-      "trad": "Или скорѣе, какъ варiантъ,"
-    },
-    {
-      "mot": "Où en etions-nous ?",
-      "trad": "На чемъ мы остановились?"
-    },
-    {
-      "mot": "Où en étions-nous ?",
-      "trad": "На чемъ мы остановились?"
-    },
-    {
-      "mot": "Partons de ces derniers.",
-      "trad": "Начнемъ со вторыхъ."
-    },
-    {
-      "mot": "Pas tout à fait.",
-      "trad": "Не совсѣмъ."
-    },
-    {
-      "mot": "Pour introduire plus de clarté dans ce dédale dialectique,",
-      "trad": null
-    },
-    {
-      "mot": "Pourquoi tu dis ça ?",
-      "trad": "Почему ты так думаешь?"
-    },
-    {
-      "mot": "Pourtant.",
-      "trad": "И всё же."
-    },
-    {
-      "mot": "Qu'en est-il de...",
-      "trad": "Какъ насчетъ"
-    },
-    {
-      "mot": "Qu'en penses-tu ?",
-      "trad": "How about that?"
-    },
-    {
-      "mot": "Qu'est-ce que tu veux dire par là ?",
-      "trad": null
-    },
-    {
-      "mot": "Qu'est-ce que ça veut dire ? Ça veut dire quoi ?",
-      "trad": null
-    },
-    {
-      "mot": "Que dire d'autre?",
-      "trad": null
-    },
-    {
-      "mot": "S'agissant de l’Ancien Régime, il importe de...",
-      "trad": null
-    },
-    {
-      "mot": "Sauf son / votre respect",
-      "trad": "With all due respect"
-    },
-    {
-      "mot": "Selon l’expression consacrée,",
-      "trad": "Какъ говорится,"
-    },
-    {
-      "mot": "Soit.",
-      "trad": "Пусть такъ."
-    },
-    {
-      "mot": "Suis-je bête ! Cela m'avait échappé.",
-      "trad": null
-    },
-    {
-      "mot": "Tout court.",
-      "trad": "И всё."
-    },
-    {
-      "mot": "Tu parles !",
-      "trad": "Ну конечно."
-    },
-    {
-      "mot": "Tu te fous de moi ?",
-      "trad": "Ты издѣваешься?"
-    },
-    {
-      "mot": "allez savoir",
-      "trad": "поди узнай"
-    },
-    {
-      "mot": "après tout,",
-      "trad": "after all"
-    },
-    {
-      "mot": "au bout du compte | en fin de compte | tout compte faite | en définitive",
-      "trad": "въ конечномъ счетѣ"
-    },
-    {
-      "mot": "au premier regard",
-      "trad": "на первый взглядъ"
-    },
-    {
-      "mot": "au sens de",
-      "trad": "въ смыслѣ"
-    },
-    {
-      "mot": "au sens strict du terme",
-      "trad": null
-    },
-    {
-      "mot": "au-delà de ce que l’on imagine",
-      "trad": "beyond what one might imagine"
-    },
-    {
-      "mot": "autrement dit",
-      "trad": "иными словами"
-    },
-    {
-      "mot": "ce qu’il y a derrière l’orthoténie",
-      "trad": "стоитъ за"
-    },
-    {
-      "mot": "certainement | certes",
-      "trad": null
-    },
-    {
-      "mot": "citons",
-      "trad": "достаточно упомянуть"
-    },
-    {
-      "mot": "d'abord | premièrement - deuxièmement | troisièmement | ensuite | après",
-      "trad": null
-    },
-    {
-      "mot": "d'une part ... d'autre part | d'un côté ... de l'autre côté | en revanche",
-      "trad": null
-    },
-    {
-      "mot": "dans le sens où cela allie qqch. et qqch.",
-      "trad": null
-    },
-    {
-      "mot": "de plus",
-      "trad": null
-    },
-    {
-      "mot": "derrière qqch.",
-      "trad": "за чѣмъ-либо"
-    },
-    {
-      "mot": "dit(e)(s)",
-      "trad": "(такъ) называемый"
-    },
-    {
-      "mot": "dont il est question ici",
-      "trad": "~ dont il s'agit"
-    },
-    {
-      "mot": "en clair",
-      "trad": "проще говоря"
-    },
-    {
-      "mot": "en d’autres termes",
-      "trad": "in other words"
-    },
-    {
-      "mot": "en peu de mots",
-      "trad": "вкратцѣ"
-    },
-    {
-      "mot": "en plus",
-      "trad": "кромѣ того"
-    },
-    {
-      "mot": "en premier lieu",
-      "trad": "въ первую очередь"
-    },
-    {
-      "mot": "en résumé",
-      "trad": "короче говоря"
-    },
-    {
-      "mot": "en une phrase",
-      "trad": null
-    },
-    {
-      "mot": "et plus proche qu’on ne pourrait croire de qqch.",
-      "trad": "чѣмъ можно было бы думать"
-    },
-    {
-      "mot": "et tout simplement",
-      "trad": "и просто"
-    },
-    {
-      "mot": "laisser qqch. de côté",
-      "trad": null
-    },
-    {
-      "mot": "les explications prétendues naturelles",
-      "trad": "якобы естественныя наблюденія"
-    },
-    {
-      "mot": "mazette",
-      "trad": "ухъ ты"
-    },
-    {
-      "mot": "mettre dans une parenthèse",
-      "trad": null
-    },
-    {
-      "mot": "mouais",
-      "trad": "ну да"
-    },
-    {
-      "mot": "on pourrait se dire que",
-      "trad": "one might think that"
-    },
-    {
-      "mot": "or",
-      "trad": "однако"
-    },
-    {
-      "mot": "pas de souci",
-      "trad": null
-    },
-    {
-      "mot": "poser en terme de science, non de spéculation ni de témoignage",
-      "trad": null
-    },
-    {
-      "mot": "pour ainsi dire | c'est-à-dire | on va dire | disons | à peu près",
-      "trad": null
-    },
-    {
-      "mot": "pour autant que je puisse en juger",
-      "trad": null
-    },
-    {
-      "mot": "pour employer un mot galvaudé / usé, mais pertinent",
-      "trad": null
-    },
-    {
-      "mot": "pour le moins",
-      "trad": "мягко говоря, по меньшей мѣрѣ"
-    },
-    {
-      "mot": "pour ma part | en ce qui me concerne",
-      "trad": "as for me"
-    },
-    {
-      "mot": "pour être plus précise",
-      "trad": null
-    },
-    {
-      "mot": "pouvoir être tenue pour une présomption",
-      "trad": null
-    },
-    {
-      "mot": "qqch. ne se dit pas en français / qqch. est dit vieilli",
-      "trad": null
-    },
-    {
-      "mot": "qqch., j'entends qqch.",
-      "trad": "я подразумѣваю"
-    },
-    {
-      "mot": "que je sache",
-      "trad": "насколько мнѣ извѣстно"
-    },
-    {
-      "mot": "rebelote",
-      "trad": "here we go again"
-    },
-    {
-      "mot": "regarder sans en croire ses yeux",
-      "trad": null
-    },
-    {
-      "mot": "selon ses termes",
-      "trad": "по его словамъ"
-    },
-    {
-      "mot": "selon | d'après | à en croire | aux yeux de",
-      "trad": null
-    },
-    {
-      "mot": "vu que ça approche",
-      "trad": "учитывая, что уже скоро"
-    },
-    {
-      "mot": "À Dieu ne plaise ! | [Que] Dieu m'en garde !",
-      "trad": "Боже упаси"
+      "mot": "(c'est le cas de le dire)",
+      "trad": "pun intended"
     },
     {
       "mot": "À ce point de notre analyse, nous pouvons considérer comme acquises les certitudes suivantes :",
       "trad": null
-    },
-    {
-      "mot": "À côté de ça,",
-      "trad": "Кромѣ того"
-    },
-    {
-      "mot": "À en croire les paysans du lieu",
-      "trad": "если вѣрить"
-    },
-    {
-      "mot": "À l’entendre,",
-      "trad": "Послушать его,"
-    },
-    {
-      "mot": "Ça alors !",
-      "trad": "Вот это да!"
-    },
-    {
-      "mot": "Ça m'intéresse de savoir.",
-      "trad": null
-    },
-    {
-      "mot": "Ça n'a pas de sens.",
-      "trad": null
-    },
-    {
-      "mot": "Ça n'a pas de sens. | Ça ne veut rien dire.",
-      "trad": null
-    },
-    {
-      "mot": "Ça ne vous regarde pas !",
-      "trad": "Васъ это не касается!"
-    },
-    {
-      "mot": "Ça qui me frappe...",
-      "trad": "Вотъ что мнѣ бросается въ глаза"
-    },
-    {
-      "mot": "Ça se tient.",
-      "trad": "It makes sense."
-    },
-    {
-      "mot": "Ça y est !",
-      "trad": "Наконецъ-то."
     },
     {
       "mot": "à ce que je sache | à ma connaissance",
@@ -3873,6 +3521,22 @@
     {
       "mot": "à commencer par",
       "trad": null
+    },
+    {
+      "mot": "À côté de ça,",
+      "trad": "Кромѣ того"
+    },
+    {
+      "mot": "À Dieu ne plaise ! | [Que] Dieu m'en garde !",
+      "trad": "Боже упаси"
+    },
+    {
+      "mot": "À en croire les paysans du lieu",
+      "trad": "если вѣрить"
+    },
+    {
+      "mot": "À l'entendre,",
+      "trad": "Послушать его,"
     },
     {
       "mot": "à la lumière de qqch.",
@@ -3903,22 +3567,630 @@
       "trad": null
     },
     {
-      "mot": "à vrai dire",
+      "mot": "à vrai dire | à dire vrai",
       "trad": "по правдѣ говоря"
+    },
+    {
+      "mot": "Admettons que...",
+      "trad": null
+    },
+    {
+      "mot": "Affaire de lecture :",
+      "trad": "вопросъ интерпретаціи"
+    },
+    {
+      "mot": "allez savoir",
+      "trad": "поди узнай"
+    },
+    {
+      "mot": "Allons donc ! C'est impossible.",
+      "trad": "Да ну!"
+    },
+    {
+      "mot": "Alors à mon tour,",
+      "trad": "Въ свою очередь, я"
+    },
+    {
+      "mot": "Alors franchement",
+      "trad": "Честно говоря"
+    },
+    {
+      "mot": "après tout,",
+      "trad": "after all"
+    },
+    {
+      "mot": "au bout du compte | en fin de compte | tout compte faite | en définitive",
+      "trad": "въ конечномъ счетѣ"
+    },
+    {
+      "mot": "au premier regard",
+      "trad": "на первый взглядъ"
+    },
+    {
+      "mot": "au sens de",
+      "trad": "въ смыслѣ"
+    },
+    {
+      "mot": "au sens strict du terme",
+      "trad": null
+    },
+    {
+      "mot": "au-delà de ce que l'on imagine",
+      "trad": "beyond what one might imagine"
+    },
+    {
+      "mot": "autrement dit",
+      "trad": "иными словами"
+    },
+    {
+      "mot": "C'est autant dire qu'on ne comprendrait plus rien à rien.",
+      "trad": "That would amount to saying that one would understand nothing about anything anymore."
+    },
+    {
+      "mot": "C'est bien ce que je pensais !",
+      "trad": null
+    },
+    {
+      "mot": "C'est dans ce sens que...",
+      "trad": null
+    },
+    {
+      "mot": "C'est déplacé.",
+      "trad": "This is uncalled for."
+    },
+    {
+      "mot": "C'est dur à dire.",
+      "trad": null
+    },
+    {
+      "mot": "C'est hors de question !",
+      "trad": null
+    },
+    {
+      "mot": "C'est toi qui vois. | À toi de voir.",
+      "trad": "Up to you."
+    },
+    {
+      "mot": "Ça alors !",
+      "trad": "Вот это да!"
+    },
+    {
+      "mot": "Ça m'intéresse de savoir.",
+      "trad": null
+    },
+    {
+      "mot": "Ça n'a pas de sens.",
+      "trad": null
+    },
+    {
+      "mot": "Ça n'a pas de sens. | Ça ne veut rien dire.",
+      "trad": null
+    },
+    {
+      "mot": "Ça ne vous regarde pas !",
+      "trad": "Васъ это не касается!"
+    },
+    {
+      "mot": "Ça qui me frappe...",
+      "trad": "Вотъ что мнѣ бросается въ глаза"
+    },
+    {
+      "mot": "Ça y est !",
+      "trad": "Наконецъ-то."
+    },
+    {
+      "mot": "Ce point de vue en vaut bien un autre.",
+      "trad": "This viewpoint is as valid as any other."
+    },
+    {
+      "mot": "ce qu'il y a derrière l'orthoténie",
+      "trad": "стоитъ за"
+    },
+    {
+      "mot": "Cela ne veut pas dire que",
+      "trad": "Это не значитъ, что"
+    },
+    {
+      "mot": "cela va de soi",
+      "trad": "само собой"
+    },
+    {
+      "mot": "Cela va de soi.",
+      "trad": "That goes without saying."
+    },
+    {
+      "mot": "certainement | certes",
+      "trad": null
+    },
+    {
+      "mot": "Cette observation ne manque pas d'intérêt",
+      "trad": "не лишено"
+    },
+    {
+      "mot": "Cette question est absurde en soi.",
+      "trad": "This question is absurd in itself."
+    },
+    {
+      "mot": "Cette réserve faite,",
+      "trad": "Съ этой оговоркой,"
+    },
+    {
+      "mot": "citons",
+      "trad": "достаточно упомянуть"
+    },
+    {
+      "mot": "Comme dit plus haut",
+      "trad": null
+    },
+    {
+      "mot": "Comme tu dis.",
+      "trad": "Именно такъ."
+    },
+    {
+      "mot": "Comment dit-on \"...\" en français ?",
+      "trad": null
+    },
+    {
+      "mot": "Côté de...,",
+      "trad": null
+    },
+    {
+      "mot": "d'abord | premièrement - deuxièmement | troisièmement | ensuite | après",
+      "trad": null
+    },
+    {
+      "mot": "d'une part ... d'autre part | d'un côté ... de l'autre côté | en revanche",
+      "trad": null
+    },
+    {
+      "mot": "dans le sens où cela allie qqch. et qqch.",
+      "trad": null
+    },
+    {
+      "mot": "de plus",
+      "trad": null
+    },
+    {
+      "mot": "derrière qqch.",
+      "trad": "за чѣмъ-либо"
+    },
+    {
+      "mot": "Dieu seul le sait.",
+      "trad": null
+    },
+    {
+      "mot": "dit(e)(s)",
+      "trad": "(такъ) называемый"
+    },
+    {
+      "mot": "dont il est question ici",
+      "trad": "~ dont il s'agit"
+    },
+    {
+      "mot": "Eh bien moi, je pense que",
+      "trad": null
+    },
+    {
+      "mot": "en clair",
+      "trad": "проще говоря"
+    },
+    {
+      "mot": "En clair,",
+      "trad": "иными словами"
+    },
+    {
+      "mot": "en d'autres termes",
+      "trad": "in other words"
+    },
+    {
+      "mot": "En effet !",
+      "trad": "И дѣйствительно!"
+    },
+    {
+      "mot": "en peu de mots",
+      "trad": "вкратцѣ"
+    },
+    {
+      "mot": "en plus",
+      "trad": "кромѣ того"
+    },
+    {
+      "mot": "en premier lieu",
+      "trad": "въ первую очередь"
+    },
+    {
+      "mot": "en résumé",
+      "trad": "короче говоря"
+    },
+    {
+      "mot": "En somme,",
+      "trad": "Однимъ словомъ,"
+    },
+    {
+      "mot": "en une phrase",
+      "trad": null
+    },
+    {
+      "mot": "Enfin | Pour finir | En conclusion | Bref,",
+      "trad": null
+    },
+    {
+      "mot": "Enfin, pire de tout,",
+      "trad": null
+    },
+    {
+      "mot": "Et le pompon, c'est que...",
+      "trad": null
+    },
+    {
+      "mot": "Et nul doute que",
+      "trad": null
+    },
+    {
+      "mot": "et plus proche qu'on ne pourrait croire de qqch.",
+      "trad": "чѣмъ можно было бы думать"
+    },
+    {
+      "mot": "Et pour tout dire,",
+      "trad": "And to tell the whole truth,"
+    },
+    {
+      "mot": "et tout simplement",
+      "trad": "и просто"
+    },
+    {
+      "mot": "Il me paraît que cela explique...",
+      "trad": null
+    },
+    {
+      "mot": "Il me semble que...",
+      "trad": null
+    },
+    {
+      "mot": "Il n'en reste pas moins que",
+      "trad": "Фактъ остается фактомъ, что"
+    },
+    {
+      "mot": "Il ne serait que trop facile de",
+      "trad": "It would be all too easy to"
+    },
+    {
+      "mot": "Il s'en faut de beaucoup.",
+      "trad": "Far from it."
+    },
+    {
+      "mot": "Il s'est avéré que...",
+      "trad": null
+    },
+    {
+      "mot": "Inutile de dire que",
+      "trad": "Разумѣется,"
+    },
+    {
+      "mot": "j'ai beau dire ?",
+      "trad": "что ни говори"
+    },
+    {
+      "mot": "J'avoue / dois avouer que / avoir fait qqch.",
+      "trad": null
+    },
+    {
+      "mot": "J'en suis persuadée | C'est ma conviction",
+      "trad": null
+    },
+    {
+      "mot": "Je ne peux parler que pour moi-même.",
+      "trad": null
+    },
+    {
+      "mot": "je ne sais plus quel",
+      "trad": "я уже не помню, какой именно"
+    },
+    {
+      "mot": "Je ne suis pas certaine de comprendre.",
+      "trad": null
+    },
+    {
+      "mot": "Je ne veux pas te vexer, mais non merci.",
+      "trad": null
+    },
+    {
+      "mot": "Je te signale que moi, je...",
+      "trad": "Заметь, что я..."
+    },
+    {
+      "mot": "L'essentiel est de ...",
+      "trad": null
+    },
+    {
+      "mot": "laisser qqch. de côté",
+      "trad": null
+    },
+    {
+      "mot": "Le hic,",
+      "trad": "Вотъ въ чемъ проблема"
+    },
+    {
+      "mot": "Les amis, faut qu'on se parle.",
+      "trad": null
+    },
+    {
+      "mot": "les explications prétendues naturelles",
+      "trad": "якобы естественныя наблюденія"
+    },
+    {
+      "mot": "Loin de là.",
+      "trad": "Far from that."
+    },
+    {
+      "mot": "Mais il faut noter aussi que...",
+      "trad": null
+    },
+    {
+      "mot": "Mais passons sur ces bagatelles.",
+      "trad": "Пренебрежем этими пустяками."
+    },
+    {
+      "mot": "Mais que de [qqch.] faut-il supposer pour [faire qqch.] !",
+      "trad": "But what a...!"
+    },
+    {
+      "mot": "mazette",
+      "trad": "ухъ ты"
+    },
+    {
+      "mot": "mettre dans une parenthèse",
+      "trad": null
+    },
+    {
+      "mot": "mouais",
+      "trad": "ну да"
+    },
+    {
+      "mot": "N'est-il pas singulier que",
+      "trad": null
+    },
+    {
+      "mot": "Non seulement ... mais encore (aussi)...",
+      "trad": null
+    },
+    {
+      "mot": "Nous n'avons pas avancé d'un pas.",
+      "trad": null
+    },
+    {
+      "mot": "Nous n'en sommes pas là.",
+      "trad": "До этого намъ еще далеко."
+    },
+    {
+      "mot": "On dirait",
+      "trad": null
+    },
+    {
+      "mot": "On dirait que",
+      "trad": "Похоже,"
+    },
+    {
+      "mot": "On en était où ?",
+      "trad": "Гдѣ мы остановились?"
+    },
+    {
+      "mot": "On peut en définir trois avec assez de netteté :",
+      "trad": "Можно довольно четко выделить три из них:"
+    },
+    {
+      "mot": "on pourrait se dire que",
+      "trad": "one might think that"
+    },
+    {
+      "mot": "On sait que...",
+      "trad": null
+    },
+    {
+      "mot": "On voit bien que...",
+      "trad": "We can clearly see..."
+    },
+    {
+      "mot": "or",
+      "trad": "однако"
+    },
+    {
+      "mot": "Ou bien, variante,",
+      "trad": "Или скорѣе, какъ варiантъ,"
+    },
+    {
+      "mot": "Où en etions-nous ?",
+      "trad": "На чемъ мы остановились?"
+    },
+    {
+      "mot": "Où en étions-nous ?",
+      "trad": "На чемъ мы остановились?"
+    },
+    {
+      "mot": "Partons de ces derniers.",
+      "trad": "Начнемъ со вторыхъ."
+    },
+    {
+      "mot": "pas de souci",
+      "trad": null
+    },
+    {
+      "mot": "Pas tout à fait.",
+      "trad": "Не совсѣмъ."
+    },
+    {
+      "mot": "poser en terme de science, non de spéculation ni de témoignage",
+      "trad": null
+    },
+    {
+      "mot": "pour ainsi dire | c'est-à-dire | on va dire | disons | à peu près",
+      "trad": null
+    },
+    {
+      "mot": "pour autant que je puisse en juger",
+      "trad": null
+    },
+    {
+      "mot": "pour employer un mot galvaudé / usé, mais pertinent",
+      "trad": null
+    },
+    {
+      "mot": "pour être plus précise",
+      "trad": null
+    },
+    {
+      "mot": "Pour introduire plus de clarté dans ce dédale dialectique,",
+      "trad": null
+    },
+    {
+      "mot": "pour la commodité de l'exposé",
+      "trad": "ради удобства изложенія"
+    },
+    {
+      "mot": "pour le moins",
+      "trad": "мягко говоря, по меньшей мѣрѣ"
+    },
+    {
+      "mot": "pour ma part | en ce qui me concerne",
+      "trad": "as for me"
+    },
+    {
+      "mot": "pour ne pas dire",
+      "trad": "чтобы не сказать"
+    },
+    {
+      "mot": "Pourquoi tu dis ça ?",
+      "trad": "Почему ты так думаешь?"
+    },
+    {
+      "mot": "Pourtant.",
+      "trad": "И всё же."
+    },
+    {
+      "mot": "qqch. ne se dit pas en français / qqch. est dit vieilli",
+      "trad": null
+    },
+    {
+      "mot": "qqch., j'entends qqch.",
+      "trad": "я подразумѣваю"
+    },
+    {
+      "mot": "Qu'en est-il de...",
+      "trad": "Какъ насчетъ"
+    },
+    {
+      "mot": "Qu'en penses-tu ?",
+      "trad": "How about that?"
+    },
+    {
+      "mot": "Qu'est-ce que ça veut dire ? Ça veut dire quoi ?",
+      "trad": null
+    },
+    {
+      "mot": "Qu'est-ce que tu veux dire par là ?",
+      "trad": null
+    },
+    {
+      "mot": "Que dire d'autre?",
+      "trad": null
+    },
+    {
+      "mot": "que je sache",
+      "trad": "насколько мнѣ извѣстно"
+    },
+    {
+      "mot": "rebelote",
+      "trad": "here we go again"
+    },
+    {
+      "mot": "regarder sans en croire ses yeux",
+      "trad": null
+    },
+    {
+      "mot": "S'agissant de l'Ancien Régime, il importe de...",
+      "trad": null
+    },
+    {
+      "mot": "Sauf son / votre respect",
+      "trad": "With all due respect"
+    },
+    {
+      "mot": "Selon l'expression consacrée,",
+      "trad": "Какъ говорится,"
+    },
+    {
+      "mot": "selon ses propres paroles",
+      "trad": null
+    },
+    {
+      "mot": "selon ses termes",
+      "trad": "по его словамъ"
+    },
+    {
+      "mot": "Soit.",
+      "trad": "Пусть такъ."
+    },
+    {
+      "mot": "Suis-je bête ! Cela m'avait échappé.",
+      "trad": null
+    },
+    {
+      "mot": "Tout court.",
+      "trad": "И всё."
+    },
+    {
+      "mot": "Tu parles !",
+      "trad": "Ну конечно."
+    },
+    {
+      "mot": "Tu te fous de moi ?",
+      "trad": "Ты издѣваешься?"
+    },
+    {
+      "mot": "vu que ça approche",
+      "trad": "учитывая, что уже скоро"
     }
   ],
   "phrases": [
-    {
-      "mot": "(Il) faut ce qu'il faut",
-      "trad": "надо - значитъ надо"
-    },
     {
       "mot": "- Je te revaudrai ça. - J'espère bien !",
       "trad": "За мной должокъ."
     },
     {
+      "mot": "(Il) faut ce qu'il faut",
+      "trad": "надо - значитъ надо"
+    },
+    {
+      "mot": "À quand remonte la dernière fois que vous avez fait qqch. ?",
+      "trad": null
+    },
+    {
+      "mot": "À quoi voit-on que l'on est dans un lieu d'histoire ?",
+      "trad": "Comment sait-on que..."
+    },
+    {
+      "mot": "alors qu'ailleurs le processus de concentration n'a fait que débuter",
+      "trad": null
+    },
+    {
+      "mot": "alors qu'on imagine mal qqn. faire qqch.",
+      "trad": "whereas it's hard to imagine"
+    },
+    {
+      "mot": "asseoir sa théorie sur qqch.",
+      "trad": "основывать свою теорію"
+    },
+    {
+      "mot": "avoir pour seul trait commun de faire qqch.",
+      "trad": null
+    },
+    {
       "mot": "Bisque bisque rage.",
       "trad": null
+    },
+    {
+      "mot": "C'est à ce moment précis que tout a véritablement merdé.",
+      "trad": "пошло наперекосяк"
     },
     {
       "mot": "C'est au tour de qqn. à faire qqch.",
@@ -3929,24 +4201,72 @@
       "trad": null
     },
     {
+      "mot": "C'est là une question passionnante et qu'il est temps de poser, quitte à la laisser provisoirement sans réponse.",
+      "trad": null
+    },
+    {
       "mot": "C'est le seul moyen ? - Je n'en vois pas d'autre.",
       "trad": null
+    },
+    {
+      "mot": "C'est mince.",
+      "trad": "Этого маловато."
     },
     {
       "mot": "C'est nul.",
       "trad": "Это отстой. [fam.]"
     },
     {
-      "mot": "C'est retour à la case départ.",
+      "mot": "C'est retour à la case départ. | On revient donc à zéro.",
       "trad": "Back to square one."
+    },
+    {
+      "mot": "C'est un des lieux communs les plus usés des moralistes",
+      "trad": null
     },
     {
       "mot": "C'est vraiment très gentil.",
       "trad": null
     },
     {
-      "mot": "C'est à ce moment précis que tout a véritablement merdé.",
-      "trad": "пошло наперекосяк"
+      "mot": "Ça devrait aller mieux.",
+      "trad": "Things should get better."
+    },
+    {
+      "mot": "Ça fait longtemps que je fais qqch. Ça fait deux fois que je fais qqch.",
+      "trad": null
+    },
+    {
+      "mot": "Ça finit par fatiguer.",
+      "trad": null
+    },
+    {
+      "mot": "Ça me parle !",
+      "trad": "It resonates with me!"
+    },
+    {
+      "mot": "Ça n'allait pas fort depuis deux ans. Mais je me disais que c'était / nous étions dans une mauvaise passe.",
+      "trad": null
+    },
+    {
+      "mot": "Ça ne fait pas tout.",
+      "trad": null
+    },
+    {
+      "mot": "Ça sera foutu.",
+      "trad": null
+    },
+    {
+      "mot": "Ça te conviendrait de faire qqch. ?",
+      "trad": null
+    },
+    {
+      "mot": "Ça te dit ?",
+      "trad": "How about that?"
+    },
+    {
+      "mot": "Ça y ressemble.",
+      "trad": "Похоже, что такъ и есть."
     },
     {
       "mot": "Ce lieu me donne la chair de poule.",
@@ -3973,6 +4293,10 @@
       "trad": "Какими бы ни были..."
     },
     {
+      "mot": "Comment ça se fait ?",
+      "trad": "How come?"
+    },
+    {
       "mot": "Comment faites-vous pour faire qqch. ?",
       "trad": "How do you go about doing something?"
     },
@@ -3981,23 +4305,11 @@
       "trad": "How is your work going?"
     },
     {
-      "mot": "Comment ça se fait ?",
-      "trad": "How come?"
-    },
-    {
-      "mot": "C’est là une question passionnante et qu’il est temps de poser, quitte à la laisser provisoirement sans réponse.",
-      "trad": null
-    },
-    {
-      "mot": "C’est mince.",
-      "trad": "Этого маловато."
-    },
-    {
-      "mot": "C’est un des lieux communs les plus usés des moralistes",
-      "trad": null
-    },
-    {
       "mot": "D'où vient qu'on verse des indemnités aux éleveurs ?",
+      "trad": null
+    },
+    {
+      "mot": "de ... se dégage l'impression que ...",
       "trad": null
     },
     {
@@ -4017,6 +4329,10 @@
       "trad": "Разумно, такимъ образомъ, ожидать чего угодно."
     },
     {
+      "mot": "сe n'est pas faute d'avoir essayé de faire qqch.",
+      "trad": "not for the lack of trying"
+    },
+    {
       "mot": "Elle m'en veut.",
       "trad": "She's mad at me."
     },
@@ -4029,15 +4345,19 @@
       "trad": null
     },
     {
-      "mot": "Et l’on verra bien.",
+      "mot": "Et l'on verra bien.",
       "trad": "А тамъ видно будетъ."
+    },
+    {
+      "mot": "faire son possible pour [faire qqch.]",
+      "trad": null
     },
     {
       "mot": "Fais-moi signe quand tu peux te libérer.",
       "trad": "Let me know when you can get away."
     },
     {
-      "mot": "Françoise, la gouvernante, se dit que ces salauds de boches s’y connaissaient en construction.",
+      "mot": "Françoise, la gouvernante, se dit que ces salauds de boches s'y connaissaient en construction.",
       "trad": null
     },
     {
@@ -4047,6 +4367,10 @@
     {
       "mot": "Il a bien failli de faire qqch.",
       "trad": "Он едва не / почти."
+    },
+    {
+      "mot": "il en est / sera autrement de",
+      "trad": "it will be different for"
     },
     {
       "mot": "Il est devenu courant que tout un chacun fasse connaître au monde sa vision \"alternative\" des faits.",
@@ -4089,11 +4413,15 @@
       "trad": "Отвалъ башки. [fam.]"
     },
     {
+      "mot": "J'aurai beau affiner tant que je voudrai ma pratique du langage marmotte, ...",
+      "trad": null
+    },
+    {
       "mot": "J'y suis même plutôt bien.",
       "trad": "I'm actually quite happy here."
     },
     {
-      "mot": "Jamais je n’aurais cru voir ça ici !",
+      "mot": "Jamais je n'aurais cru voir ça ici !",
       "trad": null
     },
     {
@@ -4157,12 +4485,12 @@
       "trad": null
     },
     {
-      "mot": "J’aurai beau affiner tant que je voudrai ma pratique du langage marmotte, ...",
+      "mot": "L'inverse n'est pas moins vrai.",
       "trad": null
     },
     {
-      "mot": "L'inverse n'est pas moins vrai.",
-      "trad": null
+      "mot": "L'objet présentait tour à tour, suivant ses mouvements et sa position, la forme d'un cercle, d'une assiette ou d'un cigare",
+      "trad": "въ зависимости отъ"
     },
     {
       "mot": "La faute à qqch.",
@@ -4185,6 +4513,10 @@
       "trad": "Мы сразу нашли общій языкъ."
     },
     {
+      "mot": "Le tour est très subtil.",
+      "trad": "Очень тонкій ходъ."
+    },
+    {
       "mot": "Les choses ne se sont pas réellement passées de la sorte.",
       "trad": "Things didn't actually happen that way."
     },
@@ -4193,19 +4525,11 @@
       "trad": "Either is fine."
     },
     {
-      "mot": "Les gendarmes sont optimistes en prêtant de tels engins à l’armée.",
+      "mot": "Les gendarmes sont optimistes en prêtant de tels engins à l'armée.",
       "trad": "приписывать"
     },
     {
-      "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
-      "trad": null
-    },
-    {
-      "mot": "L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare",
-      "trad": "въ зависимости отъ"
-    },
-    {
-      "mot": "Mais croyez-moi, s’ils savaient ce que l’on en a fait, ils ne seraient pas contents !",
+      "mot": "Mais croyez-moi, s'ils savaient ce que l'on en a fait, ils ne seraient pas contents !",
       "trad": null
     },
     {
@@ -4213,7 +4537,7 @@
       "trad": "But someone was missing for the night to truly be perfect."
     },
     {
-      "mot": "Mais l’intérêt s’est porté ailleurs :",
+      "mot": "Mais l'intérêt s'est porté ailleurs :",
       "trad": "Но интересъ смѣстился:"
     },
     {
@@ -4225,7 +4549,7 @@
       "trad": null
     },
     {
-      "mot": "Notre satisfaction était d’autant plus grande qu’à l’examen, les équations de Menzel se fondaient sur une supposition intenable.",
+      "mot": "Notre satisfaction était d'autant plus grande qu'à l'examen, les équations de Menzel se fondaient sur une supposition intenable.",
       "trad": "по разсмотреніи несостоятельное предположеніе"
     },
     {
@@ -4245,7 +4569,7 @@
       "trad": "That was to be expected"
     },
     {
-      "mot": "Ou bien les témoins ont sous-évalué les distances, et alors la vitesse du vol d’étourneaux s’en trouve accrue d’autant.",
+      "mot": "Ou bien les témoins ont sous-évalué les distances, et alors la vitesse du vol d'étourneaux s'en trouve accrue d'autant.",
       "trad": "Либо свидетели недооцѣнили расстоянія — и тогда скорость полета скворцовъ оказывается соотвѣтственно выше."
     },
     {
@@ -4253,12 +4577,16 @@
       "trad": "Time for music!"
     },
     {
-      "mot": "Qu'est-ce que vous y associez ?",
-      "trad": null
+      "mot": "pour que tout un chacun comprenne que...",
+      "trad": "so that everyone understands that..."
     },
     {
       "mot": "Qu'est-ce que ça peut bien faire ce que...",
       "trad": "What does it matter that..."
+    },
+    {
+      "mot": "Qu'est-ce que vous y associez ?",
+      "trad": null
     },
     {
       "mot": "Qu'est-ce qui lui prend / a pris ?",
@@ -4289,7 +4617,7 @@
       "trad": null
     },
     {
-      "mot": "Selon une expression souvent répétée, si nous n’avons pas appris grand-chose sur les O.V.N.I., en revanche les O.V.N.I. nous ont beaucoup appris.",
+      "mot": "Selon une expression souvent répétée, si nous n'avons pas appris grand-chose sur les O.V.N.I., en revanche les O.V.N.I. nous ont beaucoup appris.",
       "trad": null
     },
     {
@@ -4301,7 +4629,7 @@
       "trad": null
     },
     {
-      "mot": "Telles sont les questions que l’on aurait dû se poser d’abord naguère, sans avoir la moindre chance d’arriver à une réponse qui mette tout le monde d’accord.",
+      "mot": "Telles sont les questions que l'on aurait dû se poser d'abord naguère, sans avoir la moindre chance d'arriver à une réponse qui mette tout le monde d'accord.",
       "trad": null
     },
     {
@@ -4321,7 +4649,7 @@
       "trad": null
     },
     {
-      "mot": "Une commission d’enquête dotée de quelques moyens et d’un peu plus d’imagination qu’elles n’en ont montrée jusqu’ici aurait peut-être pu le savoir.",
+      "mot": "Une commission d'enquête dotée de quelques moyens et d'un peu plus d'imagination qu'elles n'en ont montrée jusqu'ici aurait peut-être pu le savoir.",
       "trad": null
     },
     {
@@ -4329,107 +4657,19 @@
       "trad": "I wouldn't say no to a chocolate bar."
     },
     {
-      "mot": "Voici deux textes qui rendent un son proprement manichéen :",
-      "trad": null
-    },
-    {
-      "mot": "Voici par contre un document de poids à l’appui de la thèse symboliste.",
-      "trad": null
-    },
-    {
-      "mot": "alors qu'ailleurs le processus de concentration n'a fait que débuter",
-      "trad": null
-    },
-    {
-      "mot": "alors qu'on imagine mal qqn. faire qqch.",
-      "trad": "whereas it's hard to imagine"
-    },
-    {
-      "mot": "asseoir sa théorie sur qqch.",
-      "trad": "основывать свою теорію"
-    },
-    {
-      "mot": "avoir pour seul trait commun de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "de ... se dégage l’impression que ...",
-      "trad": null
-    },
-    {
-      "mot": "faire son possible pour [faire qqch.]",
-      "trad": null
-    },
-    {
-      "mot": "il en est / sera autrement de",
-      "trad": "it will be different for"
-    },
-    {
-      "mot": "pour que tout un chacun comprenne que...",
-      "trad": "so that everyone understands that..."
-    },
-    {
       "mot": "vivre l'une des plus importantes - sinon la plus importante - des révolutions de l'histoire humaine",
       "trad": null
     },
     {
-      "mot": "À quand remonte la dernière fois que vous avez fait qqch. ?",
+      "mot": "Voici deux textes qui rendent un son proprement manichéen :",
       "trad": null
     },
     {
-      "mot": "À quoi voit-on que l'on est dans un lieu d'histoire ?",
-      "trad": "Comment sait-on que..."
-    },
-    {
-      "mot": "Ça devrait aller mieux.",
-      "trad": "Things should get better."
-    },
-    {
-      "mot": "Ça fait longtemps que je fais qqch. Ça fait deux fois que je fais qqch.",
+      "mot": "Voici par contre un document de poids à l'appui de la thèse symboliste.",
       "trad": null
-    },
-    {
-      "mot": "Ça finit par fatiguer.",
-      "trad": null
-    },
-    {
-      "mot": "Ça me parle !",
-      "trad": "It resonates with me!"
-    },
-    {
-      "mot": "Ça n'allait pas fort depuis deux ans. Mais je me disais que c'était / nous étions dans une mauvaise passe.",
-      "trad": null
-    },
-    {
-      "mot": "Ça ne fait pas tout.",
-      "trad": null
-    },
-    {
-      "mot": "Ça sera foutu.",
-      "trad": null
-    },
-    {
-      "mot": "Ça te conviendrait de faire qqch. ?",
-      "trad": null
-    },
-    {
-      "mot": "Ça te dit ?",
-      "trad": "How about that?"
-    },
-    {
-      "mot": "Ça y ressemble.",
-      "trad": "Похоже, что такъ и есть."
-    },
-    {
-      "mot": "сe n'est pas faute d'avoir essayé de faire qqch.",
-      "trad": "not for the lack of trying"
     }
   ],
   "plein": [
-    {
-      "mot": "En pleine qqch. ?",
-      "trad": "Въ разгаръ чего-л.?"
-    },
     {
       "mot": "en plein essor",
       "trad": "on the rise"
@@ -4443,6 +4683,10 @@
       "trad": "прямо въ физіономію"
     },
     {
+      "mot": "En pleine qqch. ?",
+      "trad": "Въ разгаръ чего-л.?"
+    },
+    {
       "mot": "en pleine ville | en plein Paris",
       "trad": "въ самомъ/ой"
     },
@@ -4453,32 +4697,40 @@
   ],
   "quantités": [
     {
-      "mot": "55 jours en tout",
-      "trad": "въ общей сложности 55 дней"
-    },
-    {
-      "mot": "C'est à peu près équivalent.",
-      "trad": "It's roughly equivalent."
-    },
-    {
-      "mot": "La salaire moyen des femmes est infériour de 22,2 % à celui des hommes.",
-      "trad": null
-    },
-    {
-      "mot": "On y dénombre 10 enfants",
-      "trad": null
-    },
-    {
-      "mot": "Sur les plus de 9 000 films que compte la base de données, près de 57 %...",
-      "trad": null
-    },
-    {
       "mot": "[faire qqch.] en majorité",
       "trad": null
     },
     {
       "mot": "[une chose] en moins",
       "trad": "[одной вещью] меньше"
+    },
+    {
+      "mot": "55 jours en tout",
+      "trad": "въ общей сложности 55 дней"
+    },
+    {
+      "mot": "à ce point",
+      "trad": "до такой степени"
+    },
+    {
+      "mot": "à moitié",
+      "trad": "наполовину"
+    },
+    {
+      "mot": "à peu de chose près",
+      "trad": "практически, въ той или иной степени"
+    },
+    {
+      "mot": "à quel point j'y tiens",
+      "trad": "насколько мнѣ это дорого"
+    },
+    {
+      "mot": "à tel point",
+      "trad": "до такой степени"
+    },
+    {
+      "mot": "à une échelle réduite",
+      "trad": "on a small scale"
     },
     {
       "mot": "au plus haut point",
@@ -4501,6 +4753,10 @@
       "trad": null
     },
     {
+      "mot": "C'est à peu près équivalent.",
+      "trad": "It's roughly equivalent."
+    },
+    {
       "mot": "dans la mesure du possible | autant que possible | du mieux possible",
       "trad": "насколько возможно"
     },
@@ -4513,7 +4769,7 @@
       "trad": "такого масштаба"
     },
     {
-      "mot": "de la taille d’un enfant",
+      "mot": "de la taille d'un enfant",
       "trad": null
     },
     {
@@ -4549,11 +4805,23 @@
       "trad": "изъ нихъ"
     },
     {
+      "mot": "La salaire moyen des femmes est infériour de 22,2 % à celui des hommes.",
+      "trad": null
+    },
+    {
       "mot": "nettement plus",
       "trad": "significantly more"
     },
     {
+      "mot": "non moins [adjectif]",
+      "trad": "не менѣе"
+    },
+    {
       "mot": "non plus non moins",
+      "trad": null
+    },
+    {
+      "mot": "On y dénombre 10 enfants",
       "trad": null
     },
     {
@@ -4597,6 +4865,10 @@
       "trad": null
     },
     {
+      "mot": "Sur les plus de 9 000 films que compte la base de données, près de 57 %...",
+      "trad": null
+    },
+    {
       "mot": "trois groupes de témoins totalisant une centaine de personnes sur mille cinq cents que compte le village",
       "trad": null
     },
@@ -4617,28 +4889,8 @@
       "trad": null
     },
     {
-      "mot": "à ce point",
-      "trad": "до такой степени"
-    },
-    {
-      "mot": "à moitié",
-      "trad": "наполовину"
-    },
-    {
-      "mot": "à peu de chose près",
-      "trad": "практически, въ той или иной степени"
-    },
-    {
-      "mot": "à quel point j'y tiens",
-      "trad": "насколько мнѣ это дорого"
-    },
-    {
-      "mot": "à tel point",
-      "trad": "до такой степени"
-    },
-    {
-      "mot": "à une échelle réduite",
-      "trad": "on a small scale"
+      "mot": "vingt fois supérieur",
+      "trad": "twenty times superior"
     }
   ],
   "rapports": [
@@ -4647,24 +4899,56 @@
       "trad": "apart from"
     },
     {
-      "mot": "Ce qui fait la différence avec toi, c'est que moi, au moins, je...",
-      "trad": null
-    },
-    {
-      "mot": "Dès lors, de deux choses l’une :",
-      "trad": "Въ такомъ случаѣ, одно изъ двухъ:"
-    },
-    {
-      "mot": "Mais je ne vois pas le rapport avec ... .",
-      "trad": "Но я не вижу связи съ ..."
-    },
-    {
-      "mot": "Ou bien ... . Ou bien ... .",
-      "trad": null
-    },
-    {
       "mot": "[très inattendu] de sa part",
       "trad": "съ его стороны"
+    },
+    {
+      "mot": "à bien des égards",
+      "trad": "во многихъ отношеніяхъ"
+    },
+    {
+      "mot": "à certains égards",
+      "trad": "въ нѣкоторыхъ отношеніяхъ"
+    },
+    {
+      "mot": "à force d'être",
+      "trad": "въ силу"
+    },
+    {
+      "mot": "à hauteur de lapin from a rabbit's perspective <-> à la hauteur de ses ambitions",
+      "trad": null
+    },
+    {
+      "mot": "à l'occasion de",
+      "trad": "въ саязи съ"
+    },
+    {
+      "mot": "à la différence d'autres",
+      "trad": "въ отличіе отъ прочихъ"
+    },
+    {
+      "mot": "à mes frais | à mon détriment",
+      "trad": null
+    },
+    {
+      "mot": "à mon égard",
+      "trad": "по отношенію ко мнѣ"
+    },
+    {
+      "mot": "à respectivement 16, 13 et 3 kilomètres de distance",
+      "trad": null
+    },
+    {
+      "mot": "à sa mesure",
+      "trad": "сообразно съ"
+    },
+    {
+      "mot": "à ses yeux",
+      "trad": null
+    },
+    {
+      "mot": "à tous égards | en tous points",
+      "trad": "in all respects"
     },
     {
       "mot": "ainsi que",
@@ -4679,23 +4963,27 @@
       "trad": "at the expense of"
     },
     {
-      "mot": "au moyen de | à l'aide de | par l’intermédiaire de",
-      "trad": null
-    },
-    {
       "mot": "au même titre que qqch. / qn.",
       "trad": "in the same way as"
+    },
+    {
+      "mot": "au moyen de | à l'aide de | par l'intermédiaire de",
+      "trad": null
     },
     {
       "mot": "au regard de",
       "trad": "with regard to"
     },
     {
-      "mot": "aux yeux de qqn. | à travers les yeux de qqn.",
+      "mot": "avoir pour avantage de faire qqch.",
       "trad": null
     },
     {
-      "mot": "avoir pour avantage de faire qqch.",
+      "mot": "Ça ne te regarde pas. | Cela ne te concerne pas. | Ce ne sont pas tes affaires.",
+      "trad": null
+    },
+    {
+      "mot": "Ce qui fait la différence avec toi, c'est que moi, au moins, je...",
       "trad": null
     },
     {
@@ -4731,8 +5019,16 @@
       "trad": "in preference to others"
     },
     {
+      "mot": "de son côté",
+      "trad": "со своей стороны"
+    },
+    {
       "mot": "demander ce qu'il en était de la France",
       "trad": "какъ съ этимъ во Франціи"
+    },
+    {
+      "mot": "Dès lors, de deux choses l'une :",
+      "trad": "Въ такомъ случаѣ, одно изъ двухъ:"
     },
     {
       "mot": "du côté de qqch.",
@@ -4787,12 +5083,24 @@
       "trad": "по недостатку ухода"
     },
     {
+      "mot": "laisser de côté les hypothèses relatives à la genèse des instincts",
+      "trad": "оставить въ сторонѣ"
+    },
+    {
       "mot": "lié à qqch.",
       "trad": "связанный съ"
     },
     {
+      "mot": "Mais je ne vois pas le rapport avec ... .",
+      "trad": "Но я не вижу связи съ ..."
+    },
+    {
       "mot": "n'y faire exception",
       "trad": "не исключеніе"
+    },
+    {
+      "mot": "Ou bien ... . Ou bien ... .",
+      "trad": null
     },
     {
       "mot": "outre qqch./qqn.",
@@ -4803,7 +5111,7 @@
       "trad": null
     },
     {
-      "mot": "par mon état d’étudiant en radio-électricité",
+      "mot": "par mon état d'étudiant en radio-électricité",
       "trad": "by virtue of my status as"
     },
     {
@@ -4843,10 +5151,6 @@
       "trad": "whereas"
     },
     {
-      "mot": "tenir du miracle",
-      "trad": "сродни чуду"
-    },
-    {
       "mot": "tout ce qui touche à qqch.",
       "trad": null
     },
@@ -4861,541 +5165,9 @@
     {
       "mot": "vu que",
       "trad": "given that"
-    },
-    {
-      "mot": "Ça ne te regarde pas. | Cela ne te concerne pas. | Ce ne sont pas tes affaires.",
-      "trad": null
-    },
-    {
-      "mot": "à bien des égards",
-      "trad": "во многихъ отношеніяхъ"
-    },
-    {
-      "mot": "à certains égards",
-      "trad": "въ нѣкоторыхъ отношеніяхъ"
-    },
-    {
-      "mot": "à force d'être",
-      "trad": "въ силу"
-    },
-    {
-      "mot": "à hauteur de lapin from a rabbit's perspective <-> à la hauteur de ses ambitions",
-      "trad": null
-    },
-    {
-      "mot": "à la différence d'autres",
-      "trad": "въ отличіе отъ прочихъ"
-    },
-    {
-      "mot": "à l’occasion de",
-      "trad": "въ саязи съ"
-    },
-    {
-      "mot": "à mes frais | à mon détriment",
-      "trad": null
-    },
-    {
-      "mot": "à mon égard",
-      "trad": "по отношенію ко мнѣ"
-    },
-    {
-      "mot": "à respectivement 16, 13 et 3 kilomètres de distance",
-      "trad": null
-    },
-    {
-      "mot": "à ses yeux",
-      "trad": null
-    },
-    {
-      "mot": "à tous égards | en tous points",
-      "trad": "in all respects"
     }
   ],
-  "rien": [
-    {
-      "mot": "Ce n'est rien à tout que...",
-      "trad": null
-    },
-    {
-      "mot": "Cela n’apporte rien qui doive nous faire changer d’avis.",
-      "trad": null
-    },
-    {
-      "mot": "Je n’y suis pour rien.",
-      "trad": "Я тутъ ни при чемъ."
-    },
-    {
-      "mot": "Mais ça n'a rien à voir.",
-      "trad": "Но это совсѣмъ другое дѣло."
-    },
-    {
-      "mot": "On ne peut rien à qqch.",
-      "trad": "There's nothing we can do about sth."
-    },
-    {
-      "mot": "Personne n'en a rien à faire de ces conneries.",
-      "trad": "Nobody gives a shit about this bullshit."
-    },
-    {
-      "mot": "Pour nous, ce n'était pas rien.",
-      "trad": "For us, it was no small matter."
-    },
-    {
-      "mot": "Rien de tel ici.",
-      "trad": "Ничего подобнаго здѣсь."
-    },
-    {
-      "mot": "Rien de tout cela ne donna rien.",
-      "trad": null
-    },
-    {
-      "mot": "comme si de rien n'était",
-      "trad": "as if nothing had happened"
-    },
-    {
-      "mot": "en partant de rien",
-      "trad": "съ нуля"
-    },
-    {
-      "mot": "il n'y a rien à dire",
-      "trad": "ничего не скажешь"
-    },
-    {
-      "mot": "l'air de rien",
-      "trad": null
-    },
-    {
-      "mot": "n'avoir rien à y faire",
-      "trad": "нечего там дѣлать"
-    },
-    {
-      "mot": "pouvoir faire qqch. rien qu'en faisant qqch.",
-      "trad": "be able to do sth.just by doing sth."
-    },
-    {
-      "mot": "rien au regard de la réalité",
-      "trad": "ничто по сравненію съ реальностью"
-    },
-    {
-      "mot": "rien n’interdit de",
-      "trad": null
-    },
-    {
-      "mot": "rien à foutre",
-      "trad": "couldn't give a fuck"
-    },
-    {
-      "mot": "réduire à rien",
-      "trad": "свести къ нулю"
-    },
-    {
-      "mot": "Ça n'a rien à faire ici.",
-      "trad": "Этому здѣсь не мѣсто."
-    },
-    {
-      "mot": "Ça n'a rien à voir avec ce que...",
-      "trad": "This has nothing to do with..."
-    },
-    {
-      "mot": "Ça n'a rien à voir.",
-      "trad": null
-    },
-    {
-      "mot": "Ça ne fait rien. | Ça ne sert à rien.",
-      "trad": "Это безполезно."
-    },
-    {
-      "mot": "Ça ne t'engage à rien.",
-      "trad": null
-    },
-    {
-      "mot": "Ça ne veut rien dire.",
-      "trad": null
-    }
-  ],
-  "récipients": [
-    {
-      "mot": "comporter (deux phases)",
-      "trad": "состоять изъ"
-    },
-    {
-      "mot": "dresser (une liste)",
-      "trad": "составить"
-    },
-    {
-      "mot": "renfermer (une collection unique)",
-      "trad": "содержать"
-    }
-  ],
-  "réussites": [
-    {
-      "mot": "Il s'y prenait mal.",
-      "trad": "Получалось у него плохо."
-    },
-    {
-      "mot": "Je ne sais pas comment m'y prendre.",
-      "trad": "Я не знаю, какъ за это взяться."
-    },
-    {
-      "mot": "Je serais bien en peine de faire qqch.",
-      "trad": "I would be hard-pressed to do sth."
-    },
-    {
-      "mot": "J’ai bien fait de prendre quelques précautions…",
-      "trad": "I'm glad I took some precautions…"
-    },
-    {
-      "mot": "Le ministre a bien fait de prendre cette décision.",
-      "trad": null
-    },
-    {
-      "mot": "Mais je n'y parviens pas.",
-      "trad": null
-    },
-    {
-      "mot": "Si jamais on y parvient,",
-      "trad": "Если когда-нибудь это удастся,"
-    },
-    {
-      "mot": "avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.",
-      "trad": null
-    },
-    {
-      "mot": "donner le meilleur de lui-même | faire de son mieux",
-      "trad": "do one's best"
-    },
-    {
-      "mot": "faire le mieux possible",
-      "trad": null
-    },
-    {
-      "mot": "faire mieux de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "n'arriver pas à faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "peiner à faire qqch.",
-      "trad": "struggle to"
-    },
-    {
-      "mot": "qui aurait mieux faire de se taire",
-      "trad": "которому лучше было бы помолчать"
-    },
-    {
-      "mot": "s'en sortir",
-      "trad": "сводить концы с концами"
-    },
-    {
-      "mot": "s'en tirer plutôt bien",
-      "trad": "to do rather well"
-    },
-    {
-      "mot": "sortir gagnant-gagnant",
-      "trad": null
-    },
-    {
-      "mot": "s’épuiser à faire qqch.",
-      "trad": "тщетно пытаться"
-    },
-    {
-      "mot": "être en mesure de trancher toutes ces questions",
-      "trad": "быть въ состояніи"
-    }
-  ],
-  "sans": [
-    {
-      "mot": "C'était compter sans qqn.",
-      "trad": "Но тутъ вмешался..."
-    },
-    {
-      "mot": "sans (aucun) doute",
-      "trad": null
-    },
-    {
-      "mot": "sans compter ceux qui",
-      "trad": "не считая тѣхъ"
-    },
-    {
-      "mot": "sans distinction",
-      "trad": null
-    },
-    {
-      "mot": "sans effort",
-      "trad": null
-    },
-    {
-      "mot": "sans laisser de trace",
-      "trad": null
-    },
-    {
-      "mot": "sans le savoir",
-      "trad": "unwittingly"
-    },
-    {
-      "mot": "sans mot dire",
-      "trad": "не говоря ни слова"
-    },
-    {
-      "mot": "sans pour autant faire qqch. / que qqch. fasse qqch.",
-      "trad": "without necessarily, yet not"
-    },
-    {
-      "mot": "sans quoi",
-      "trad": "иначе, въ противномъ случаѣ"
-    }
-  ],
-  "se": [
-    {
-      "mot": "Ce conducteur vient de se faire contrôler à 200 km/h.",
-      "trad": null
-    },
-    {
-      "mot": "Il se peut que...",
-      "trad": null
-    },
-    {
-      "mot": "Je me fais coiffer deux fois par mois.",
-      "trad": null
-    },
-    {
-      "mot": "Mon oncle s’est fait voler son portefeuille.",
-      "trad": null
-    },
-    {
-      "mot": "Un léger sifflement se faisait entendre.",
-      "trad": "A faint whistling sound could be heard."
-    },
-    {
-      "mot": "comme il se doit",
-      "trad": "какъ полагается"
-    },
-    {
-      "mot": "se faire avoir | se faire arnaquer",
-      "trad": null
-    },
-    {
-      "mot": "se faire bousculer",
-      "trad": null
-    },
-    {
-      "mot": "se faire cambrioler",
-      "trad": null
-    },
-    {
-      "mot": "se faire couper les cheveux",
-      "trad": null
-    },
-    {
-      "mot": "se faire faire les ongles",
-      "trad": null
-    },
-    {
-      "mot": "se faire faire une robe",
-      "trad": null
-    },
-    {
-      "mot": "se faire gronder par les parents",
-      "trad": null
-    },
-    {
-      "mot": "se faire insulter",
-      "trad": null
-    },
-    {
-      "mot": "se faire manger par un lion",
-      "trad": null
-    },
-    {
-      "mot": "se faire maquiller",
-      "trad": null
-    },
-    {
-      "mot": "se faire masser",
-      "trad": null
-    },
-    {
-      "mot": "se faire mordre par un chien",
-      "trad": null
-    },
-    {
-      "mot": "se faire opérer",
-      "trad": null
-    },
-    {
-      "mot": "se faire piquer par un insecte",
-      "trad": null
-    },
-    {
-      "mot": "se faire renverser par une voiture",
-      "trad": null
-    },
-    {
-      "mot": "se faire taper",
-      "trad": "быть поколоченнымъ"
-    },
-    {
-      "mot": "se faire tatouer / se faire faire un tatouage : Sa fille va se faire tatouer un dragon.",
-      "trad": null
-    },
-    {
-      "mot": "se faire tuer",
-      "trad": null
-    },
-    {
-      "mot": "se faire voler qqch.",
-      "trad": null
-    },
-    {
-      "mot": "se faire écraser par un camion",
-      "trad": null
-    },
-    {
-      "mot": "se faire étrangler",
-      "trad": null
-    },
-    {
-      "mot": "se laisser aller",
-      "trad": "пустить на самотекъ"
-    },
-    {
-      "mot": "se laisser boire",
-      "trad": null
-    },
-    {
-      "mot": "se laisser captiver par qqch. / qqn.",
-      "trad": "оказаться во власти"
-    },
-    {
-      "mot": "se laisser convaincre",
-      "trad": "дать себя переубѣдить"
-    },
-    {
-      "mot": "se laisser distraire",
-      "trad": "отвлекаться"
-    },
-    {
-      "mot": "se laisser décourager",
-      "trad": "падать духом"
-    },
-    {
-      "mot": "se laisser embarquer dans qch",
-      "trad": "позволить втянуть себя во что-то"
-    },
-    {
-      "mot": "se laisser emmener",
-      "trad": "дать себя увести"
-    },
-    {
-      "mot": "se laisser emporter par qqch. / qqn.",
-      "trad": "увлечься"
-    },
-    {
-      "mot": "se laisser emporter par ses sentiments (émotions)",
-      "trad": "поддаться чувствамъ"
-    },
-    {
-      "mot": "se laisser fasciner",
-      "trad": "быть очарованнымъ"
-    },
-    {
-      "mot": "se laisser impressionner par qqch. / qqn.",
-      "trad": null
-    },
-    {
-      "mot": "se laisser influencer",
-      "trad": null
-    },
-    {
-      "mot": "se laisser intimider",
-      "trad": "дать себя запугать"
-    },
-    {
-      "mot": "se laisser mourir",
-      "trad": null
-    },
-    {
-      "mot": "se laisser piéger",
-      "trad": "попасться в ловушку"
-    },
-    {
-      "mot": "se laisser pleurer",
-      "trad": null
-    },
-    {
-      "mot": "se laisser pousser les cheveux | une barbe | une moustache",
-      "trad": null
-    },
-    {
-      "mot": "se laisser provoquer",
-      "trad": "поддаться на провокацию"
-    },
-    {
-      "mot": "se laisser soigner",
-      "trad": "дать позаботиться о себе"
-    },
-    {
-      "mot": "se laisser séduire | tenter",
-      "trad": "поддаться искушению"
-    }
-  ],
-  "sentiments": [
-    {
-      "mot": "Il m’est venu à l’esprit que...",
-      "trad": null
-    },
-    {
-      "mot": "Il y a quelque chose qui ne va pas chez moi.",
-      "trad": "Что-то со мной не такъ."
-    },
-    {
-      "mot": "Je m'étonne. Je n'y crois pas.",
-      "trad": null
-    },
-    {
-      "mot": "faire subir",
-      "trad": null
-    },
-    {
-      "mot": "propice à qqch.",
-      "trad": "благопріятный для"
-    },
-    {
-      "mot": "se sentir + adjectif | ressentir + nom | éprouver + nom | sentir + que",
-      "trad": null
-    },
-    {
-      "mot": "se sentir + adjectif | ressentir / éprouver + nom | sentir que",
-      "trad": null
-    },
-    {
-      "mot": "se soucier peu de qqch.",
-      "trad": "мало безпокоиться"
-    },
-    {
-      "mot": "soumettre",
-      "trad": "подвергать"
-    },
-    {
-      "mot": "subir",
-      "trad": "подвергаться, претерпѣвать"
-    },
-    {
-      "mot": "sujet à qqch.",
-      "trad": "быть подверженнымъ / склоннымъ къ чему-либо"
-    },
-    {
-      "mot": "susciter",
-      "trad": "вызывать"
-    },
-    {
-      "mot": "vivre des épreuves",
-      "trad": "пережить испытанія"
-    }
-  ],
-  "style": [
+  "registre": [
     {
       "mot": "bouffer • manger • se restaurer",
       "trad": null
@@ -5485,85 +5257,593 @@
       "trad": null
     }
   ],
+  "rien": [
+    {
+      "mot": "Ça n'a rien à faire ici.",
+      "trad": "Этому здѣсь не мѣсто."
+    },
+    {
+      "mot": "Ça n'a rien à voir avec ce que...",
+      "trad": "This has nothing to do with..."
+    },
+    {
+      "mot": "Ça n'a rien à voir.",
+      "trad": null
+    },
+    {
+      "mot": "Ça ne fait rien. | Ça ne sert à rien.",
+      "trad": "Это безполезно."
+    },
+    {
+      "mot": "Ça ne t'engage à rien.",
+      "trad": null
+    },
+    {
+      "mot": "Ça ne veut rien dire.",
+      "trad": null
+    },
+    {
+      "mot": "Ce n'est rien à tout que...",
+      "trad": null
+    },
+    {
+      "mot": "Cela n'apporte rien qui doive nous faire changer d'avis.",
+      "trad": null
+    },
+    {
+      "mot": "comme si de rien n'était",
+      "trad": "as if nothing had happened"
+    },
+    {
+      "mot": "en partant de rien",
+      "trad": "съ нуля"
+    },
+    {
+      "mot": "il n'y a rien à dire",
+      "trad": "ничего не скажешь"
+    },
+    {
+      "mot": "Je n'y suis pour rien.",
+      "trad": "Я тутъ ни при чемъ."
+    },
+    {
+      "mot": "l'air de rien",
+      "trad": null
+    },
+    {
+      "mot": "Mais ça n'a rien à voir.",
+      "trad": "Но это совсѣмъ другое дѣло."
+    },
+    {
+      "mot": "n'avoir rien à y faire",
+      "trad": "нечего там дѣлать"
+    },
+    {
+      "mot": "On ne peut rien à qqch.",
+      "trad": "There's nothing we can do about sth."
+    },
+    {
+      "mot": "Personne n'en a rien à faire de ces conneries.",
+      "trad": "Nobody gives a shit about this bullshit."
+    },
+    {
+      "mot": "Pour nous, ce n'était pas rien.",
+      "trad": "For us, it was no small matter."
+    },
+    {
+      "mot": "pouvoir faire qqch. rien qu'en faisant qqch.",
+      "trad": "be able to do sth.just by doing sth."
+    },
+    {
+      "mot": "réduire à rien",
+      "trad": "свести къ нулю"
+    },
+    {
+      "mot": "rien à foutre",
+      "trad": "couldn't give a fuck"
+    },
+    {
+      "mot": "rien au regard de la réalité",
+      "trad": "ничто по сравненію съ реальностью"
+    },
+    {
+      "mot": "Rien de tel ici.",
+      "trad": "Ничего подобнаго здѣсь."
+    },
+    {
+      "mot": "Rien de tout cela ne donna rien.",
+      "trad": null
+    },
+    {
+      "mot": "rien n'interdit de",
+      "trad": null
+    }
+  ],
+  "récipients": [
+    {
+      "mot": "comporter (deux phases)",
+      "trad": "состоять изъ"
+    },
+    {
+      "mot": "dresser (une liste)",
+      "trad": "составить"
+    },
+    {
+      "mot": "renfermer (une collection unique)",
+      "trad": "содержать"
+    }
+  ],
+  "réussites": [
+    {
+      "mot": "avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.",
+      "trad": null
+    },
+    {
+      "mot": "avoir grand-peine à faire qqch.",
+      "trad": "съ большимъ трудомъ"
+    },
+    {
+      "mot": "donner le meilleur de lui-même | faire de son mieux",
+      "trad": "do one's best"
+    },
+    {
+      "mot": "être en mesure de trancher toutes ces questions",
+      "trad": "быть въ состояніи"
+    },
+    {
+      "mot": "faire le mieux possible",
+      "trad": null
+    },
+    {
+      "mot": "faire mieux de faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "Il s'y prenait mal.",
+      "trad": "Получалось у него плохо."
+    },
+    {
+      "mot": "J'ai bien fait de prendre quelques précautions…",
+      "trad": "I'm glad I took some precautions…"
+    },
+    {
+      "mot": "Je ne sais pas comment m'y prendre.",
+      "trad": "Я не знаю, какъ за это взяться."
+    },
+    {
+      "mot": "Je serais bien en peine de faire qqch.",
+      "trad": "I would be hard-pressed to do sth."
+    },
+    {
+      "mot": "Le ministre a bien fait de prendre cette décision.",
+      "trad": null
+    },
+    {
+      "mot": "Mais je n'y parviens pas.",
+      "trad": null
+    },
+    {
+      "mot": "n'arriver pas à faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "peiner à faire qqch.",
+      "trad": "struggle to"
+    },
+    {
+      "mot": "qui aurait mieux faire de se taire",
+      "trad": "которому лучше было бы помолчать"
+    },
+    {
+      "mot": "s'en sortir",
+      "trad": "сводить концы с концами"
+    },
+    {
+      "mot": "s'en tirer plutôt bien",
+      "trad": "to do rather well"
+    },
+    {
+      "mot": "s'épuiser à faire qqch.",
+      "trad": "тщетно пытаться"
+    },
+    {
+      "mot": "Si jamais on y parvient,",
+      "trad": "Если когда-нибудь это удастся,"
+    },
+    {
+      "mot": "sortir gagnant-gagnant",
+      "trad": null
+    }
+  ],
+  "sans": [
+    {
+      "mot": "C'était compter sans qqn.",
+      "trad": "Но тутъ вмешался..."
+    },
+    {
+      "mot": "sans (aucun) doute",
+      "trad": null
+    },
+    {
+      "mot": "sans compter ceux qui",
+      "trad": "не считая тѣхъ"
+    },
+    {
+      "mot": "sans distinction",
+      "trad": null
+    },
+    {
+      "mot": "sans effort",
+      "trad": null
+    },
+    {
+      "mot": "sans laisser de trace",
+      "trad": null
+    },
+    {
+      "mot": "sans le moindre scrupule",
+      "trad": "безъ зазрѣнія совѣсти"
+    },
+    {
+      "mot": "sans le savoir",
+      "trad": "unwittingly"
+    },
+    {
+      "mot": "sans mot dire",
+      "trad": "не говоря ни слова"
+    },
+    {
+      "mot": "sans pour autant faire qqch. / que qqch. fasse qqch.",
+      "trad": "without necessarily, yet not"
+    },
+    {
+      "mot": "sans quoi",
+      "trad": "иначе, въ противномъ случаѣ"
+    },
+    {
+      "mot": "sans relâche",
+      "trad": "безъ устали"
+    }
+  ],
+  "se": [
+    {
+      "mot": "Ce conducteur vient de se faire contrôler à 200 km/h.",
+      "trad": null
+    },
+    {
+      "mot": "comme il se doit",
+      "trad": "какъ полагается"
+    },
+    {
+      "mot": "Il se peut que...",
+      "trad": null
+    },
+    {
+      "mot": "Je me fais coiffer deux fois par mois.",
+      "trad": null
+    },
+    {
+      "mot": "Mon oncle s'est fait voler son portefeuille.",
+      "trad": null
+    },
+    {
+      "mot": "se faire avoir | se faire arnaquer",
+      "trad": null
+    },
+    {
+      "mot": "se faire bousculer",
+      "trad": null
+    },
+    {
+      "mot": "se faire cambrioler",
+      "trad": null
+    },
+    {
+      "mot": "se faire couper les cheveux",
+      "trad": null
+    },
+    {
+      "mot": "se faire écraser par un camion",
+      "trad": null
+    },
+    {
+      "mot": "se faire étrangler",
+      "trad": null
+    },
+    {
+      "mot": "se faire faire les ongles",
+      "trad": null
+    },
+    {
+      "mot": "se faire faire une robe",
+      "trad": null
+    },
+    {
+      "mot": "se faire gronder par les parents",
+      "trad": null
+    },
+    {
+      "mot": "se faire insulter",
+      "trad": null
+    },
+    {
+      "mot": "se faire manger par un lion",
+      "trad": null
+    },
+    {
+      "mot": "se faire maquiller",
+      "trad": null
+    },
+    {
+      "mot": "se faire masser",
+      "trad": null
+    },
+    {
+      "mot": "se faire mordre par un chien",
+      "trad": null
+    },
+    {
+      "mot": "se faire opérer",
+      "trad": null
+    },
+    {
+      "mot": "se faire piquer par un insecte",
+      "trad": null
+    },
+    {
+      "mot": "se faire renverser par une voiture",
+      "trad": null
+    },
+    {
+      "mot": "se faire taper",
+      "trad": "быть поколоченнымъ"
+    },
+    {
+      "mot": "se faire tatouer / se faire faire un tatouage : Sa fille va se faire tatouer un dragon.",
+      "trad": null
+    },
+    {
+      "mot": "se faire tuer",
+      "trad": null
+    },
+    {
+      "mot": "se faire voler qqch.",
+      "trad": null
+    },
+    {
+      "mot": "se laisser aller",
+      "trad": "пустить на самотекъ"
+    },
+    {
+      "mot": "se laisser boire",
+      "trad": null
+    },
+    {
+      "mot": "se laisser captiver par qqch. / qqn.",
+      "trad": "оказаться во власти"
+    },
+    {
+      "mot": "se laisser convaincre",
+      "trad": "дать себя переубѣдить"
+    },
+    {
+      "mot": "se laisser décourager",
+      "trad": "падать духом"
+    },
+    {
+      "mot": "se laisser distraire",
+      "trad": "отвлекаться"
+    },
+    {
+      "mot": "se laisser embarquer dans qch",
+      "trad": "позволить втянуть себя во что-то"
+    },
+    {
+      "mot": "se laisser emmener",
+      "trad": "дать себя увести"
+    },
+    {
+      "mot": "se laisser emporter par qqch. / qqn.",
+      "trad": "увлечься"
+    },
+    {
+      "mot": "se laisser emporter par ses sentiments (émotions)",
+      "trad": "поддаться чувствамъ"
+    },
+    {
+      "mot": "se laisser fasciner",
+      "trad": "быть очарованнымъ"
+    },
+    {
+      "mot": "se laisser impressionner par qqch. / qqn.",
+      "trad": null
+    },
+    {
+      "mot": "se laisser influencer",
+      "trad": null
+    },
+    {
+      "mot": "se laisser intimider",
+      "trad": "дать себя запугать"
+    },
+    {
+      "mot": "se laisser mourir",
+      "trad": null
+    },
+    {
+      "mot": "se laisser piéger",
+      "trad": "попасться в ловушку"
+    },
+    {
+      "mot": "se laisser pleurer",
+      "trad": null
+    },
+    {
+      "mot": "se laisser pousser les cheveux | une barbe | une moustache",
+      "trad": null
+    },
+    {
+      "mot": "se laisser provoquer",
+      "trad": "поддаться на провокацию"
+    },
+    {
+      "mot": "se laisser séduire | tenter",
+      "trad": "поддаться искушению"
+    },
+    {
+      "mot": "se laisser soigner",
+      "trad": "дать позаботиться о себе"
+    },
+    {
+      "mot": "Un léger sifflement se faisait entendre.",
+      "trad": "A faint whistling sound could be heard."
+    }
+  ],
+  "sentiments": [
+    {
+      "mot": "faire subir",
+      "trad": null
+    },
+    {
+      "mot": "Il m'est venu à l'esprit que...",
+      "trad": null
+    },
+    {
+      "mot": "Il y a quelque chose qui ne va pas chez moi.",
+      "trad": "Что-то со мной не такъ."
+    },
+    {
+      "mot": "Je m'étonne. Je n'y crois pas.",
+      "trad": null
+    },
+    {
+      "mot": "propice à qqch.",
+      "trad": "благопріятный для"
+    },
+    {
+      "mot": "se sentir + adjectif | ressentir / éprouver + nom | sentir que",
+      "trad": null
+    },
+    {
+      "mot": "se sentir + adjectif | ressentir + nom | éprouver + nom | sentir + que",
+      "trad": null
+    },
+    {
+      "mot": "se soucier peu de qqch.",
+      "trad": "мало безпокоиться"
+    },
+    {
+      "mot": "soumettre",
+      "trad": "подвергать"
+    },
+    {
+      "mot": "subir | pâtir [lit.]",
+      "trad": "подвергаться, претерпѣвать"
+    },
+    {
+      "mot": "sujet à qqch.",
+      "trad": "быть подверженнымъ / склоннымъ къ чему-либо"
+    },
+    {
+      "mot": "susciter",
+      "trad": "вызывать"
+    },
+    {
+      "mot": "vivre des épreuves",
+      "trad": "пережить испытанія"
+    }
+  ],
   "temps": [
     {
       "mot": "(deux fois) de suite",
       "trad": "подрядъ"
     },
     {
-      "mot": "9 heures de matin · 9 heures et quart · 9 heures et demie · 9 heures moins le quart · 9 heures 10 du soir",
+      "mot": "[tout] à la fois",
       "trad": null
-    },
-    {
-      "mot": "Actuellement,",
-      "trad": null
-    },
-    {
-      "mot": "D’ici l’année prochaine, elle aura terminé  ses études.",
-      "trad": "by next year"
-    },
-    {
-      "mot": "Je le reverrai à partir de | dès que...",
-      "trad": null
-    },
-    {
-      "mot": "Je n'ai plus jamais fait qqch.",
-      "trad": null
-    },
-    {
-      "mot": "Je ne sais toujours pas dans quelles circonstances tu as dessiné cet hippopotame.",
-      "trad": "до сихъ поръ"
-    },
-    {
-      "mot": "Je reviens vendredi après-midi · demain matin · avant le 31 août · après le 31 août.",
-      "trad": null
-    },
-    {
-      "mot": "Je travaille jusqu'à 6 heures · entre 3 heures et 6 heures · de 9 heures à midi · la journée · du 1ᵉʳ au 31 août · du mercredi au vendredi",
-      "trad": null
-    },
-    {
-      "mot": "Le jeudi j'avais un cours de français. · Dimanche, je vais rencontrer mon ami. · le samedi 11",
-      "trad": null
-    },
-    {
-      "mot": "Le temps de faire qqch., j'aurais fait qqch.",
-      "trad": "By the time I do sth, I would have done sth."
-    },
-    {
-      "mot": "Nous nous retrouverons au cours du mois d'août | dans le courant d'août.",
-      "trad": null
-    },
-    {
-      "mot": "Nous nous retrouverons vers | aux environs du | autour du 31 août.",
-      "trad": null
-    },
-    {
-      "mot": "Nous sommes restés jusqu'à la fin août. · Nous sommes rentrés vers la fin août.",
-      "trad": null
-    },
-    {
-      "mot": "On est quel jour, aujourd'hui ? - On est jeudi 26 novembre 2026. · On est le 26 novembre. · Nous sommes mardi ? · On est le 4 ? · On est en novembre / au mois de novembre. · Nous ne sommes pas en juillet.",
-      "trad": null
-    },
-    {
-      "mot": "Quelle heure est-il ? · Le train est à quelle heure ?",
-      "trad": null
-    },
-    {
-      "mot": "Sur ces entrefaites,",
-      "trad": "Meanwhile,; ~ alors"
-    },
-    {
-      "mot": "Une fois que j'aurai terminé ma formation, j'espère devenir éditrice.",
-      "trad": "Once I have..."
     },
     {
       "mot": "[tout] d'une traite",
       "trad": "in one go"
     },
     {
-      "mot": "[tout] à la fois",
+      "mot": "9 heures de matin · 9 heures et quart · 9 heures et demie · 9 heures moins le quart · 9 heures 10 du soir",
+      "trad": null
+    },
+    {
+      "mot": "à chaque fois",
+      "trad": null
+    },
+    {
+      "mot": "à jamais",
+      "trad": "навсегда"
+    },
+    {
+      "mot": "à l'avance | d'avance | en avance",
+      "trad": "заранѣе"
+    },
+    {
+      "mot": "à l'époque",
+      "trad": "back then"
+    },
+    {
+      "mot": "à l'heure qu'il est,",
+      "trad": null
+    },
+    {
+      "mot": "À l'heure qu'il est,",
+      "trad": null
+    },
+    {
+      "mot": "à la longue",
+      "trad": "in the long run"
+    },
+    {
+      "mot": "à long terme",
+      "trad": "long term"
+    },
+    {
+      "mot": "à maintes reprises",
+      "trad": "многократно"
+    },
+    {
+      "mot": "à partir de quand",
+      "trad": "at what point, from when"
+    },
+    {
+      "mot": "à partir du moment où",
+      "trad": null
+    },
+    {
+      "mot": "à peine",
+      "trad": "едва"
+    },
+    {
+      "mot": "à peut-être une minute d'intervalle",
+      "trad": null
+    },
+    {
+      "mot": "à plus tard",
+      "trad": "на болѣе позднее время"
+    },
+    {
+      "mot": "à plusieurs reprises",
+      "trad": null
+    },
+    {
+      "mot": "à présent",
+      "trad": "at present"
+    },
+    {
+      "mot": "à temps | à l'heure",
+      "trad": "своевременно | вовремя"
+    },
+    {
+      "mot": "à tout moment",
+      "trad": "at any time"
+    },
+    {
+      "mot": "Actuellement,",
       "trad": null
     },
     {
@@ -5619,6 +5899,10 @@
       "trad": null
     },
     {
+      "mot": "au terme des trois ans",
+      "trad": "по истеченіи трехъ лѣтъ"
+    },
+    {
       "mot": "auparavant",
       "trad": null
     },
@@ -5651,6 +5935,10 @@
       "trad": null
     },
     {
+      "mot": "Ça tombe bien / mal",
+      "trad": "good / bad timing"
+    },
+    {
       "mot": "ces derniers temps",
       "trad": "въ послѣднее время"
     },
@@ -5659,12 +5947,16 @@
       "trad": "съ перваго раза, тутъ же"
     },
     {
+      "mot": "d'ici à 10 ans",
+      "trad": null
+    },
+    {
       "mot": "d'ici au / jusqu'au 31 août.",
       "trad": null
     },
     {
-      "mot": "d'ici à 10 ans",
-      "trad": null
+      "mot": "D'ici l'année prochaine, elle aura terminé  ses études.",
+      "trad": "by next year"
     },
     {
       "mot": "d'un bond",
@@ -5731,20 +6023,12 @@
       "trad": "all this time"
     },
     {
-      "mot": "du jour au lendemain",
-      "trad": "overnight"
-    },
-    {
-      "mot": "durant l'enfance",
-      "trad": null
-    },
-    {
       "mot": "dès le départ",
       "trad": "from the very start"
     },
     {
       "mot": "dès lors",
-      "trad": "since then"
+      "trad": "съ тѣхъ поръ"
     },
     {
       "mot": "dès que possible",
@@ -5755,8 +6039,16 @@
       "trad": "какъ только"
     },
     {
-      "mot": "désormais",
+      "mot": "désormais | dorénavant",
       "trad": "from now on"
+    },
+    {
+      "mot": "du jour au lendemain",
+      "trad": "overnight"
+    },
+    {
+      "mot": "durant l'enfance",
+      "trad": null
     },
     {
       "mot": "en 2026",
@@ -5771,11 +6063,15 @@
       "trad": null
     },
     {
-      "mot": "en milieu d'après-midi",
-      "trad": null
+      "mot": "en d'autres temps",
+      "trad": "въ иныя времена"
     },
     {
       "mot": "en même temps",
+      "trad": null
+    },
+    {
+      "mot": "en milieu d'après-midi",
       "trad": null
     },
     {
@@ -5807,6 +6103,10 @@
       "trad": null
     },
     {
+      "mot": "être parti pour durer",
+      "trad": "всерьезъ и надолго"
+    },
+    {
       "mot": "il y a pile un siècle",
       "trad": "ровно 100 лет назад"
     },
@@ -5819,8 +6119,32 @@
       "trad": "нѣкогда, давнымъ-давно"
     },
     {
+      "mot": "Je le reverrai à partir de | dès que...",
+      "trad": null
+    },
+    {
+      "mot": "Je n'ai plus jamais fait qqch.",
+      "trad": null
+    },
+    {
+      "mot": "Je ne sais toujours pas dans quelles circonstances tu as dessiné cet hippopotame.",
+      "trad": "до сихъ поръ"
+    },
+    {
+      "mot": "Je reviens vendredi après-midi · demain matin · avant le 31 août · après le 31 août.",
+      "trad": null
+    },
+    {
+      "mot": "Je travaille jusqu'à 6 heures · entre 3 heures et 6 heures · de 9 heures à midi · la journée · du 1ᵉʳ au 31 août · du mercredi au vendredi",
+      "trad": null
+    },
+    {
       "mot": "jusqu'à présent | jusqu'ici",
       "trad": "so far"
+    },
+    {
+      "mot": "jusqu'alors",
+      "trad": "до того момента"
     },
     {
       "mot": "jusque-là",
@@ -5829,10 +6153,6 @@
     {
       "mot": "jusque-là inexistant",
       "trad": "nonexistent until then"
-    },
-    {
-      "mot": "jusqu’alors",
-      "trad": "до того момента"
     },
     {
       "mot": "la première fois que qqn. avait fait qqch.",
@@ -5847,8 +6167,16 @@
       "trad": null
     },
     {
+      "mot": "Le jeudi j'avais un cours de français. · Dimanche, je vais rencontrer mon ami. · le samedi 11",
+      "trad": null
+    },
+    {
       "mot": "le mercredi soir",
       "trad": null
+    },
+    {
+      "mot": "Le temps de faire qqch., j'aurais fait qqch.",
+      "trad": "By the time I do sth, I would have done sth."
     },
     {
       "mot": "longuement",
@@ -5875,6 +6203,22 @@
       "trad": "всю нашу жизнь"
     },
     {
+      "mot": "Nous nous retrouverons au cours du mois d'août | dans le courant d'août.",
+      "trad": null
+    },
+    {
+      "mot": "Nous nous retrouverons vers | aux environs du | autour du 31 août.",
+      "trad": null
+    },
+    {
+      "mot": "Nous sommes restés jusqu'à la fin août. · Nous sommes rentrés vers la fin août.",
+      "trad": null
+    },
+    {
+      "mot": "On est quel jour, aujourd'hui ? - On est jeudi 26 novembre 2026. · On est le 26 novembre. · Nous sommes mardi ? · On est le 4 ? · On est en novembre / au mois de novembre. · Nous ne sommes pas en juillet.",
+      "trad": null
+    },
+    {
       "mot": "par instants",
       "trad": "at times"
     },
@@ -5887,12 +6231,12 @@
       "trad": null
     },
     {
-      "mot": "pendant que | comme | alors que",
-      "trad": null
+      "mot": "pendant qu'il en est temps",
+      "trad": "пока еще есть время"
     },
     {
-      "mot": "pendant qu’il en est temps",
-      "trad": "пока еще есть время"
+      "mot": "pendant que | comme | alors que",
+      "trad": null
     },
     {
       "mot": "peu de temps après",
@@ -5907,15 +6251,15 @@
       "trad": null
     },
     {
+      "mot": "pour l'instant",
+      "trad": null
+    },
+    {
       "mot": "pour l'instant | pour le moment",
       "trad": null
     },
     {
       "mot": "pour la première fois",
-      "trad": null
-    },
-    {
-      "mot": "pour l’instant",
       "trad": null
     },
     {
@@ -5935,12 +6279,24 @@
       "trad": null
     },
     {
+      "mot": "Quelle heure est-il ? · Le train est à quelle heure ?",
+      "trad": null
+    },
+    {
+      "mot": "Sur ces entrefaites,",
+      "trad": "Meanwhile,; ~ alors"
+    },
+    {
       "mot": "tant que",
       "trad": "as long as"
     },
     {
       "mot": "temporairement / provisoirement, ponctuellement, régulièrement ou de façon permanente",
       "trad": "на временной, разовой, регулярной или постоянной основѣ"
+    },
+    {
+      "mot": "tôt ou tard,",
+      "trad": null
     },
     {
       "mot": "tous le jours",
@@ -5951,12 +6307,8 @@
       "trad": "и тутъ, только что"
     },
     {
-      "mot": "tout à l’heure",
+      "mot": "tout à l'heure",
       "trad": "just now"
-    },
-    {
-      "mot": "tôt ou tard,",
-      "trad": null
     },
     {
       "mot": "un jour",
@@ -5971,97 +6323,107 @@
       "trad": "once and for all"
     },
     {
-      "mot": "une fois [arrivé à destination,]",
-      "trad": null
-    },
-    {
       "mot": "une énième fois",
       "trad": "въ сотый разъ"
     },
     {
-      "mot": "À l'heure qu'il est,",
+      "mot": "une fois [arrivé à destination,]",
       "trad": null
     },
     {
-      "mot": "Ça tombe bien / mal",
-      "trad": "good / bad timing"
-    },
+      "mot": "Une fois que j'aurai terminé ma formation, j'espère devenir éditrice.",
+      "trad": "Once I have..."
+    }
+  ],
+  "tenues": [
     {
-      "mot": "à chaque fois",
+      "mot": "(se) tenir au courant",
       "trad": null
     },
     {
-      "mot": "à jamais",
-      "trad": "навсегда"
+      "mot": "à quel point j'y tiens",
+      "trad": "насколько мнѣ это дорого"
     },
     {
-      "mot": "à l'avance | d'avance | en avance",
-      "trad": "заранѣе"
+      "mot": "Ça se tient.",
+      "trad": "It makes sense."
     },
     {
-      "mot": "à l'heure qu'il est,",
+      "mot": "compte tenu de qqch.",
+      "trad": "учитывая"
+    },
+    {
+      "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
       "trad": null
     },
     {
-      "mot": "à l'époque",
-      "trad": "back then"
+      "mot": "Qu'à cela ne tienne !",
+      "trad": "Peu importe !, ça ne fait rien, ну и пусть"
     },
     {
-      "mot": "à la longue",
-      "trad": "in the long run"
+      "mot": "s'en tenir à l'essentiel",
+      "trad": "stick to the essentials"
     },
     {
-      "mot": "à long terme",
-      "trad": "long term"
+      "mot": "se tenir à qqch.",
+      "trad": "to stick to something"
     },
     {
-      "mot": "à maintes reprises",
-      "trad": "многократно"
+      "mot": "tenir à qqn.",
+      "trad": "care about someone"
     },
     {
-      "mot": "à partir de quand",
-      "trad": "at what point, from when"
+      "mot": "tenir compte de qqch.",
+      "trad": "to take something into account"
     },
     {
-      "mot": "à partir du moment où",
-      "trad": null
+      "mot": "tenir du miracle",
+      "trad": "сродни чуду"
     },
     {
-      "mot": "à peine",
-      "trad": "едва"
+      "mot": "tenir pour acquis",
+      "trad": "accept as a given"
     },
     {
-      "mot": "à peut-être une minute d’intervalle",
-      "trad": null
+      "mot": "tenir pour nul",
+      "trad": "dismiss"
     },
     {
-      "mot": "à plus tard",
-      "trad": "на болѣе позднее время"
+      "mot": "tenir qqch. pour qqch.",
+      "trad": "считать"
     },
     {
-      "mot": "à plusieurs reprises",
-      "trad": null
-    },
-    {
-      "mot": "à présent",
-      "trad": "at present"
-    },
-    {
-      "mot": "à temps | à l'heure",
-      "trad": "своевременно | вовремя"
-    },
-    {
-      "mot": "à tout moment",
-      "trad": "at any time"
-    },
-    {
-      "mot": "être parti pour durer",
-      "trad": "всерьезъ и надолго"
+      "mot": "tenu pour [adjectif]",
+      "trad": "be considered"
     }
   ],
   "événements": [
     {
+      "mot": "avoir lieu",
+      "trad": null
+    },
+    {
       "mot": "Comment ça a pu arriver ?",
+      "trad": null
+    },
+    {
+      "mot": "débuter",
+      "trad": null
+    },
+    {
+      "mot": "décliner",
+      "trad": null
+    },
+    {
+      "mot": "des événements sensationnels survenus deux jours plus tard au même endroit",
+      "trad": null
+    },
+    {
+      "mot": "être en marche",
+      "trad": "be underway"
+    },
+    {
+      "mot": "prendre naissance",
       "trad": null
     },
     {
@@ -6075,30 +6437,6 @@
     {
       "mot": "Que se serait-il passé ?",
       "trad": "What would have happened?"
-    },
-    {
-      "mot": "Vous est-il déjà arrivé de faire qqch. ?",
-      "trad": null
-    },
-    {
-      "mot": "avoir lieu",
-      "trad": null
-    },
-    {
-      "mot": "des événements sensationnels survenus deux jours plus tard au même endroit",
-      "trad": null
-    },
-    {
-      "mot": "débuter",
-      "trad": null
-    },
-    {
-      "mot": "décliner",
-      "trad": null
-    },
-    {
-      "mot": "prendre naissance",
-      "trad": null
     },
     {
       "mot": "s'achever",
@@ -6145,8 +6483,8 @@
       "trad": null
     },
     {
-      "mot": "être en marche",
-      "trad": "be underway"
+      "mot": "Vous est-il déjà arrivé de faire qqch. ?",
+      "trad": null
     }
   ]
 }

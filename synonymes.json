@@ -54,7 +54,8 @@
     "essentiel",
     "foncier",
     "fondamental",
-    "principal"
+    "principal",
+    "sous-tendan"
   ],
   "begin": [
     "amorcer qqch.",
@@ -76,6 +77,11 @@
     "être confronté à qqch.",
     "faire face à qqch.",
     "se heurter à qqch."
+  ],
+  "comparison": [
+    "un comparaison",
+    "un rapprochement",
+    "une analogie"
   ],
   "confine": [
     "se borner à qqch.",
@@ -154,6 +160,7 @@
     "éphémère",
     "fugace",
     "fugitif",
+    "fuyant",
     "passager",
     "transitoire"
   ],
@@ -215,6 +222,15 @@
     "Ce truc relève de la magie. [On classe la chose dans la catégorie 'magie']",
     "Ce truc touche à la psychologie."
   ],
+  "highlight": [
+    "mettre en avant",
+    "mettre en exergue",
+    "mettre en lumière",
+    "mettre en relief",
+    "mettre en valeur",
+    "relever",
+    "souligner"
+  ],
   "hurry": [
     "être pressé | se presser de",
     "s'empresser de",
@@ -238,7 +254,7 @@
   ],
   "inclinations": [
     "avoir un faible pour qqch.",
-    "avoir un goût de l’ascèse",
+    "avoir un goût de l'ascèse",
     "avoir un penchant pour la boisson",
     "avoir une tendance à qqch."
   ],
@@ -294,6 +310,7 @@
   ],
   "moderate": [
     "frugal",
+    "mesuré",
     "modéré",
     "modique",
     "retenu",
@@ -317,6 +334,7 @@
     "être entraîné par"
   ],
   "pretend": [
+    "affecter de faire qqch.",
     "faire celui / celle qui s'y intéresse",
     "faire mine de",
     "faire passer qqch. pour qqch.",

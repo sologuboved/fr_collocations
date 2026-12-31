@@ -16,6 +16,10 @@
     "verbe": "accoutumer"
   },
   {
+    "préposition": "de",
+    "verbe": "affecter"
+  },
+  {
     "préposition": "à",
     "verbe": "aider"
   },
@@ -341,6 +345,10 @@
   },
   {
     "préposition": "à",
+    "verbe": "s'astreindre"
+  },
+  {
+    "préposition": "à",
     "verbe": "s'attendre"
   },
   {
@@ -362,6 +370,10 @@
   {
     "préposition": "de",
     "verbe": "s'enquérir"
+  },
+  {
+    "préposition": "de",
+    "verbe": "s'étonner"
   },
   {
     "préposition": "de",

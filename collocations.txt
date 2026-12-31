@@ -4,8 +4,9 @@ avoir affaire à qqch. ~ имѣть дѣло съ
 avoir failli faire qqch. ~ едва не
 avoir hâte de faire qqch. ~ can't wait to
 avoir le droit de faire qqch. / à qqch.
+avoir tout intérêt à faire qqch. ~ it is in his best interest
 Bien fait pour lui. ~ Serves him right.
-C’est l’opinion vers laquelle je penche actuellement. ~ This is the opinion I currently lean toward.
+C'est l'opinion vers laquelle je penche actuellement. ~ This is the opinion I currently lean toward.
 décider qqn. à faire qqch. ~ убѣдить, сподвигнуть
 dispenser qqn. de faire qqch. ~ освобождать отъ обязанности
 donner le qualificatif de "..." | qualifier de
@@ -25,14 +26,13 @@ faire le rapprochement entre qqch. et qqch. ~ draw a connection between somethin
 faire place à qqch.
 faire preuve de ~ демонстрировать
 faire remonter à qqn./qqch. qqch. ~ возвести что-н. к кому-н./чему-н.
-forcer qqn. à faire qqch. | pousser qqn. à faire qqch. ~ drive smb. to do sth.
-ignorer n’avoir pas fait qqch. ~ be unaware of having failed to do something
+ignorer n'avoir pas fait qqch. ~ be unaware of having failed to do something
 Il faudra que je fasse avec. ~ I'll have to deal with it.
 Il n'en fallait pas plus pour faire qqch. ~ Ничего больше не нужно было, чтобы...
 Il nous tarde déjà ! ~ Мы уже с нетерпением ждем!
+J'ai cru tout d'abord à une comète d'un genre spécial.
 J'ai cru voir un fantôme.
 J'ai dû faire qqch. ~ Должно быть, я...
-J’ai cru tout d’abord à une comète d’un genre spécial.
 Je n'en suis pas à faire qqch. ~ I'm not at the point yet of doing sth.
 Je ne t'avais jamais vu cet air. ~ I had never seen you look like that.
 Je verrais bien qqn. faire qqch. ~ Легко могу себѣ представить, какъ...
@@ -62,8 +62,9 @@ se donner à voir comme ~ показывать себя как
 se fonder sur qqch.
 se passer de qqch. / ne pas pouvoir s'en passer.
 se refuser de faire qqch.
+se soucier peu de faire qqch. ~ мало заботиться о томъ, чтобы
 tendre vers qqch. | se diriger plutôt vers ~ склоняться къ
-tout ce que nous n’aurions pas manqué de faire à leur place ~ всё то, что мы не преминули бы сдѣлать на ихъ мѣстѣ
+tout ce que nous n'aurions pas manqué de faire à leur place ~ всё то, что мы не преминули бы сдѣлать на ихъ мѣстѣ
 venir de faire qqch.
 Vous n'avez plus de faire qqch. ~ Вамъ больше не нужно...
 y aller fort ~ перегибать палку
@@ -72,11 +73,11 @@ ADVERBES
 (regarder qqn.) de haut ~ свысока
 (voir qqch. très) nettement ~ distinctly
 [J'aime] particulièrement
-[la présence de cathares en Navarre n’est] aucunement [avérée]
+[la présence de cathares en Navarre n'est] aucunement [avérée]
 [se consacrer] uniquement [à]
+à l'unanimité ~ единодушно
 à la demande ~ по требованію
 à la légère ~ легкомысленно, легко
-à l’unanimité ~ единодушно
 à tâtons ~ наощупь
 accessoirement ~ попутнымъ образомъ
 apparemment
@@ -90,6 +91,7 @@ changer progressivement
 concrètement
 confidentiellement
 conjointement ~ совмѣстно
+consciemment
 conserver précieusement ~ бережно хранить
 considérablement
 convenablement ~ properly, reasonabley
@@ -101,6 +103,7 @@ décidément ~ definitely
 définitivement ~ окончательно
 délibérément induit en erreur ~ цѣленаправленно
 désespérément ~ hopelessly
+diamétralement opposé
 dûment ~ duly
 écarter dédaigneusement qqch. ~ презрительно отмахнуться отъ
 effectivement ~ въ самомъ дѣлѣ, фактически
@@ -112,6 +115,7 @@ entièrement
 éventuellement ~ по обстоятельствамъ, возможно
 exagérément ~ exaggeratedly
 explicitement ~ explicitely
+expressément ~ эксплицитно; нарочно, специально
 extrêmement
 fâcheusement ~ annoyingly
 farouchement ~ яростно
@@ -133,6 +137,7 @@ intensément
 involontairement
 Je crois fermement que
 joliment ~ beautifully
+latéralement ~ сбоку
 légitimement
 lentement et sûrement
 librement
@@ -159,10 +164,12 @@ provisoirement
 quasiment ~ практически, почти что
 raisonnablement
 rigoureusement
+signifier au concret ~ mean concretely
 silencieusement <-> à voix haute ~ молча
 simultanément
 singulièrement ~ особенно
 socialement acceptable
+solennellement ~ solemnly
 spécialement
 successivement ~ постепенно
 succinctement ~ лаконично
@@ -197,8 +204,8 @@ AVIS
 à en croire qqn. / qqch.
 à mon avis
 à mon sens
-aux yeux de
-comme j’inclinerais à le penser ~ as I should be inclined to think
+aux yeux de qqn. | à travers les yeux de qqn.
+comme j'inclinerais à le penser ~ as I should be inclined to think
 d'après qqn.
 de mon point de vue,
 pour autant que je me souvienne | puisse en juger | pour autant que je sache, ~ as far as I remember / can judge / know
@@ -254,7 +261,7 @@ des conséquences | effets | suites
 developper
 en raison de
 entraîner
-Et le but où nous tendons, qui nous dit que d’autres ne l’ont pas déjà atteint ?
+Et le but où nous tendons, qui nous dit que d'autres ne l'ont pas déjà atteint ?
 et pour cause ~ и небезпричинно
 et pour cause ! ~ and for a good reason
 étant donné que
@@ -264,11 +271,11 @@ et pour cause ! ~ and for a good reason
 être la conséquence de
 être produit par
 favoriser ; Le site est favorisé par de nombreux transports. ~ способствовать
-grâce à
+grâce à | à la faveur de
 Il en résulte de... ~ This has resulted in
 Il résulte de tout cela que
-Il s’en suit que ~ отсюда слѣдуетъ, что
-n’impliquer nullement que ~ does not in any way imply that
+Il s'en suit que ~ отсюда слѣдуетъ, что
+n'impliquer nullement que ~ does not in any way imply that
 occasionner
 par conséquent
 permettre de
@@ -287,7 +294,7 @@ résulter de
 s'efforcer de faire qqch. ~ стремиться, стараться
 s'expliquer par
 se traduire par ~ привѣсти къ, проявиться въ
-sous l’effet de qqch. ~ подъ воздѣйствіемъ
+sous l'effet de qqch. ~ подъ воздѣйствіемъ
 venir | provenir de
 viser à faire qqch.
 viser qqn. ~ быть направленным на кого-нибудь
@@ -323,12 +330,13 @@ pour peu que la patience ne lui manque pas ~ при условіи, что ем�
 pourvu que ce soit ~ только бы (aussi ~ à condition que, provided)
 sauf si | excepté si | hormis celui de
 si et seulement si ~ iff
-si l’occasion lui en est donnée ~ если представится случай (это сдѣлать)
+si l'occasion lui en est donnée ~ если представится случай (это сдѣлать)
 
 CONSIDÉRATIONS
 (en) avoir / prendre conscience
 (se) tenir au courant
 À croire que ~ It was as if
+Comment croire que... ~ Какъ можно повѣрить, что...
 compte tenu de qqch. ~ учитывая
 en toute sûreté ~ съ полной увѣренностью
 envisager qqch. / de faire qqch. ~ to consider
@@ -360,7 +368,7 @@ coup de poing [quasi-adjectif] ~ high impact
 d'un (seul) coup ~ рѣзко, однимъ махомъ, разомъ
 du coup ~ therefore
 du même coup ~ by the same token, заодно
-mais en effet, un coup d’œil s’impose ~ it is certainly worth taking a look
+mais en effet, un coup d'œil s'impose ~ it is certainly worth taking a look
 pour le coup ~ на этотъ разъ
 sur le coup ~ at the time, on the spur of the moment
 tout à coup | tout d'un coup ~ внезапно
@@ -376,7 +384,7 @@ DÉIXIS
 À tout le moins, ~ if nothing else
 Ah ! J'y suis. ~ ~ Je comprends.
 Allons-y !
-Alors autant s’y mettre. ~ Might just as well get started.
+Alors autant s'y mettre. ~ Might just as well get started.
 autant qqch. que qqch. ~ въ той же мѣрѣ ..., что и ...
 autant que possible ~ насколько возможно
 avant tout ~ прежде всего
@@ -384,7 +392,7 @@ C'est aussi quelque part un... ~ in a way
 Ce n'est pas autant qqch. que qqch.
 Ce n'est pas pour autant que | sans pour autant ~ that doesn't mean
 certains d'entre eux / certains parmi eux ~ нѣкоторые изъ нихъ
-Cette méthode n’en est qu’à ses débuts. ~ достичь (нѣкоей фазы)
+Cette méthode n'en est qu'à ses débuts. ~ достичь (нѣкоей фазы)
 d'autant (plus) que ~ тѣмъ болѣе что
 de même ~ likewise
 du moins ~ по крайней мѣрѣ
@@ -395,7 +403,7 @@ Il est fatigué mais il travaille pour autant ~ He is tired, yet he continues to
 Il ne peut faire qqch. s'il fait qqch. ~ He cannot do sth. unless he does sth.
 Il ne reste plus grand-chose.
 Il s'y connaît. ~ Онъ въ этомъ понимаетъ.
-Il serait inexplicable qu’il n’en ait pas été ainsi. ~ Было бы необъяснимо, если бы дѣло обстояло иначе.
+Il serait inexplicable qu'il n'en ait pas été ainsi. ~ Было бы необъяснимо, если бы дѣло обстояло иначе.
 J'en ai assez ! · J'en ai marre. · Je n'en peux plus ! ~ Съ меня хватитъ! · Достало. · Больше не могу.
 J'en suis à faire qqch. ~ Я дошел до того, что...
 Je lui en veux. ~ I hold it against him.
@@ -410,9 +418,9 @@ Je n'y suis pour rien. ~ Я тутъ ни при чемъ.
 Je suis coincée ici pour une semaine, autant en profiter ! ~ I'm stuck here for a week, might as well make the most of it!
 la prudence même ~ само благоразуміе
 les accepter tels qu'ils sont ~ accept them as they are
-Mais je crois qu’il y a bien autre chose. ~ quite different
+Mais je crois qu'il y a bien autre chose. ~ quite different
 Mais s'il en est ainsi, ~ But if that is the case,
-Ne vous en faites pas. · Il s'en fait. ~ Don't worry about it. · He’s worrying about it.
+Ne vous en faites pas. · Il s'en fait. ~ Don't worry about it. · He's worrying about it.
 ni même qqn. ~ ни даже такой-то
 On s'y fait. ~ It gets better.
 On y va ! ~ Here we go!
@@ -422,7 +430,7 @@ puis, peu à peu
 quitte à faire qqch. ~ even if it means to, if only to, at the risk of, разъ ужъ
 quoi que ce soit ~ что бы то ни было
 Tant mieux. ~ Тѣмъ лучше.
-tous ceux (dont j’étais à l’époque) ~ всѣ тѣ (и я въ томъ числѣ тогда)
+tous ceux (dont j'étais à l'époque) ~ всѣ тѣ (и я въ томъ числѣ тогда)
 un réseau tel que celui-ci ~ подобный, такой, какъ этотъ
 vas-y ~ давай
 Voilà, ça y est ! ~ Готово!
@@ -430,8 +438,8 @@ Voilà, ça y est ! ~ Готово!
 DÉPLACEMENTS
 à deux pas de l'arrêt ~ въ двухъ шагахъ отъ остановки
 à haute altitude <-> à basse altitude
+à l'arrière-plan ~ на заднемъ планѣ
 à la radio • télé
-à l’arrière-plan ~ на заднемъ планѣ
 à mi-course ~ на полпути
 à notre retour ~ upon our return
 à quelques kilomètres de distance
@@ -445,7 +453,7 @@ au sol ~ on the ground
 comme ailleurs ~ as elsewhere
 côté à côté ~ side by side
 d'en face ~ across the street
-dans l’autre sens ~ въ другомъ направленіи
+dans l'autre sens ~ въ другомъ направленіи
 dans le lointain ~ вдали
 dans le nord / au nord de
 dans le sens (inverse) des aiguilles d'une montre
@@ -470,7 +478,7 @@ en long et en large ~ вдоль и поперекъ
 en route ~ по дорогѣ
 Enfin, on allait peut-être en voir une de près ! ~ Наконец-то, возможно, удастся рассмотреть одну из них вблизи!
 Est-il temps d'y aller ? ~ Time to go?
-hors d’atteinte pour qqn. ~ внѣ досягаемости
+hors d'atteinte pour qqn. ~ внѣ досягаемости
 ici • là • là bas
 Il va jusqu'a croisement.
 Il traverse sur le passage piétons.
@@ -479,10 +487,10 @@ Il monte en haut de l'escalier.
 Il arrive en bas de son immeuble.
 Il est chez lui.
 par ici ~ this way
+par l'intérieur ~ изнутри
 par là ~ over there
-par l’intérieur ~ изнутри
 s'arrêter sur place ~ остановиться на мѣстѣ
-s’arrêter sur place ~ stopp in one's tracks
+s'arrêter sur place ~ stopp in one's tracks
 se mettre en route ~ отправиться въ путь
 sous la parapluie
 sur Internet • le boulevard • une chaise • la photo • la place
@@ -492,31 +500,35 @@ tout autour de toi
 tout droit ~ straight ahead
 travailler / étudier dans ce lieu
 traverser la France de bout en bout
-un petit village à 32 kilomètres à vol d’oiseau au nord-est de Besançon
+un petit village à 32 kilomètres à vol d'oiseau au nord-est de Besançon
 un peu partout ~ just about everywhere
-voir qqch. d’un peu plus près ~ a little more closely
+voir qqch. d'un peu plus près ~ a little more closely
 vu de près ~ при ближайшемъ рассмотреніи
 
 DEVOIRS
+avoir à faire qqch.
 contraindre qqn. à faire qqch. / être contraint de faire qqch.
+forcer qqn. à faire qqch. | pousser qqn. à faire qqch. ~ drive smb. to do sth.
 qqch. n'ai plus à faire ~ нѣчто уже не нужно дѣлать
+s'astreindre à ~ impose on oneself
 
 DIVERS
-, à tort d’ailleurs ~ къ тому же ошибочный
+, à tort d'ailleurs ~ къ тому же ошибочный
 [en demander] encore davantage ~ even more
+à l'instar de ~ наподобіе
 à la place de
-à l’instar de ~ наподобіе
 à répétition ~ повторяющійся
 à titre de ~ въ знакъ
 au hasard ~ наугадъ
 au lieu de ~ instead of
 au mieux ~ at best
 au point jersey ~ въ техникѣ лицевой глади
-autrement qu’en faisant qqch. ~ инымъ образомъ, нежели
+autrement qu'en faisant qqch. ~ инымъ образомъ, нежели
 bien entendu
 d'ailleurs | au fait ~ кстати говоря
 davantage les... que les... ~ скорѣе ..., нежели ...
-de surcroît | de surplus ~ болѣе того
+De fait, ~ In fact,
+de surcroît | de surplus | au surplus ~ болѣе того
 Elle ne fait que faire qqch.
 Elle ne pouvait que faire X, à défaut de faire Y. ~ за невозможностью
 en contrepartie ~ взамѣнъ
@@ -532,7 +544,7 @@ guère
 la barbe en moins ~ minus the beard
 lettre sur lettre ~ письмо за письмом
 ou bien encore ~ или даже
-par ailleurs | en outre ~ moreover
+par ailleurs | en outre | du reste ~ moreover
 pas forcément ~ not necessarily
 pas mal ~ изрядно
 pas moyen (de faire qqch.) ~ no way
@@ -582,7 +594,7 @@ FIGÉ
 à brûle-pourpoint ~ сходу, спонтанно, безъ подготовки
 à charge à moi-même ~ въ тягость себѣ
 à clef ~ зашифрованный
-à dessein ~ намѣренно
+à dessein | exprès | expressément ~ намѣренно
 à force de qqch. ~ въ силу, въ ходѣ
 à jeun ~ натощакъ
 à l'envers ~ шиворотъ-навыворотъ
@@ -590,6 +602,7 @@ FIGÉ
 à l'infini
 à l'insu de | sans le savoir ~ unwittingly
 à l'occurrence ~ въ данномъ случаѣ
+à l'œil nu ~ невооруженнымъ взглядомъ
 à la base ~ въ основѣ
 à la décharge de qqn. ~ въ оправданіе, къ чести
 à la dure ~ the hard way
@@ -598,13 +611,13 @@ FIGÉ
 à la limite d'agressif
 à la main ~ вручную
 à la pointe (de la technologie) ~ at the cutting edge
-à l’œil nu ~ невооруженнымъ взглядомъ
 à mi-chemin entre qqch. et qqch.
 à part entière ~ полноправный
 à part soi | en pensée ~ про себя
 à quelques exceptions près ~ за нѣкоторыми исключеніями
 à toutes fins utiles ~ for all intents and purposes
 allant de soi ~ being self-evident
+aller au détail ~ вдаваться въ подробности
 aller bien au-delà ~ выходить далеко за рамки этого
 aller se faire foutre ~ go fuck oneself
 assez sommaire en matière de confort
@@ -619,6 +632,7 @@ au rabais ~ по скидкѣ
 au ralenti ~ въ замедленной съемкѣ
 au toucher ~ на ощупь
 aux dépens de ~ за счет
+avant la lettre ~ before the term existed
 avec force détail ~ во всѣхъ подробностяхъ
 avec le recul ~ with hindsight, in retrospect
 bel et bien
@@ -626,16 +640,16 @@ bon débarras ~ good riddance
 Bon débarras. ~ Good riddance.
 bon gré mal gré
 bon vieux ~ good old
-C’était chose facile :
+C'était chose facile :
 chemin faisant ~ on the way
 comme je l'entends ~ какъ я считаю нужнымъ
 connaître / savoir qqch. sur le bout des doigts ~ знать какъ свои пять пальцев
 contre son gré | à contre-cœur
 d'égal à l'égal ~ на равныхъ
 d'elle-même ~ on her own
+dans l'affirmative ~ въ случаѣ, если да
 dans l'ordre ~ по порядку
 dans la doute ~ just to be safe
-dans l’affirmative ~ въ случаѣ, если да
 dans les moindres détails
 de l'extérieur ~ на видъ
 de la tête aux pieds ~ съ головы до ногъ
@@ -644,7 +658,7 @@ de mal en pis from ~ bad to worse
 de métier ~ по профессіи, профессіональный
 de toutes pièces ~ from scratch
 de vive voix <-> par écrit
-deux hommes normaux par la taille et l’aspect
+deux hommes normaux par la taille et l'aspect
 donner d'ailleurs raison
 du reste ~ къ тому же
 en activité ~ дѣйствующій
@@ -672,9 +686,10 @@ en secret | en coulisse
 en sécurité ~ въ безопасности
 en temps réel
 en toute sécurité ~ in complete safety
-en un clin d’œil ~ въ мгновеніе ока
+en un clin d'œil ~ въ мгновеніе ока
 en vain ~ напрасно
 en vrac
+être à court de ~ be short of
 être au cœur de qqch.
 être au tour de qqn. de faire qqch.
 être de sa faute
@@ -687,7 +702,7 @@ faire impasse sur ~ скипнуть
 faute de | par manque de ~ за недостаткомъ
 faute de mieux ~ за неимѣніемъ лучшаго
 finir dans les délais
-Franchement, t’abuses ! | C’est abusé ! ~ Ты перегибаешь палку! | Это переборъ.
+Franchement, t'abuses ! | C'est abusé ! ~ Ты перегибаешь палку! | Это переборъ.
 hors d'atteinte ~ внѣ досягаемости
 jusqu'à plus ample informé ~ until further notice
 la donne ~ раскладъ
@@ -698,7 +713,7 @@ Mlle Untel ~ мадемуазель такая-то
 n'y est pas étranger ~ имеет к этому отношение, один из факторов
 né méfiant ~ отъ природы
 ne pas poser un problème | ne pas être un souci
-ne quitter guère l’objet des yeux ~ почти не сводить глазъ съ предмета
+ne quitter guère l'objet des yeux ~ почти не сводить глазъ съ предмета
 nez à nez ~ face to face
 par acquit de conscience ~ для очистки совѣсти
 par la même occasion ~ заодно
@@ -709,7 +724,7 @@ plus fort que ce que qqch. n'a jamais été ~ stronger than ever
 pour comble ~ въ довершеніе всего
 pour la forme ~ half-heartedly
 pour paradoxe
-pousser à fond l’enquête ~ to pursue the investigation to the fullest
+pousser à fond l'enquête ~ to pursue the investigation to the fullest
 prendre en défaut ~ to catch out
 qqch. de rechange ~ запасной
 qqch. de secours ~ backup
@@ -717,7 +732,7 @@ quel que soit qqch. ~ каковъ бы ни былъ
 quitte pour la peur ~ отдѣлавшись испугомъ
 rendez-vous à l'aveugle
 rester soustrait à qqch. ~ внѣ досягаемости для
-sains d’esprit ~ въ здравомъ умѣ
+sains d'esprit ~ въ здравомъ умѣ
 sans fin ni cesse
 sans peine ~ безъ труда
 se mettre à faire qqch. ~ приняться за
@@ -726,8 +741,9 @@ sous le couvert de qqch. ~ подъ видомъ, подъ прикрытіем�
 sous pretéxte que
 sous toutes les coutures ~ from every angle
 sur la pointe des pieds ~ на цыпочкахъ
-sur le ton que l’on devine ~ в тоне, который легко угадать
+sur le ton que l'on devine ~ в тоне, который легко угадать
 sur le vif ~ непосредственно
+sur un fond de ~ на фонѣ
 sur-le-champ ~ on the spot, here & now
 tant attendu ~ long-awaited
 tant bien que mal ~ худо-бѣдно
@@ -779,9 +795,11 @@ pour ce qui est de
 quant à
 s'agissant de ~ [très formel]
 sur le plan de
+Un petit fait encore :
 
 MANIÈRES
 d'une certaine manière ~ въ своемъ родѣ
+d'une façon qui prête à réflexion ~ in a way that gives food for thought
 de cette façon ~ такимъ образомъ
 de façon éclatante ~ in a striking manner
 de façon générale | d'une façon plus générale ~ generally speaking
@@ -793,10 +811,9 @@ de manière interchangeable ~ interchangeably
 de plusieurs manières ~ разными способами
 De quelle façon ... ? ~ Какимъ образомъ
 de toute manière, | de toute façon, ~ въ любомъ случаѣ
-d’une façon qui prête à réflexion ~ in a way that gives food for thought
 en quelque sorte ~ въ своемъ родѣ
 Et vous allez trouver ce budget de quelle manière ? ~ Какимъ образомъ?
-Et, d’une certaine manière, c'est ce qui s'est produit. ~ Cela est arrivé.
+Et, d'une certaine manière, c'est ce qui s'est produit. ~ Cela est arrivé.
 n'être en aucune façon [adjectif]
 valider de façon ferme
 
@@ -873,7 +890,7 @@ mettre qqch. à distance
 mettre qqn. au courant
 mettre qqn. en mesure de faire qqch. ~ to enable
 mettre sur pied un projet ~ воплотить въ жизнь
-mettre tout le monde d’accord
+mettre tout le monde d'accord
 mettre un certain temps  / si longtemps à faire qqch.
 mettre un point final à
 mettre une heure de plus pour faire qqch. ~ понадобится на часъ больше
@@ -885,9 +902,10 @@ se remettre en question ~ to question oneself
 OPPOSITIONS
 (bien) au contraire ~ (ровно) наоборотъ
 13 % des hommes le pensent contre 7 % des femmes.
+à l'encontre du ~ противъ, въ противоположность
 à l'inverse (de)
 à rebours ~ наоборотъ, задомъ напередъ
-C’est même exactement le contraire qui est vrai.
+C'est même exactement le contraire qui est vrai.
 contrairement à
 en revanche ~ зато
 faire contraste
@@ -915,6 +933,7 @@ par envie ~ по желанію
 par essence ~ by nature
 par excellence ~ по преимуществу
 par hasard ~ случайно
+par ignorance ~ по незнанію
 par la suite ~ впослѣдствіи
 par le passé ~ въ прошломъ
 par manque de ~ за недостаткомъ
@@ -934,16 +953,16 @@ PAROLES
 , soit dit en passant, ~ incidentally
 , soulignons-le,
 ... pourrait donner à penser que ~ наводить на мысль, что
-(c’est le cas de le dire) ~ pun intended
+(c'est le cas de le dire) ~ pun intended
 À ce point de notre analyse, nous pouvons considérer comme acquises les certitudes suivantes :
 à ce que je sache | à ma connaissance ~ afaik
 à commencer par
 À côté de ça, ~ Кромѣ того
 À Dieu ne plaise ! | [Que] Dieu m'en garde ! ~ Боже упаси
 À en croire les paysans du lieu ~ если вѣрить
+À l'entendre, ~ Послушать его,
 à la lumière de qqch. ~ въ свѣтѣ
 à la rigueur ~ въ крайнемъ случаѣ
-À l’entendre, ~ Послушать его,
 à mon grand regret
 à plus forte raison qqn. / qqch. ~ что ужъ говорить о
 à première vue,
@@ -961,8 +980,9 @@ au bout du compte | en fin de compte | tout compte faite | en définitive ~ въ
 au premier regard ~ на первый взглядъ
 au sens de ~ въ смыслѣ
 au sens strict du terme
-au-delà de ce que l’on imagine ~ beyond what one might imagine
+au-delà de ce que l'on imagine ~ beyond what one might imagine
 autrement dit ~ иными словами
+C'est autant dire qu'on ne comprendrait plus rien à rien. ~ That would amount to saying that one would understand nothing about anything anymore.
 C'est bien ce que je pensais !
 C'est dans ce sens que...
 C'est déplacé. ~ This is uncalled for.
@@ -977,13 +997,12 @@ C'est toi qui vois. | À toi de voir. ~ Up to you.
 Ça qui me frappe... ~ Вотъ что мнѣ бросается въ глаза
 Ça y est ! ~ Наконецъ-то.
 Ce point de vue en vaut bien un autre. ~ This viewpoint is as valid as any other.
-ce qu’il y a derrière l’orthoténie ~ стоитъ за
+ce qu'il y a derrière l'orthoténie ~ стоитъ за
 Cela ne veut pas dire que ~ Это не значитъ, что
 cela va de soi ~ само собой
 Cela va de soi. ~ That goes without saying.
 certainement | certes
-C’est autant dire qu’on ne comprendrait plus rien à rien. ~ That would amount to saying that one would understand nothing about anything anymore.
-Cette observation ne manque pas d’intérêt ~ не лишено
+Cette observation ne manque pas d'intérêt ~ не лишено
 Cette question est absurde en soi. ~ This question is absurd in itself.
 Cette réserve faite, ~ Съ этой оговоркой,
 citons ~ достаточно упомянуть
@@ -1002,39 +1021,41 @@ dont il est question ici ~ ~ dont il s'agit
 Eh bien moi, je pense que
 en clair ~ проще говоря
 En clair, ~ иными словами
-en d’autres termes ~ in other words
+en d'autres termes ~ in other words
 En effet ! ~ И дѣйствительно!
 en peu de mots ~ вкратцѣ
 en plus ~ кромѣ того
 en premier lieu ~ въ первую очередь
 en résumé ~ короче говоря
-En somme, ~ Короче говоря
+En somme, ~ Однимъ словомъ,
 en une phrase
 Enfin | Pour finir | En conclusion | Bref,
 Enfin, pire de tout,
 Et le pompon, c'est que...
 Et nul doute que
-et plus proche qu’on ne pourrait croire de qqch. ~ чѣмъ можно было бы думать
+et plus proche qu'on ne pourrait croire de qqch. ~ чѣмъ можно было бы думать
 Et pour tout dire, ~ And to tell the whole truth,
 et tout simplement ~ и просто
 Il me paraît que cela explique...
 Il me semble que...
 Il n'en reste pas moins que ~ Фактъ остается фактомъ, что
+Il ne serait que trop facile de ~ It would be all too easy to
 Il s'en faut de beaucoup. ~ Far from it.
 Il s'est avéré que...
 Inutile de dire que ~ Разумѣется,
+j'ai beau dire ? ~ что ни говори
 J'avoue / dois avouer que / avoir fait qqch.
 J'en suis persuadée | C'est ma conviction
-j’ai beau dire ? ~ что ни говори
 Je ne peux parler que pour moi-même.
+je ne sais plus quel ~ я уже не помню, какой именно
 Je ne suis pas certaine de comprendre.
 Je ne veux pas te vexer, mais non merci.
 Je te signale que moi, je... ~ Заметь, что я...
+L'essentiel est de ...
 laisser qqch. de côté
 Le hic, ~ Вотъ въ чемъ проблема
 Les amis, faut qu'on se parle.
 les explications prétendues naturelles ~ якобы естественныя наблюденія
-L’essentiel est de ...
 Loin de là. ~ Far from that.
 Mais il faut noter aussi que...
 Mais passons sur ces bagatelles. ~ Пренебрежем этими пустяками.
@@ -1042,10 +1063,10 @@ Mais que de [qqch.] faut-il supposer pour [faire qqch.] ! ~ But what a...!
 mazette ~ ухъ ты
 mettre dans une parenthèse
 mouais ~ ну да
-N’est-il pas singulier que
+N'est-il pas singulier que
 Non seulement ... mais encore (aussi)...
-Nous n’avons pas avancé d’un pas.
-Nous n’en sommes pas là. ~ До этого намъ еще далеко.
+Nous n'avons pas avancé d'un pas.
+Nous n'en sommes pas là. ~ До этого намъ еще далеко.
 On dirait
 On dirait que ~ Похоже,
 On en était où ? ~ Гдѣ мы остановились?
@@ -1066,7 +1087,7 @@ pour autant que je puisse en juger
 pour employer un mot galvaudé / usé, mais pertinent
 pour être plus précise
 Pour introduire plus de clarté dans ce dédale dialectique,
-pour la commodité de l’exposé ~ ради удобства изложенія
+pour la commodité de l'exposé ~ ради удобства изложенія
 pour le moins ~ мягко говоря, по меньшей мѣрѣ
 pour ma part | en ce qui me concerne ~ as for me
 pour ne pas dire ~ чтобы не сказать
@@ -1082,9 +1103,9 @@ Que dire d'autre?
 que je sache ~ насколько мнѣ извѣстно
 rebelote ~ here we go again
 regarder sans en croire ses yeux
-S'agissant de l’Ancien Régime, il importe de...
+S'agissant de l'Ancien Régime, il importe de...
 Sauf son / votre respect ~ With all due respect
-Selon l’expression consacrée, ~ Какъ говорится,
+Selon l'expression consacrée, ~ Какъ говорится,
 selon ses propres paroles
 selon ses termes ~ по его словамъ
 Soit. ~ Пусть такъ.
@@ -1107,9 +1128,12 @@ Bisque bisque rage.
 C'est à ce moment précis que tout a véritablement merdé. ~ пошло наперекосяк
 C'est au tour de qqn. à faire qqch.
 C'est comme ça et pas autrement !
+C'est là une question passionnante et qu'il est temps de poser, quitte à la laisser provisoirement sans réponse.
 C'est le seul moyen ? - Je n'en vois pas d'autre.
+C'est mince. ~ Этого маловато.
 C'est nul. ~ Это отстой. [fam.]
 C'est retour à la case départ. | On revient donc à zéro. ~ Back to square one.
+C'est un des lieux communs les plus usés des moralistes
 C'est vraiment très gentil.
 Ça devrait aller mieux. ~ Things should get better.
 Ça fait longtemps que je fais qqch. Ça fait deux fois que je fais qqch.
@@ -1127,14 +1151,11 @@ Cela a-t-il une signification ?
 Cela ne tenait pas debout. ~ Это не выдерживало никакой критики.
 Cela peut valoir la peine. ~ Можетъ стоить того.
 Cela quels que soient nos choix d'activités ou de modes de vie. ~ Какими бы ни были...
-C’est là une question passionnante et qu’il est temps de poser, quitte à la laisser provisoirement sans réponse.
-C’est mince. ~ Этого маловато.
-C’est un des lieux communs les plus usés des moralistes
 Comment ça se fait ? ~ How come?
 Comment faites-vous pour faire qqch. ? ~ How do you go about doing something?
 Comment se déroule votre travail ? ~ How is your work going?
 D'où vient qu'on verse des indemnités aux éleveurs ?
-de ... se dégage l’impression que ...
+de ... se dégage l'impression que ...
 De quoi il s'agit ?
 De quoi l'IA est-elle militairement le nom ? ~ What does AI signify in a military context?
 Dis-le-moi. Dis-m'en plus !
@@ -1143,10 +1164,10 @@ Donc, on doit raisonnablement s'attendre à tout. ~ Разумно, такимъ
 Elle m'en veut. ~ She's mad at me.
 En quoi consiste [qqch.] ? ~ Въ чемъ заключается ...?
 Est-ce que tu t'intéresses à la musique ?
-Et l’on verra bien. ~ А тамъ видно будетъ.
+Et l'on verra bien. ~ А тамъ видно будетъ.
 faire son possible pour [faire qqch.]
 Fais-moi signe quand tu peux te libérer. ~ Let me know when you can get away.
-Françoise, la gouvernante, se dit que ces salauds de boches s’y connaissaient en construction.
+Françoise, la gouvernante, se dit que ces salauds de boches s'y connaissaient en construction.
 Heureux temps que le nôtre.
 Il a bien failli de faire qqch. ~ Он едва не / почти.
 il en est / sera autrement de ~ it will be different for
@@ -1160,13 +1181,14 @@ Il ne manquait pas grand-chose | Il s'en est fallu de peu pour que ce roman soit
 Il vaut mieux que tu sois là quand ils rentreront.
 J'ai besoin de faire le point. ~ I need to take stock of the situation.
 J'ai été scotché. ~ Отвалъ башки. [fam.]
+J'aurai beau affiner tant que je voudrai ma pratique du langage marmotte, ...
 J'y suis même plutôt bien. ~ I'm actually quite happy here.
-Jamais je n’aurais cru voir ça ici !
-J’aurai beau affiner tant que je voudrai ma pratique du langage marmotte, ...
+Jamais je n'aurais cru voir ça ici !
 Je bourais bien un café.
 Je ferais mieux de [faire qqch.] ~ I better
 Je m'attendais à pire. ~ Я ожидалъ худшаго.
 Je me demande combien nous avons été à nous faire avoir. ~ Я задаюсь вопросомъ, сколько насъ было облапошенныхъ.
+je me frotte les yeux. ~ Я глазамъ своимъ не вѣрю.
 Je me rends. ~ Сдаюсь.
 Je me suis cru dans... ~ I feel like I was in...
 Je n'ai pas envie de te faire de la peine, mais je ne peux pas ne rien dire. Tu as vécu des épreuves ces derniers temps, c'est normal que ta vision des choses soit altérée. ~ I don't want to hurt your feelings, but I can't say nothing. You've been through some tough times lately; it's only natural that your perspective is skewed.
@@ -1179,6 +1201,7 @@ Je suis emballé. ~ I am thrilled. [fam.]
 Je vais me débrouiller pour lui parler. ~ I'll find a way to talk to him.
 Je voudrais te demander un service.
 L'inverse n'est pas moins vrai.
+L'objet présentait tour à tour, suivant ses mouvements et sa position, la forme d'un cercle, d'une assiette ou d'un cigare ~ въ зависимости отъ
 La faute à qqch. ~ It's all due to sth.
 La qualité laisse à désirer.
 La réponse ne va pas de soi. ~ The answer is not obvious.
@@ -1187,19 +1210,18 @@ Le courant est bien passé. ~ Мы сразу нашли общій языкъ.
 Le tour est très subtil. ~ Очень тонкій ходъ.
 Les choses ne se sont pas réellement passées de la sorte. ~ Things didn't actually happen that way.
 Les deux me vont. ~ Either is fine.
-Les gendarmes sont optimistes en prêtant de tels engins à l’armée. ~ приписывать
-L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare ~ въ зависимости отъ
-Mais croyez-moi, s’ils savaient ce que l’on en a fait, ils ne seraient pas contents !
+Les gendarmes sont optimistes en prêtant de tels engins à l'armée. ~ приписывать
+Mais croyez-moi, s'ils savaient ce que l'on en a fait, ils ne seraient pas contents !
 Mais il manquait quelqu'un pour que la soirée soit vraiment parfaite. ~ But someone was missing for the night to truly be perfect.
-Mais l’intérêt s’est porté ailleurs : ~ Но интересъ смѣстился:
+Mais l'intérêt s'est porté ailleurs : ~ Но интересъ смѣстился:
 Mais tu ne laisses rien passer, toi, pas vrai ?
 Mon plus beau souvenir reste à venir.
-Notre satisfaction était d’autant plus grande qu’à l’examen, les équations de Menzel se fondaient sur une supposition intenable. ~ по разсмотреніи несостоятельное предположеніе
+Notre satisfaction était d'autant plus grande qu'à l'examen, les équations de Menzel se fondaient sur une supposition intenable. ~ по разсмотреніи несостоятельное предположеніе
 On a beau lui donner rendez-vous plus tôt que l'heure prévue, il se débrouille toujours pour ne pas faillir à sa réputation. ~ No matter how early you arrange to meet him, he always manages to live up to his reputation.
 On n'est pas sorti de l'auberge. ~ We are not out of the woods yet.
 On ne peut se dissimuler que tout cela sera difficile.
 On pouvait s'y attendre ~ That was to be expected
-Ou bien les témoins ont sous-évalué les distances, et alors la vitesse du vol d’étourneaux s’en trouve accrue d’autant. ~ Либо свидетели недооцѣнили расстоянія — и тогда скорость полета скворцовъ оказывается соотвѣтственно выше.
+Ou bien les témoins ont sous-évalué les distances, et alors la vitesse du vol d'étourneaux s'en trouve accrue d'autant. ~ Либо свидетели недооцѣнили расстоянія — и тогда скорость полета скворцовъ оказывается соотвѣтственно выше.
 Place à la musique ! ~ Time for music!
 pour que tout un chacun comprenne que... ~ so that everyone understands that...
 Qu'est-ce que ça peut bien faire ce que... ~ What does it matter that...
@@ -1211,19 +1233,19 @@ Quelles pensées et quelles associations ce tableau t'évoque-t-il ?
 Raison de plus pour faire qqch.
 Ras-le-bol de l'état policier ! ~ хватитъ полицейщины
 Résultat : néant.
-Selon une expression souvent répétée, si nous n’avons pas appris grand-chose sur les O.V.N.I., en revanche les O.V.N.I. nous ont beaucoup appris.
+Selon une expression souvent répétée, si nous n'avons pas appris grand-chose sur les O.V.N.I., en revanche les O.V.N.I. nous ont beaucoup appris.
 Sur cette question trop d'idées me viennent en tête. Passons.
 Telle est la première question.
-Telles sont les questions que l’on aurait dû se poser d’abord naguère, sans avoir la moindre chance d’arriver à une réponse qui mette tout le monde d’accord.
+Telles sont les questions que l'on aurait dû se poser d'abord naguère, sans avoir la moindre chance d'arriver à une réponse qui mette tout le monde d'accord.
 Ton projet, c'est justement ce dont je me méfie ! ~ Your project is precisely what I'm wary of!
 Tout est permis.
 Tout fout le camp ! ~ Всё пропало!
 Tu as eu tort de ne pas participer aux élections.
-Une commission d’enquête dotée de quelques moyens et d’un peu plus d’imagination qu’elles n’en ont montrée jusqu’ici aurait peut-être pu le savoir.
+Une commission d'enquête dotée de quelques moyens et d'un peu plus d'imagination qu'elles n'en ont montrée jusqu'ici aurait peut-être pu le savoir.
 Une tablette de chocolat ne serait pas de refus. ~ I wouldn't say no to a chocolate bar.
 vivre l'une des plus importantes - sinon la plus importante - des révolutions de l'histoire humaine
 Voici deux textes qui rendent un son proprement manichéen :
-Voici par contre un document de poids à l’appui de la thèse symboliste.
+Voici par contre un document de poids à l'appui de la thèse symboliste.
 
 PLEIN
 en plein essor ~ on the rise
@@ -1252,7 +1274,7 @@ C'est à peu près équivalent. ~ It's roughly equivalent.
 dans la mesure du possible | autant que possible | du mieux possible ~ насколько возможно
 dans une certaine mesure ~ въ какой-то степени
 de cette envergure [about people & things] | de cette ampleur [about things] ~ такого масштаба
-de la taille d’un enfant
+de la taille d'un enfant
 de loin ~ by far
 de plus en plus
 de surcroît, ~ вдобавокъ
@@ -1263,6 +1285,7 @@ en partie <-> totalement
 en valider deux ~ изъ нихъ
 La salaire moyen des femmes est infériour de 22,2 % à celui des hommes.
 nettement plus ~ significantly more
+non moins [adjectif] ~ не менѣе
 non plus non moins
 On y dénombre 10 enfants
 petit à petit ~ понемножку
@@ -1290,8 +1313,8 @@ RAPPORTS
 à certains égards ~ въ нѣкоторыхъ отношеніяхъ
 à force d'être ~ въ силу
 à hauteur de lapin from a rabbit's perspective <-> à la hauteur de ses ambitions
+à l'occasion de ~ въ саязи съ
 à la différence d'autres ~ въ отличіе отъ прочихъ
-à l’occasion de ~ въ саязи съ
 à mes frais | à mon détriment
 à mon égard ~ по отношенію ко мнѣ
 à respectivement 16, 13 et 3 kilomètres de distance
@@ -1302,9 +1325,8 @@ ainsi que ~ as well as
 au début <-> en fin
 au détriment de ~ at the expense of
 au même titre que qqch. / qn. ~ in the same way as
-au moyen de | à l'aide de | par l’intermédiaire de
+au moyen de | à l'aide de | par l'intermédiaire de
 au regard de ~ with regard to
-aux yeux de qqn. | à travers les yeux de qqn.
 avoir pour avantage de faire qqch.
 Ça ne te regarde pas. | Cela ne te concerne pas. | Ce ne sont pas tes affaires.
 Ce qui fait la différence avec toi, c'est que moi, au moins, je...
@@ -1316,8 +1338,9 @@ dans la même veine
 dans le cadre de
 de même que..., de même... ~ такъ же какъ / подобно тому, какъ ... такъ и
 de préférences à d'autres ~ in preference to others
+de son côté ~ со своей стороны
 demander ce qu'il en était de la France ~ какъ съ этимъ во Франціи
-Dès lors, de deux choses l’une : ~ Въ такомъ случаѣ, одно изъ двухъ:
+Dès lors, de deux choses l'une : ~ Въ такомъ случаѣ, одно изъ двухъ:
 du côté de qqch. ~ въ аспектѣ
 en (dé)faveur de
 en comparaison de | auprès de ~ по сравненію съ
@@ -1338,7 +1361,7 @@ n'y faire exception ~ не исключеніе
 Ou bien ... . Ou bien ... .
 outre qqch./qqn. ~ помимо
 outre que faire qqch.
-par mon état d’étudiant en radio-électricité ~ by virtue of my status as
+par mon état d'étudiant en radio-électricité ~ by virtue of my status as
 pareillement ~ точно такъ же
 qqch. en est un (autre) ~ другой примѣръ того же
 quels que soient ~ whatever, regardless of
@@ -1390,7 +1413,7 @@ donner le meilleur de lui-même | faire de son mieux ~ do one's best
 faire le mieux possible
 faire mieux de faire qqch.
 Il s'y prenait mal. ~ Получалось у него плохо.
-J’ai bien fait de prendre quelques précautions… ~ I'm glad I took some precautions…
+J'ai bien fait de prendre quelques précautions… ~ I'm glad I took some precautions…
 Je ne sais pas comment m'y prendre. ~ Я не знаю, какъ за это взяться.
 Je serais bien en peine de faire qqch. ~ I would be hard-pressed to do sth.
 Le ministre a bien fait de prendre cette décision.
@@ -1400,7 +1423,7 @@ peiner à faire qqch. ~ struggle to
 qui aurait mieux faire de se taire ~ которому лучше было бы помолчать
 s'en sortir ~ сводить концы с концами
 s'en tirer plutôt bien ~ to do rather well
-s’épuiser à faire qqch. ~ тщетно пытаться
+s'épuiser à faire qqch. ~ тщетно пытаться
 Si jamais on y parvient, ~ Если когда-нибудь это удастся,
 sortir gagnant-gagnant
 
@@ -1412,11 +1435,11 @@ RIEN
 Ça ne t'engage à rien.
 Ça ne veut rien dire.
 Ce n'est rien à tout que...
-Cela n’apporte rien qui doive nous faire changer d’avis.
+Cela n'apporte rien qui doive nous faire changer d'avis.
 comme si de rien n'était ~ as if nothing had happened
 en partant de rien ~ съ нуля
 il n'y a rien à dire ~ ничего не скажешь
-Je n’y suis pour rien. ~ Я тутъ ни при чемъ.
+Je n'y suis pour rien. ~ Я тутъ ни при чемъ.
 l'air de rien
 Mais ça n'a rien à voir. ~ Но это совсѣмъ другое дѣло.
 n'avoir rien à y faire ~ нечего там дѣлать
@@ -1429,7 +1452,7 @@ rien à foutre ~ couldn't give a fuck
 rien au regard de la réalité ~ ничто по сравненію съ реальностью
 Rien de tel ici. ~ Ничего подобнаго здѣсь.
 Rien de tout cela ne donna rien.
-rien n’interdit de
+rien n'interdit de
 
 SANS
 C'était compter sans qqn. ~ Но тутъ вмешался...
@@ -1438,17 +1461,19 @@ sans compter ceux qui ~ не считая тѣхъ
 sans distinction
 sans effort
 sans laisser de trace
+sans le moindre scrupule ~ безъ зазрѣнія совѣсти
 sans le savoir ~ unwittingly
 sans mot dire ~ не говоря ни слова
 sans pour autant faire qqch. / que qqch. fasse qqch. ~ without necessarily, yet not
 sans quoi ~ иначе, въ противномъ случаѣ
+sans relâche ~ безъ устали
 
 SE
 Ce conducteur vient de se faire contrôler à 200 km/h.
 comme il se doit ~ какъ полагается
 Il se peut que...
 Je me fais coiffer deux fois par mois.
-Mon oncle s’est fait voler son portefeuille.
+Mon oncle s'est fait voler son portefeuille.
 se faire avoir | se faire arnaquer
 se faire bousculer
 se faire cambrioler
@@ -1495,7 +1520,7 @@ Un léger sifflement se faisait entendre. ~ A faint whistling sound could be hea
 
 SENTIMENTS
 faire subir
-Il m’est venu à l’esprit que...
+Il m'est venu à l'esprit que...
 Il y a quelque chose qui ne va pas chez moi. ~ Что-то со мной не такъ.
 Je m'étonne. Je n'y crois pas.
 propice à qqch. ~ благопріятный для
@@ -1525,7 +1550,7 @@ TEMPS
 à partir de quand ~ at what point, from when
 à partir du moment où
 à peine ~ едва
-à peut-être une minute d’intervalle
+à peut-être une minute d'intervalle
 à plus tard ~ на болѣе позднее время
 à plusieurs reprises
 à présent ~ at present
@@ -1559,6 +1584,7 @@ ces derniers temps ~ въ послѣднее время
 d'emblée ~ съ перваго раза, тутъ же
 d'ici à 10 ans
 d'ici au / jusqu'au 31 août.
+D'ici l'année prochaine, elle aura terminé  ses études. ~ by next year
 d'un bond ~ однимъ махомъ
 d'un moment à l'autre ~ съ минуты на минуту
 dans l'avenir
@@ -1580,13 +1606,12 @@ dès lors ~ съ тѣхъ поръ
 dès que possible ~ ASAP
 dès que qqn. fait qqch. ~ какъ только
 désormais | dorénavant ~ from now on
-D’ici l’année prochaine, elle aura terminé  ses études. ~ by next year
 du jour au lendemain ~ overnight
 durant l'enfance
 en 2026
 en août · au mois d'août prochain
 en ce moment
-en d’autres temps ~ въ иныя времена
+en d'autres temps ~ въ иныя времена
 en même temps
 en milieu d'après-midi
 en permanence
@@ -1645,14 +1670,14 @@ On est quel jour, aujourd'hui ? - On est jeudi 26 novembre 2026. · On est le 26
 par instants ~ at times
 pendant ce temps ~ въ это время
 pendant l'année
+pendant qu'il en est temps ~ пока еще есть время
 pendant que | comme | alors que
-pendant qu’il en est temps ~ пока еще есть время
 peu de temps après ~ вскорѣ после этого
 plus maintenant ~ not anymore
 plus que jamais
+pour l'instant
 pour l'instant | pour le moment
 pour la première fois
-pour l’instant
 pour une fois ~ for once
 préalablement | auparavant | antérieurement
 qqn. de toujours ~ постоянный, вѣчный
@@ -1664,7 +1689,7 @@ temporairement / provisoirement, ponctuellement, régulièrement ou de façon pe
 tôt ou tard,
 tous le jours
 tout à l'heure ~ и тутъ, только что
-tout à l’heure ~ just now
+tout à l'heure ~ just now
 un jour
 une bonne fois ~ разъ и навсегда
 une bonne fois pour toutes ~ once and for all
@@ -1679,6 +1704,7 @@ TENUES
 compte tenu de qqch. ~ учитывая
 Les partisans de cette théorie tiennent le raisonnement suivant
 Qu'à cela ne tienne ! ~ Peu importe !, ça ne fait rien, ну и пусть
+s'en tenir à l'essentiel ~ stick to the essentials
 se tenir à qqch. ~ to stick to something
 tenir à qqn. ~ care about someone
 tenir compte de qqch. ~ to take something into account
